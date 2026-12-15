@@ -5,6 +5,7 @@ name: GOLD168 native qualification
       - ci/windows-native-qualification
     paths:
       - .github/workflows/native-qualification.yml
+      - desktop/**
   workflow_dispatch:
     inputs:
       windows:

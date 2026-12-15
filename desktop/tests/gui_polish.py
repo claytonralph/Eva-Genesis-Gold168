@@ -26,6 +26,11 @@ def main():
             # Simulated Tk point scaling (not native Windows DPI qualification).
             base=float(r.tk.call('tk','scaling'))
             for factor,size in ((1.25,'1160x790'),(1.5,'1400x950')):
-                r.tk.call('tk','scaling',base*factor); r.geometry(size); a.show('Settings');a.scale.set('Large');a.apply_scale();a.show('Fixtures');r.update(); check(visible(a.verify_button,r),f'simulated {factor:.0%} scaling verify action visible at {size}'); a.show('Qualification');r.update();check(all(visible(w,r) for w in (a.run_all,a.run_profile,a.stop,a.export_button)),f'simulated {factor:.0%} scaling qualification controls visible at {size}'); check(visible(a.nav['About'],r),f'simulated {factor:.0%} scaling navigation visible')
+                r.tk.call('tk','scaling',base*factor); r.geometry(size); a.show('Settings');a.scale.set('Large');a.apply_scale();a.show('Fixtures');r.update(); check(visible(a.verify_button,r),f'simulated {factor:.0%} scaling verify action visible at {size}'); a.show('Qualification');r.update();check(all(visible(w,r) for w in (a.run_all,a.run_profile,a.stop,a.export_button)),f'simulated {factor:.0%} scaling qualification controls visible at {size}'); check(all(visible(w,r) for w in a.nav.values()),f'simulated {factor:.0%} scaling navigation visible')
+            r.geometry('900x600');r.update();a.apply_scale();r.update()
+            check(all(visible(w,r) for w in a.nav.values()),'high scaling compact window navigation visible')
+            check(a.base.cget('size')==13,'compact navigation retains selected Large font')
+            r.tk.call('tk','scaling',base);r.geometry('1160x790');a.apply_scale();r.update()
+            check(all(visible(w,r) for w in a.nav.values()),'navigation visible after restoring normal scaling')
         finally:r.destroy()
 if __name__=='__main__':main()

@@ -39,6 +39,9 @@ class App:
         tk.Frame(foot,bg=BORDER,height=1).pack(fill='x',pady=(0,9))
         self.label(foot,'●  Offline workspace',fg=GREEN,bg=SIDE,font=self.small).pack(anchor='w')
         self.label(foot,'VTM Labs  ·  2026',fg=MUTED,bg=SIDE,font=self.small).pack(anchor='w',pady=(3,0))
+        self.brand_size=88
+        self.sidebar_spacing=[(w,w.pack_info()['pady']) for w in sidebar.pack_slaves()]
+        self.sidebar_compact=False
         self.content=tk.Frame(shell,bg=BG); self.content.pack(side='left',fill='both',expand=True,padx=24,pady=16)
         self.footer=tk.StringVar(value=f'Frozen handover verified  •  {len(lab.entries)} files  •  Offline'); footer=tk.Frame(self.content,bg=BG); footer.pack(side='bottom',fill='x',pady=(10,0)); tk.Frame(footer,bg=BORDER,height=1).pack(fill='x',pady=(0,6)); self.label(footer,textvariable=self.footer,fg=MUTED,font=self.small,anchor='w').pack(fill='x')
         self.page_host=tk.Frame(self.content,bg=BG); self.page_host.pack(fill='both',expand=True); self.body=None
@@ -53,9 +56,25 @@ class App:
         if name!=self.page and not self.busy: self.nav[name].configure(bg=SELECT if active else SIDE)
     def resize_brand(self,event):
         if event.widget is self.root:
-            size=64 if event.height<700 else 112
-            if getattr(self,'brand_size',None)!=size:
-                self.brand_size=size; self.brand.configure(image=self.brand_images[size])
+            self.fit_sidebar(event.height)
+    def fit_sidebar(self,height):
+        # Use requested pixel dimensions, not the nominal DPI or font size.
+        if height<100:return
+        normal_size=64 if height<700 else 112
+        required=0
+        for w,pad in self.sidebar_spacing:
+            h=w.winfo_reqheight()
+            if w is self.brand:h+=normal_size-self.brand_size
+            elif w in self.nav.values():h+=2*(8-int(w.cget('pady')))
+            required+=h+(sum(map(int,pad)) if isinstance(pad,(tuple,list)) else 2*int(pad))
+        compact=required>height
+        size=64 if compact else normal_size
+        if self.brand_size!=size:
+            self.brand_size=size; self.brand.configure(image=self.brand_images[size])
+        if self.sidebar_compact!=compact:
+            self.sidebar_compact=compact
+            for w,pad in self.sidebar_spacing:w.pack_configure(pady=0 if compact else pad)
+            for w in self.nav.values():w.configure(pady=2 if compact else 8)
     def wheel(self,event):
         if self.page=='Evidence' or not hasattr(self,'scroll') or not self.scroll.winfo_exists():return
         w=event.widget
@@ -226,7 +245,7 @@ class App:
     def apply_scale(self,persist=True):
         large=self.scale.get()=='Large'
         for f,n in ((self.base,11),(self.small,10),(self.big,22),(self.heading,13),(self.code,10),(self.metric_font,23),(self.doc_heading,15),(self.brand_font,20)):f.configure(size=n+(2 if large else 0))
-        self.root.update_idletasks(); self.sidebar.configure(width=max(224,max(b.winfo_reqwidth() for b in self.nav.values())+20));
+        self.root.update_idletasks(); self.sidebar.configure(width=max(224,max(b.winfo_reqwidth() for b in self.nav.values())+20)); self.fit_sidebar(self.root.winfo_height())
         if persist: self.persist_preferences()
     def persist_preferences(self):
         try:
