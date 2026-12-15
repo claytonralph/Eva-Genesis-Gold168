@@ -3,7 +3,7 @@ import argparse, hashlib, json, pathlib, sys, tempfile
 from importlib import metadata
 P=pathlib.Path
 ROOT=P(__file__).resolve().parent
-SOURCE_MANIFEST='2f85d36e769e44402a2a8275aafcd9d5a41e049a947baff22929c14cef11e2d0'
+SOURCE_MANIFEST='67987e7fce4c3ff15093ad676d1e92357f654d038b9ec7079f12b84336f09ba4'
 CANDIDATE='51.0.1'
 PW='GOLD168 public interoperability fixture 2026'
 CASES={12:0,20:1048593,24:4097}

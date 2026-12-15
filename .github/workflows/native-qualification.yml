@@ -89,6 +89,11 @@ jobs:
       if: ${{ failure() }}
       shell: pwsh
       run: |
+        $report = "$env:RUNNER_TEMP/g168-windows/packaged-qualification.json"
+        if (Test-Path -LiteralPath $report) {
+          $q = Get-Content -LiteralPath $report -Raw | ConvertFrom-Json
+          $q | Select-Object status,error,checks | ConvertTo-Json -Depth 6
+        }
         $dir = "$env:RUNNER_TEMP/g168-windows/source-suites"
         if (Test-Path -LiteralPath $dir) {
           Get-ChildItem -LiteralPath $dir -Filter *.log -File | ForEach-Object {

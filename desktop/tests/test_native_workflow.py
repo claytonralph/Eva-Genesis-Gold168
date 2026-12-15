@@ -20,3 +20,14 @@ class NativeWorkflowTests(unittest.TestCase):
     def test_both_native_builds_use_shared_runner(self):
         for rel in ('packaging/windows/BUILD-WINDOWS.ps1', 'packaging/unix/BUILD-PORTABLE.sh'):
             self.assertIn('scripts/qualify_native_source.py', (ROOT/rel).read_text())
+
+    def test_pyinstaller_data_sources_are_absolute(self):
+        # PyInstaller interprets relative data sources from the generated spec directory.
+        windows = (ROOT/'packaging/windows/BUILD-WINDOWS.ps1').read_text()
+        unix = (ROOT/'packaging/unix/BUILD-PORTABLE.sh').read_text()
+        for name in ('handover', 'assets'):
+            self.assertIn("(Join-Path $root '" + name + "') + ';" + name + "'", windows)
+            self.assertIn('"$root/' + name + ':' + name + '"', unix)
+        self.assertIn("(Join-Path $root 'assets/gold168.ico')", windows)
+        self.assertIn("--specpath $out (Join-Path $root 'main.py')", windows)
+        self.assertIn('--specpath "$out" "$root/main.py"', unix)

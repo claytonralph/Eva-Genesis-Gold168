@@ -14,7 +14,7 @@ export PYTHONDONTWRITEBYTECODE=1
 "$python" -B scripts/qualify_native_source.py "$out/source-suites"
 "$python" -B scripts/verify_package.py
 "$python" -B -c 'import json,sys,platform,tkinter,PyInstaller,zlib; print(json.dumps(dict(python=sys.version,platform=platform.platform(),tk=tkinter.TkVersion,pyinstaller=PyInstaller.__version__,zlib=zlib.ZLIB_RUNTIME_VERSION)))' > "$out/build-toolchain.json"
-"$python" -B -m PyInstaller --noconfirm --clean --onedir --name GOLD168 --add-data 'handover:handover' --add-data 'assets:assets' --distpath "$out/dist" --workpath "$out/work" --specpath "$out" main.py
+"$python" -B -m PyInstaller --noconfirm --clean --onedir --name GOLD168 --add-data "$root/handover:handover" --add-data "$root/assets:assets" --distpath "$out/dist" --workpath "$out/work" --specpath "$out" "$root/main.py"
 bundle="$out/dist/GOLD168"
 cp -R "$root/licensing" "$bundle/licensing"
 manifest="$out/POSIX-PORTABLE-MANIFEST.json"

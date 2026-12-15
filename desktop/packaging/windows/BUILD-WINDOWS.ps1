@@ -27,7 +27,7 @@ try {
     & $PythonExecutable -B scripts/qualify_native_source.py (Join-Path $out 'source-suites'); Check-Exit
     & $PythonExecutable -B scripts/verify_package.py; Check-Exit
     & $PythonExecutable -B -c "import json,sys,platform,tkinter,PyInstaller,zlib; print(json.dumps(dict(python=sys.version,platform=platform.platform(),tk=tkinter.TkVersion,pyinstaller=PyInstaller.__version__,zlib=zlib.ZLIB_RUNTIME_VERSION)))" | Set-Content -Encoding UTF8 (Join-Path $out 'build-toolchain.json'); Check-Exit
-    & $PythonExecutable -B -m PyInstaller --noconfirm --clean --windowed --onedir --name GOLD168 --icon assets/gold168.ico --add-data 'handover;handover' --add-data 'assets;assets' --distpath (Join-Path $out 'dist') --workpath (Join-Path $out 'work') --specpath $out main.py; Check-Exit
+    & $PythonExecutable -B -m PyInstaller --noconfirm --clean --windowed --onedir --name GOLD168 --icon (Join-Path $root 'assets/gold168.ico') --add-data ((Join-Path $root 'handover') + ';handover') --add-data ((Join-Path $root 'assets') + ';assets') --distpath (Join-Path $out 'dist') --workpath (Join-Path $out 'work') --specpath $out (Join-Path $root 'main.py'); Check-Exit
     $exe = Join-Path $out 'dist\GOLD168\GOLD168.exe'
     if (-not (Test-Path $exe)) { throw 'Expected executable missing.' }
     $bundle = Join-Path $out 'dist\GOLD168'
