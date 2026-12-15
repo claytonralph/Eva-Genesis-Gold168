@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "gold168"
+version = "1.0.0"
+description = "GOLD168 1.0 Prototype file SDK and test-vector tools"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["cryptography>=43,<47"]
+[project.scripts]
+gold168 = "gold168.__main__:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+gold168 = ["_suite/reference-data.zip"]

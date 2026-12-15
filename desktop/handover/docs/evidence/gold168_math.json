@@ -1,0 +1,277 @@
+{
+ "field": {
+  "polynomial": "x^7 + x + 1 (0x83)",
+  "rabin_x_pow_2^7_equals_x": true,
+  "rabin_gcd_x^2_minus_x_is_1": true,
+  "irreducible_by_trial_division": true,
+  "commutative": true,
+  "associative": true,
+  "distributive": true,
+  "identity_1": true,
+  "unique_inverses": true,
+  "no_zero_divisors": true,
+  "order_of_x": 127,
+  "x_is_primitive": true,
+  "multiplicative_group_order_127_is_prime": true,
+  "matches_reference_mul": true
+ },
+ "power_maps": {
+  "3": {
+   "inverse_exponent": 85,
+   "e_times_inverse_mod_127": 1,
+   "permutation": true,
+   "inverse_composes_to_identity": true,
+   "gcd_e_127": 1,
+   "algebraic_degree": 2,
+   "hamming_weight_of_e": 2,
+   "inverse_algebraic_degree": 4,
+   "hamming_weight_of_inverse_exponent": 4,
+   "fixed_points": 2,
+   "predicted_fixed_points_1_plus_gcd(e-1,127)": 2,
+   "cycle_type": {
+    "1": 2,
+    "126": 1
+   },
+   "is_involution": false,
+   "cyclotomic_coset_mod_127": [
+    3,
+    6,
+    12,
+    24,
+    48,
+    65,
+    96
+   ],
+   "multiplicative_order_of_e_mod_127": 126,
+   "predicted_cycle_type_2_fixed_plus_126/ord": {
+    "1": 2,
+    "126": 1
+   },
+   "matches_reference_sbox": true
+  },
+  "11": {
+   "inverse_exponent": 104,
+   "e_times_inverse_mod_127": 1,
+   "permutation": true,
+   "inverse_composes_to_identity": true,
+   "gcd_e_127": 1,
+   "algebraic_degree": 3,
+   "hamming_weight_of_e": 3,
+   "inverse_algebraic_degree": 3,
+   "hamming_weight_of_inverse_exponent": 3,
+   "fixed_points": 2,
+   "predicted_fixed_points_1_plus_gcd(e-1,127)": 2,
+   "cycle_type": {
+    "1": 2,
+    "63": 2
+   },
+   "is_involution": false,
+   "cyclotomic_coset_mod_127": [
+    11,
+    22,
+    44,
+    49,
+    69,
+    88,
+    98
+   ],
+   "multiplicative_order_of_e_mod_127": 63,
+   "predicted_cycle_type_2_fixed_plus_126/ord": {
+    "1": 2,
+    "63": 2
+   },
+   "matches_reference_sbox": true
+  },
+  "23": {
+   "inverse_exponent": 116,
+   "e_times_inverse_mod_127": 1,
+   "permutation": true,
+   "inverse_composes_to_identity": true,
+   "gcd_e_127": 1,
+   "algebraic_degree": 4,
+   "hamming_weight_of_e": 4,
+   "inverse_algebraic_degree": 4,
+   "hamming_weight_of_inverse_exponent": 4,
+   "fixed_points": 2,
+   "predicted_fixed_points_1_plus_gcd(e-1,127)": 2,
+   "cycle_type": {
+    "1": 2,
+    "126": 1
+   },
+   "is_involution": false,
+   "cyclotomic_coset_mod_127": [
+    23,
+    46,
+    57,
+    75,
+    92,
+    101,
+    114
+   ],
+   "multiplicative_order_of_e_mod_127": 126,
+   "predicted_cycle_type_2_fixed_plus_126/ord": {
+    "1": 2,
+    "126": 1
+   },
+   "matches_reference_sbox": true
+  },
+  "126": {
+   "inverse_exponent": 126,
+   "e_times_inverse_mod_127": 1,
+   "permutation": true,
+   "inverse_composes_to_identity": true,
+   "gcd_e_127": 1,
+   "algebraic_degree": 6,
+   "hamming_weight_of_e": 6,
+   "inverse_algebraic_degree": 6,
+   "hamming_weight_of_inverse_exponent": 6,
+   "fixed_points": 2,
+   "predicted_fixed_points_1_plus_gcd(e-1,127)": 2,
+   "cycle_type": {
+    "1": 2,
+    "2": 63
+   },
+   "is_involution": true,
+   "cyclotomic_coset_mod_127": [
+    63,
+    95,
+    111,
+    119,
+    123,
+    125,
+    126
+   ],
+   "multiplicative_order_of_e_mod_127": 2,
+   "predicted_cycle_type_2_fixed_plus_126/ord": {
+    "1": 2,
+    "2": 63
+   },
+   "matches_reference_sbox": true
+  }
+ },
+ "gold_identity_(x+a)^3=x^3+ax^2+a^2x+a^3": true,
+ "frobenius_x^2_is_gf2_linear": true,
+ "matrices": [
+  {
+   "axis": 0,
+   "variant": 0,
+   "size": 6,
+   "row_scaled_cauchy": true,
+   "source_points_distinct": true,
+   "scales_nonzero": true,
+   "cauchy_determinant_formula_holds": true,
+   "square_minors_checked": 923,
+   "zero_minors": 0,
+   "MDS": true,
+   "expected_minor_count_C(2n,n)-1": 923,
+   "inverse_correct_both_sides": true
+  },
+  {
+   "axis": 0,
+   "variant": 1,
+   "size": 6,
+   "row_scaled_cauchy": true,
+   "source_points_distinct": true,
+   "scales_nonzero": true,
+   "cauchy_determinant_formula_holds": true,
+   "square_minors_checked": 923,
+   "zero_minors": 0,
+   "MDS": true,
+   "expected_minor_count_C(2n,n)-1": 923,
+   "inverse_correct_both_sides": true
+  },
+  {
+   "axis": 1,
+   "variant": 0,
+   "size": 4,
+   "row_scaled_cauchy": true,
+   "source_points_distinct": true,
+   "scales_nonzero": true,
+   "cauchy_determinant_formula_holds": true,
+   "square_minors_checked": 69,
+   "zero_minors": 0,
+   "MDS": true,
+   "expected_minor_count_C(2n,n)-1": 69,
+   "inverse_correct_both_sides": true
+  },
+  {
+   "axis": 1,
+   "variant": 1,
+   "size": 4,
+   "row_scaled_cauchy": true,
+   "source_points_distinct": true,
+   "scales_nonzero": true,
+   "cauchy_determinant_formula_holds": true,
+   "square_minors_checked": 69,
+   "zero_minors": 0,
+   "MDS": true,
+   "expected_minor_count_C(2n,n)-1": 69,
+   "inverse_correct_both_sides": true
+  }
+ ],
+ "transvection": {
+  "matrix_is_I_plus_E01": true,
+  "involution": true,
+  "gf2_linear": true,
+  "fixed_hyperplane_size(bit1=0)": 64,
+  "rank_of_T_minus_I": 1,
+  "T_minus_I_squared_zero": true,
+  "not_gf128_linear_counterexample": [
+   2,
+   1
+  ],
+  "preserves_zero_and_nonzero": true
+ },
+ "diffusion_layers": {
+  "0": {
+   "binary_rank": 168,
+   "inverse_on_all_basis_vectors": true,
+   "gf2_linear_sampled_1000": true,
+   "is_involution": false
+  },
+  "1": {
+   "binary_rank": 168,
+   "inverse_on_all_basis_vectors": true,
+   "gf2_linear_sampled_1000": true,
+   "is_involution": false
+  }
+ },
+ "round_trip_sampled": {
+  "G12": {
+   "random_round_trips_both_orders": 300,
+   "of": 300
+  },
+  "G20": {
+   "random_round_trips_both_orders": 300,
+   "of": 300
+  },
+  "G24": {
+   "random_round_trips_both_orders": 300,
+   "of": 300
+  }
+ },
+ "key_preparation": {
+  "domains_distinct": true,
+  "domains_nul_terminated": true,
+  "domains_ascii": true,
+  "prefix_free": true,
+  "domain_lengths": {
+   "G12": 42,
+   "G16": 48,
+   "G20": 48,
+   "G24": 48,
+   "H11-12": 52,
+   "H23-12": 52,
+   "H23-16": 52,
+   "H126-12": 54,
+   "H126-16": 54
+  },
+  "expanded_bytes_21(R+1)": {
+   "G12": 273,
+   "G20": 441,
+   "G24": 525
+  },
+  "reference_domains_match_freeze": true
+ },
+ "seconds": 2.1
+}

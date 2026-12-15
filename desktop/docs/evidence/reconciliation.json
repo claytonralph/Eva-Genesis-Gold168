@@ -1,0 +1,398 @@
+[
+ {
+  "id": "R-G12-py",
+  "document": "ENGINEERING_REPORT \u00a75",
+  "claim": "Python encrypt, G12 (ms/block)",
+  "aurora_stated": 0.24,
+  "evidence": "resources.json",
+  "evidence_value": 0.376,
+  "verdict": "CORRECTED",
+  "note": ""
+ },
+ {
+  "id": "R-G20-py",
+  "document": "ENGINEERING_REPORT \u00a75",
+  "claim": "Python encrypt, G20 (ms/block)",
+  "aurora_stated": 0.35,
+  "evidence": "resources.json",
+  "evidence_value": 0.354,
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "R-G24-py",
+  "document": "ENGINEERING_REPORT \u00a75",
+  "claim": "Python encrypt, G24 (ms/block)",
+  "aurora_stated": 0.45,
+  "evidence": "resources.json",
+  "evidence_value": 0.446,
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "R-G12-c",
+  "document": "ENGINEERING_REPORT \u00a75",
+  "claim": "C encrypt incl. ctypes + key expansion, G12 (\u00b5s/call)",
+  "aurora_stated": 166,
+  "evidence": "resources.json",
+  "evidence_value": 165.72,
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "R-G20-c",
+  "document": "ENGINEERING_REPORT \u00a75",
+  "claim": "C encrypt incl. ctypes + key expansion, G20 (\u00b5s/call)",
+  "aurora_stated": 307,
+  "evidence": "resources.json",
+  "evidence_value": 307.24,
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "R-G24-c",
+  "document": "ENGINEERING_REPORT \u00a75",
+  "claim": "C encrypt incl. ctypes + key expansion, G24 (\u00b5s/call)",
+  "aurora_stated": 339,
+  "evidence": "resources.json",
+  "evidence_value": 338.75,
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "R-E1",
+  "document": "ENGINEERING_REPORT \u00a75, \u00a78 E1; SCIENTIFIC_REPORT \u00a74",
+  "claim": "C reference slower than Python",
+  "aurora_stated": "C slower",
+  "evidence": "resources.json",
+  "evidence_value": "C faster: Python/C time ratio {'G12': 2.27, 'G20': 1.15, 'G24': 1.32}",
+  "verdict": "CORRECTED",
+  "note": "AURORA compared Python milliseconds with C microseconds as if they were the same unit. Converted to \u00b5s, Python takes 376 / 354 / 446 \u00b5s and C 166 / 307 / 339 \u00b5s, so C is 2.27\u00d7 / 1.15\u00d7 / 1.32\u00d7 faster despite ctypes overhead. E1 is withdrawn."
+ },
+ {
+  "id": "R-rss",
+  "document": "ENGINEERING_REPORT \u00a75",
+  "claim": "peak RSS (MiB)",
+  "aurora_stated": 22.7,
+  "evidence": "resources.json",
+  "evidence_value": 22.7,
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "R-n",
+  "document": "ENGINEERING_REPORT \u00a75",
+  "claim": "timing sample sizes",
+  "aurora_stated": "not stated",
+  "evidence": "src/resources.py",
+  "evidence_value": "Python 200 calls per direction; C 20,000 calls",
+  "verdict": "CORRECTED",
+  "note": "sample sizes added; single run, no repetitions, so no variance estimate exists"
+ },
+ {
+  "id": "C-py",
+  "document": "ENGINEERING_REPORT \u00a73",
+  "claim": "lab168.py statements / branches / coverage",
+  "aurora_stated": "75 lines, 34 branches, 100 %",
+  "evidence": "lab168_coverage.txt",
+  "evidence_value": "75 statements, 34 branches, 0 missed statements, 0 partial branches, 100 %",
+  "verdict": "CONFIRMED",
+  "note": "coverage.py counts statements, not physical lines (the file has 77 lines)"
+ },
+ {
+  "id": "C-tests",
+  "document": "ENGINEERING_REPORT \u00a73",
+  "claim": "test count and duration",
+  "aurora_stated": "19 tests, 4 s",
+  "evidence": "unit_tests.log",
+  "evidence_value": "19 tests, 3.642 s (under coverage)",
+  "verdict": "CONFIRMED",
+  "note": "duration rounded; precise value 3.64 s"
+ },
+ {
+  "id": "C-c",
+  "document": "ENGINEERING_REPORT \u00a73",
+  "claim": "gold168.c coverage",
+  "aurora_stated": "100 % lines (44/44), 100 % branches executed, 94.9 % taken (93/98)",
+  "evidence": "gold168c_coverage.txt",
+  "evidence_value": "Lines executed:100.00% of 44 / Branches executed:100.00% of 98 / Taken at least once:94.90% of 98 / Calls executed:100.00% of 27",
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "B-matrix",
+  "document": "REPRODUCIBILITY \u00a72",
+  "claim": "C build matrix",
+  "aurora_stated": "14/14 builds, 3,600/3,600 each",
+  "evidence": "c_build_matrix.json",
+  "evidence_value": "14 builds, all 3600/3600: True",
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "B-static",
+  "document": "ENGINEERING_REPORT \u00a74",
+  "claim": "static analysis diagnostics",
+  "aurora_stated": "all 0",
+  "evidence": "c_build_matrix.json",
+  "evidence_value": {
+   "gcc -fanalyzer": 0,
+   "clang --analyze": 0,
+   "gcc -Wconversion -Wsign-conversion -Wshadow -Wcast-qual": 0,
+   "cppcheck --enable=all": 0
+  },
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "X-version",
+  "document": "REPRODUCIBILITY \u00a72",
+  "claim": "qualifier across Python 3.11/3.12/3.13 \u00d7 2 seeds",
+  "aurora_stated": "6/6 identical, prefixes 539defc2\u2026, badf7b24\u2026",
+  "evidence": "cross_version.txt",
+  "evidence_value": "6 runs exit 0, identical to frozen: True; prefixes 539defc2\u2026, badf7b24\u2026",
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "X-arch",
+  "document": "REPRODUCIBILITY \u00a72",
+  "claim": "architectures passing (with SHAKE256 test shim)",
+  "aurora_stated": 5,
+  "evidence": "portability.log",
+  "evidence_value": 5,
+  "verdict": "CONFIRMED",
+  "note": "x86_64, s390x, aarch64, armhf32, i686_32"
+ },
+ {
+  "id": "A-inv",
+  "document": "REPRODUCIBILITY \u00a71",
+  "claim": "archive instances / unique / duplicates / pass / no manifest / fail",
+  "aurora_stated": "111 / 81 / 30 / 70 / 11 / 0",
+  "evidence": "archive_inventory.json",
+  "evidence_value": "111 / 81 / 30 / 70 / 11 / 0",
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "A-time",
+  "document": "REPRODUCIBILITY \u00a71",
+  "claim": "inventory run time",
+  "aurora_stated": "35 s",
+  "evidence": "\u2014",
+  "evidence_value": "not recorded in any evidence file",
+  "verdict": "UNSUPPORTED",
+  "note": "figure withdrawn"
+ },
+ {
+  "id": "S-clean-time",
+  "document": "SPECIFICATION_REVIEW / carried into AURORA",
+  "claim": "clean-room run time",
+  "aurora_stated": "4.7 s",
+  "evidence": "cleanroom_result.json",
+  "evidence_value": "not recorded",
+  "verdict": "UNSUPPORTED",
+  "note": "figure withdrawn; the 900/900 result stands"
+ },
+ {
+  "id": "S-clean",
+  "document": "REPRODUCIBILITY \u00a72",
+  "claim": "clean-room KATs (enc/dec/key-hash)",
+  "aurora_stated": "900/900/900 of 900",
+  "evidence": "cleanroom_result.json",
+  "evidence_value": "900/900/900 of 900",
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "ENV-cpu",
+  "document": "REPRODUCIBILITY header",
+  "claim": "CPU",
+  "aurora_stated": "Intel Xeon @ 2.10 GHz, 2 vCPUs",
+  "evidence": "environment_lscpu.txt (captured in FINALIS)",
+  "evidence_value": "Intel Xeon @ 2.10GHz, 2 CPUs",
+  "verdict": "CONFIRMED",
+  "note": "AURORA quoted this without saving it; recorded now (same environment, later session)"
+ },
+ {
+  "id": "M-minors",
+  "document": "FORMAL_PROOFS Thm 6",
+  "claim": "square minors per matrix (6\u00d76, 6\u00d76, 4\u00d74, 4\u00d74), zero minors",
+  "aurora_stated": "923, 923, 69, 69; none zero",
+  "evidence": "gold168_math.json",
+  "evidence_value": [
+   [
+    6,
+    923,
+    0
+   ],
+   [
+    6,
+    923,
+    0
+   ],
+   [
+    4,
+    69,
+    0
+   ],
+   [
+    4,
+    69,
+    0
+   ]
+  ],
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "M-rank",
+  "document": "FORMAL_PROOFS Thm 8",
+  "claim": "binary rank of D0, D1",
+  "aurora_stated": "168, 168",
+  "evidence": "gold168_math.json",
+  "evidence_value": [
+   168,
+   168
+  ],
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "M-rt",
+  "document": "FORMAL_PROOFS Thm 9",
+  "claim": "random round trips",
+  "aurora_stated": "900 (both orders)",
+  "evidence": "gold168_math.json",
+  "evidence_value": "900 of 900",
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "M-deg",
+  "document": "FORMAL_PROOFS Thm 3",
+  "claim": "degrees (e: deg, deg of inverse)",
+  "aurora_stated": "3:(2,4) 11:(3,3) 23:(4,4) 126:(6,6)",
+  "evidence": "gold168_math.json",
+  "evidence_value": {
+   "3": [
+    2,
+    4
+   ],
+   "11": [
+    3,
+    3
+   ],
+   "23": [
+    4,
+    4
+   ],
+   "126": [
+    6,
+    6
+   ]
+  },
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "M-time",
+  "document": "REPRODUCIBILITY \u00a72",
+  "claim": "math qualification run time",
+  "aurora_stated": "2 s",
+  "evidence": "gold168_math.json",
+  "evidence_value": 2.1,
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "AX-B1",
+  "document": "FORMAL_PROOFS B1",
+  "claim": "product factorisation exact cases",
+  "aurora_stated": "2000/2000, 2000/2000",
+  "evidence": "axiom_checks.json",
+  "evidence_value": "2000/2000, 2000/2000",
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "AX-B2",
+  "document": "FORMAL_PROOFS B2",
+  "claim": "T19 exact equalities",
+  "aurora_stated": "10000/10000",
+  "evidence": "axiom_checks.json",
+  "evidence_value": "10000/10000",
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "AX-B3",
+  "document": "FORMAL_PROOFS B3",
+  "claim": "variance identity max residual",
+  "aurora_stated": "\u2264 5.3e-16",
+  "evidence": "axiom_checks.json",
+  "evidence_value": "5.27e-16",
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "AX-B4",
+  "document": "FORMAL_PROOFS B4",
+  "claim": "attainability max residual",
+  "aurora_stated": "3.1e-15",
+  "evidence": "axiom_checks.json",
+  "evidence_value": "3.11e-15",
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "AX-B5",
+  "document": "FORMAL_PROOFS B5",
+  "claim": "sharpness examples / random violations",
+  "aurora_stated": "2000/2000, 0",
+  "evidence": "axiom_checks.json",
+  "evidence_value": "2000/2000, 0",
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "H-IX",
+  "document": "REPRODUCIBILITY \u00a73",
+  "claim": "OMEGA IX axiom_center float differences",
+  "aurora_stated": "3 fields, \u2264 3.9e-16",
+  "evidence": "numdiff_omega_ix_axiom_center.json (saved in FINALIS from the AURORA replay output)",
+  "evidence_value": "3 fields, max abs 3.89e-16, max rel 4.49e-15",
+  "verdict": "CONFIRMED",
+  "note": "relative difference added"
+ },
+ {
+  "id": "H-VIII",
+  "document": "REPRODUCIBILITY \u00a73",
+  "claim": "OMEGA VIII float diffs and solver count",
+  "aurora_stated": "2 floats \u2264 6.7e-16; 120 vs 119",
+  "evidence": "numdiff_omega_viii_axiom.json",
+  "evidence_value": "2 floats, max abs 6.66e-16, max rel 9.32e-06; solver_success [['/solver_success', 120, 119]]",
+  "verdict": "CORRECTED",
+  "note": "the relative difference (9.3e-6) was omitted: it occurs on a quantity of size 1.2e-11 (the solver objective agreement), so it is meaningful only relative to solver tolerance"
+ },
+ {
+  "id": "HDL",
+  "document": "REPRODUCIBILITY \u00a74",
+  "claim": "HDL replays",
+  "aurora_stated": "59/59 in 26 s; 115/115 in 54 s; identical hashes",
+  "evidence": "hdl_replay.txt",
+  "evidence_value": "g12_enc_balanced_AB QUALIFIED True checks 59 / 59 testbench_sha_identical True rtl_sha_identical True secs 26; g12_enc_balanced_regmask_ce QUALIFIED True checks 115 / 115 testbench_sha_identical True rtl_sha_identical True secs 54",
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "ENG-lines",
+  "document": "ENGINEERING_REPORT \u00a71",
+  "claim": "file sizes (lines) lab168.py / gold168.c / gold168.h / qualify.py",
+  "aurora_stated": "77 / 57 / 18 / ~100",
+  "evidence": "reference files (wc -l)",
+  "evidence_value": "77 / 57 / 18 / 82",
+  "verdict": "CORRECTED",
+  "note": "qualify.py has 82 lines, not ~100"
+ }
+]

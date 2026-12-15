@@ -1,0 +1,6 @@
+{
+ "statement": "(a*b)*c = a*(b*c) over GF(2)[x]/(x^7+x+1)",
+ "triples": 2097152,
+ "failures": 0,
+ "seconds": 0.12
+}

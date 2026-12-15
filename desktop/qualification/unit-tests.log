@@ -1,0 +1,54 @@
+test_all_fixtures (test_app.Tests.test_all_fixtures) ... ok
+test_evidence (test_app.Tests.test_evidence) ... ok
+test_export (test_app.Tests.test_export) ... ok
+test_failure_visible (test_app.Tests.test_failure_visible) ... ok
+test_manifest (test_app.Tests.test_manifest) ... ok
+test_manifest_tamper (test_app.Tests.test_manifest_tamper) ... ok
+test_profiles (test_app.Tests.test_profiles) ... ok
+test_readonly (test_app.Tests.test_readonly) ... ok
+test_unknown_fixture (test_app.Tests.test_unknown_fixture) ... ok
+test_bad_reference (test_distribution.GateTests.test_bad_reference) ... ok
+test_changed_bundle (test_distribution.GateTests.test_changed_bundle) ... ok
+test_changed_bytes (test_distribution.GateTests.test_changed_bytes) ... ok
+test_duplicate_result (test_distribution.GateTests.test_duplicate_result) ... ok
+test_failed_check (test_distribution.GateTests.test_failed_check) ... ok
+test_failed_fixture (test_distribution.GateTests.test_failed_fixture) ... ok
+test_manifest_duplicate (test_distribution.GateTests.test_manifest_duplicate) ... ok
+test_manifest_not_in_bundle (test_distribution.GateTests.test_manifest_not_in_bundle) ... ok
+test_pass (test_distribution.GateTests.test_pass) ... ok
+test_wrong_kind (test_distribution.GateTests.test_wrong_kind) ... ok
+test_cancel (test_file_vault.FileVaultTests.test_cancel) ... ok
+test_no_overwrite (test_file_vault.FileVaultTests.test_no_overwrite) ... ok
+test_password_policy (test_file_vault.FileVaultTests.test_password_policy) ... ok
+test_profiles_empty_and_boundaries (test_file_vault.FileVaultTests.test_profiles_empty_and_boundaries) ... ok
+test_race_no_clobber (test_file_vault.FileVaultTests.test_race_no_clobber) ... ok
+test_randomization (test_file_vault.FileVaultTests.test_randomization) ... ok
+test_reordered_chunks (test_file_vault.FileVaultTests.test_reordered_chunks) ... ok
+test_tampering (test_file_vault.FileVaultTests.test_tampering) ... ok
+test_trailing_truncated (test_file_vault.FileVaultTests.test_trailing_truncated) ... ok
+test_wrong_password (test_file_vault.FileVaultTests.test_wrong_password) ... ok
+test_gate_rejects_incomplete_duplicate_unnamed (test_full_debug.FullDebugTests.test_gate_rejects_incomplete_duplicate_unnamed) ... ok
+test_nonregular_package_entry (test_full_debug.FullDebugTests.test_nonregular_package_entry) ... ok
+test_reference_load_does_not_set_global_bytecode_flag (test_full_debug.FullDebugTests.test_reference_load_does_not_set_global_bytecode_flag) ... ok
+test_runtime_root_protected (test_full_debug.FullDebugTests.test_runtime_root_protected) ... ok
+test_separate_reference_root_protected (test_full_debug.FullDebugTests.test_separate_reference_root_protected) ... ok
+test_archive_no_overwrite (test_polaris.Polaris.test_archive_no_overwrite) ... ok
+test_bad_metadata (test_polaris.Polaris.test_bad_metadata) ... ok
+test_dynamic_history (test_polaris.Polaris.test_dynamic_history) ... ok
+test_extra_field (test_polaris.Polaris.test_extra_field) ... ok
+test_invalid_shapes (test_polaris.Polaris.test_invalid_shapes) ... ok
+test_order_independent (test_polaris.Polaris.test_order_independent) ... ok
+test_paths (test_polaris.Polaris.test_paths) ... ok
+test_restart_integrity (test_polaris.Polaris.test_restart_integrity) ... ok
+test_version (test_polaris.Polaris.test_version) ... ok
+test_wrong_counts (test_polaris.Polaris.test_wrong_counts) ... ok
+test_container_limit_arithmetic (test_release_finalis.ReleaseFinalisTests.test_container_limit_arithmetic) ... ok
+test_installer_filename_matches_recipe (test_release_finalis.ReleaseFinalisTests.test_installer_filename_matches_recipe) ... ok
+test_progress_coalesces_entire_format_limit (test_release_finalis.ReleaseFinalisTests.test_progress_coalesces_entire_format_limit) ... ok
+test_progress_thread_safety (test_release_finalis.ReleaseFinalisTests.test_progress_thread_safety) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 4.779s
+
+OK
+PASS: 1 archived portable files verified

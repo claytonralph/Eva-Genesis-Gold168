@@ -1,0 +1,9 @@
+# POSIX native frozen distribution candidate
+
+PyInstaller 6 uses symbolic links in native POSIX onedir output. The previous ordinary-file-only snapshot and ZIP archiver could reject valid Linux/macOS frozen bundles. The separate `scripts/posix_bundle.py` snapshots regular files, directories and internal relative links, records file modes and SHA-256, binds the existing 25-check/900-vector qualification report, and writes a verified tar.gz. Absolute, escaping, broken and recursive links, special filesystem entries and privileged permission bits are refused. The existing Windows ZIP gate and Linux bundled-CPython runtime gate remain unchanged.
+
+Use the existing Unix workflow from a real graphical Linux/macOS host with approved dependencies and PyInstaller installed. It checks the destination filesystem, builds onedir, qualifies the actual executable, verifies its archive and qualifies the relocated extraction. Outputs remain external. Keep `POSIX-PORTABLE-MANIFEST.json`, `packaged-qualification.json`, `posix-bundle-receipt.json`, `GOLD168-1.0-Portable.tar.gz`, `relocated-qualification.json` and `relocated-gate.json`. Use a filesystem and tar extraction tool that preserve relative links and executable modes.
+
+This change does not add a macOS .app/DMG or notarisation. No native PyInstaller execution was possible in the local environment, which lacks PyInstaller and macOS/Windows. Synthetic onedir fixtures exercise the archive implementation only; their mock qualification reports are not genuine app qualification. Existing consolidated Windows handoff remains pinned to the prior source, with identical application and Windows packaging code. Do not treat this Unix build candidate as a security-cleared distribution. All existing release gates remain in force.
+
+Reference: https://pyinstaller.org/en/v6.16.0/common-issues-and-pitfalls.html (requirements imposed by symbolic links in frozen applications).

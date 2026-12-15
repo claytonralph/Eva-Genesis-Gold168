@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(GOLD168Consumer LANGUAGES C)
+find_package(GOLD168 1.0.0 EXACT CONFIG REQUIRED)
+add_executable(consumer main.c)
+target_link_libraries(consumer PRIVATE GOLD168::gold168)
+enable_testing()
+add_test(NAME external_consumer_roundtrip COMMAND consumer)

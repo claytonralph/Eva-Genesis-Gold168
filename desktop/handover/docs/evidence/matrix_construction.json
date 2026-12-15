@@ -1,0 +1,38 @@
+[
+ {
+  "axis": 0,
+  "matrix_variant": 0,
+  "size": 6,
+  "source_points_distinct": true,
+  "row_scaled_cauchy": true,
+  "column_scaled_cauchy": false,
+  "scales_nonzero": true
+ },
+ {
+  "axis": 0,
+  "matrix_variant": 1,
+  "size": 6,
+  "source_points_distinct": true,
+  "row_scaled_cauchy": true,
+  "column_scaled_cauchy": false,
+  "scales_nonzero": true
+ },
+ {
+  "axis": 1,
+  "matrix_variant": 0,
+  "size": 4,
+  "source_points_distinct": true,
+  "row_scaled_cauchy": true,
+  "column_scaled_cauchy": false,
+  "scales_nonzero": true
+ },
+ {
+  "axis": 1,
+  "matrix_variant": 1,
+  "size": 4,
+  "source_points_distinct": true,
+  "row_scaled_cauchy": true,
+  "column_scaled_cauchy": false,
+  "scales_nonzero": true
+ }
+]

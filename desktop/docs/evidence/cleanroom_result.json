@@ -1,0 +1,19 @@
+{
+ "kats": 900,
+ "encrypt_ok": 900,
+ "decrypt_ok": 900,
+ "expanded_key_hash_ok": 900,
+ "profiles": {
+  "G12": 300,
+  "G20": 300,
+  "G24": 300
+ },
+ "sbox_is_permutation": true,
+ "inverse_sbox_inverts": true,
+ "transvection_involution": true,
+ "transvection_gf2_linear": true,
+ "transvection_preserves_zero_nonzero": true,
+ "transvection_not_field_linear": true,
+ "matrix_inverse_pairs_ok": true,
+ "ALL_KATS_REPRODUCED": true
+}

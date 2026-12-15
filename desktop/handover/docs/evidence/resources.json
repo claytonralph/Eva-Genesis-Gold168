@@ -1,0 +1,32 @@
+{
+ "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+ "cpu_count": 2,
+ "python": "3.13.18",
+ "python_reference": {
+  "G12": {
+   "encrypt_ms_per_block": 0.376,
+   "decrypt_ms_per_block": 0.23
+  },
+  "G20": {
+   "encrypt_ms_per_block": 0.354,
+   "decrypt_ms_per_block": 0.34
+  },
+  "G24": {
+   "encrypt_ms_per_block": 0.446,
+   "decrypt_ms_per_block": 0.445
+  }
+ },
+ "c_reference_O2": {
+  "G12": {
+   "encrypt_us_per_call_incl_ctypes_and_key_expansion": 165.72
+  },
+  "G20": {
+   "encrypt_us_per_call_incl_ctypes_and_key_expansion": 307.24
+  },
+  "G24": {
+   "encrypt_us_per_call_incl_ctypes_and_key_expansion": 338.75
+  }
+ },
+ "peak_rss_MiB": 22.7,
+ "note": "Both references re-expand the key (SHAKE256) on every call; timings are functional engineering data on a shared 2-vCPU VM, not optimised performance."
+}

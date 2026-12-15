@@ -1,0 +1,23 @@
+OUTPUT /tmp/goldrelease/smoke
+PASS startup and fixture page
+PASS G12 selected verification
+PASS G20 selected verification
+PASS G24 selected verification
+PASS all fixture fields read-only
+PASS cancel suite
+PASS GUI full suite 900/900
+PASS GUI metadata export
+PASS evidence Frozen specification
+PASS evidence Specification 1.1
+PASS evidence Mathematical provenance
+PASS evidence Formal proofs
+PASS evidence Benchmark reconciliation
+PASS evidence Bibliography
+PASS evidence Claims register
+PASS evidence Specification changelog
+PASS evidence Lean formalisation status
+PASS evidence Reference qualification
+PASS evidence Specification conformance
+PASS evidence Field verification
+PASS large text setting
+PASS wrap setting

@@ -1,0 +1,46 @@
+{
+  "checks": [
+    "self-G12",
+    "input-0-G12",
+    "wrong-password-G12",
+    "self-G20",
+    "input-0-G20",
+    "wrong-password-G20",
+    "self-G24",
+    "input-0-G24",
+    "wrong-password-G24"
+  ],
+  "files": {
+    "g12.g168": "222b43cb9156b7e498ff67ee3a929951097aaeabc705d320380dcba294d28c81",
+    "g20.g168": "908fc06e271ad3200e7cde9c9d905f0dec432b26ebacda5a9c40d2cdb3eb31cb",
+    "g24.g168": "1a8b932c5dec7f8f4c4cde178a39235c221d0918cba3af5fd90418ce8de31762"
+  },
+  "identity": {
+    "checks": {
+      "scrypt_hkdf_aesgcm_roundtrip": true,
+      "wrong_aad_rejected": true
+    },
+    "identity": {
+      "backend_openssl": "OpenSSL 3.5.5 27 Jan 2026",
+      "cryptography": "46.0.4",
+      "cryptography_files": {
+        "file_count": 101,
+        "tree_sha256": "fca064e9be2b4d9ab37a064b1a201f24d94aef1fdf1df5544e187aec7672e1a0"
+      },
+      "distribution_version": "46.0.4",
+      "machine": "x86_64",
+      "platform": "Linux",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "python_executable_sha256": "17b78e0a93175e86f9ac03141924fd7a7f0c0c52e66b34bfa0de20ffef989df1",
+      "stdlib_openssl": "OpenSSL 3.5.5 27 Jan 2026"
+    },
+    "qualification_ciphertext_sha256": "81428919aaffd57c549f812fde7d6206333ac3a3fb2e7f41d5720db865f1c144",
+    "schema": "gold168.dependency-probe.v1",
+    "scope": "functional backend identity only; no security approval"
+  },
+  "mode": "control",
+  "schema": "gold168.dependency-pilot.v1",
+  "security_clearance": "HOLD",
+  "source_manifest_sha256": "214e53126a2e4287de137842c217eec0afd2331cd2ec0a55df6bc1a357c6864c",
+  "status": "PASS"
+}

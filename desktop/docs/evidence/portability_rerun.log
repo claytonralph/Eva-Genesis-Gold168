@@ -1,0 +1,5 @@
+x86_64 byte_order=little-endian shake_selftests=9/9 kat_checks=3600/3600 rc=0
+s390x byte_order=big-endian shake_selftests=9/9 kat_checks=3600/3600 rc=0
+aarch64 byte_order=little-endian shake_selftests=9/9 kat_checks=3600/3600 rc=0
+armhf32 byte_order=little-endian shake_selftests=9/9 kat_checks=3600/3600 rc=0
+i686_32 byte_order=little-endian shake_selftests=9/9 kat_checks=3600/3600 rc=0

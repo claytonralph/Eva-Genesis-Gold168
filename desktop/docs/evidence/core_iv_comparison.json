@@ -1,0 +1,33 @@
+{
+ "matrices": [
+  {
+   "axis": 0,
+   "variant": 0,
+   "single_scale": false,
+   "constant_offset": false,
+   "equals_circulant_2311": false
+  },
+  {
+   "axis": 0,
+   "variant": 1,
+   "single_scale": false,
+   "constant_offset": false,
+   "equals_circulant_2311": false
+  },
+  {
+   "axis": 1,
+   "variant": 0,
+   "single_scale": false,
+   "constant_offset": false,
+   "equals_circulant_2311": false
+  },
+  {
+   "axis": 1,
+   "variant": 1,
+   "single_scale": false,
+   "constant_offset": false,
+   "equals_circulant_2311": false
+  }
+ ],
+ "any_matches_core_iv_description": false
+}

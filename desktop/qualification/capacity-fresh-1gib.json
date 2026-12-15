@@ -1,0 +1,25 @@
+{
+  "frozen_unchanged": true,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "runs": [
+    {
+      "ciphertext_bytes": 1073758320,
+      "decrypt_seconds": 3.957,
+      "encrypt_seconds": 4.505,
+      "gib": 1,
+      "input_bytes": 1073741824,
+      "input_sha256": "f791a36910c91c7c55c2fb8dfc2c054a18f608c4d6482a96bcf1cae430d11f92",
+      "input_sparse": false,
+      "profile": "G20",
+      "restored_bytes": 1073741824,
+      "restored_sha256": "f791a36910c91c7c55c2fb8dfc2c054a18f608c4d6482a96bcf1cae430d11f92",
+      "source_allocated_bytes": 1073745920,
+      "source_sha256_after": "f791a36910c91c7c55c2fb8dfc2c054a18f608c4d6482a96bcf1cae430d11f92",
+      "status": "PASS"
+    }
+  ],
+  "schema": "gold168.capacity.v1",
+  "scope": "generated test data; single-file hybrid format; not security certification",
+  "status": "PASS"
+}

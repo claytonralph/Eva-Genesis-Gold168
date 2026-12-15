@@ -1,0 +1,46 @@
+=== gui_review_followup ===
+PASS reject weak password before worker
+PASS reject weak password before worker
+PASS mismatched password rejected
+PASS startup failure restores controls and nav
+PASS cancel feedback immediate
+PASS message-less cancel neutral and restores nav
+PASS close requests cancellation without destroying UI
+PASS close cancellation restores controls
+=== gui_file_workspace ===
+PASS file navigation icon
+PASS worker completes
+PASS GUI encryption produces container
+PASS password fields cleared
+PASS worker completes
+PASS GUI decryption restores exact bytes
+PASS completed progress
+PASS worker completes
+PASS GUI authentication failure
+PASS compact action visibility
+PASS all navigation visible
+PASS frozen reference unchanged
+=== gui_full_debug ===
+PASS all file controls locked during operation
+PASS file controls restored on completion
+=== gui_regression ===
+PASS first full simulated run completed
+PASS BUG-001 reset on repeated suite
+PASS BUG-001 48/900 current and 900/900 cumulative separated
+PASS BUG-003 cancellation retained after navigation
+PASS profile run has correct denominator
+PASS BUG-003 completion retained after navigation
+PASS error status retained; controls unlocked
+PASS BUG-002 verification button fully visible at 1000x770 Large
+PASS fixed action remains visible after scrolling 1000x770
+PASS qualification actions visible at 1000x770
+PASS BUG-002 verification button fully visible at 900x600 Large
+PASS fixed action remains visible after scrolling 900x600
+PASS qualification actions visible at 900x600
+PASS BUG-002 verification button fully visible at 1160x790 Large
+PASS fixed action remains visible after scrolling 1160x790
+PASS qualification actions visible at 1160x790
+PASS only display preferences persisted
+PASS About navigation
+PASS restart restores preferences but not test results
+PASS invalid preferences recover safely

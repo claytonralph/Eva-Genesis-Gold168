@@ -1,0 +1,7 @@
+# Developer kit (source only)
+
+- Python: `python -m pip install ./sdk/python` from repository root; `python -m gold168 --help`. Build wheel/source distribution with `python -m build --outdir /path/to/new/output sdk/python` (install the `build` package first).
+- Go: install the Python SDK, set `GOLD168_PYTHON` to that interpreter and run `go test -v ./...` from `sdk/go`. The module is a local adapter, not an independent cipher implementation.
+- C: `cmake -S sdk/c -B /path/to/build -DCMAKE_BUILD_TYPE=Release`, then `cmake --build /path/to/build` and `ctest --test-dir /path/to/build --output-on-failure`. OpenSSL development headers required. See `sdk/c/README.md` for static/shared and consumer builds.
+
+`gold168_kats.json` contains generated known-answer vectors. The Python SDK's `reference-data.zip` is a required frozen data resource, not a precompiled release. Generated binaries and distribution archives are not included.

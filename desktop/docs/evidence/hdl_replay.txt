@@ -1,0 +1,3 @@
+g12_enc_balanced_AB QUALIFIED True checks 59 / 59 testbench_sha_identical True rtl_sha_identical True secs 26
+g12_enc_balanced_regmask_ce QUALIFIED True checks 115 / 115 testbench_sha_identical True rtl_sha_identical True secs 54
+Icarus Verilog version 12.0 (stable) ()

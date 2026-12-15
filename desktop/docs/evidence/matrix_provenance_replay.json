@@ -1,0 +1,54 @@
+[
+ {
+  "axis": 0,
+  "variant": 0,
+  "seed": 9700,
+  "accepted_draws": 107,
+  "xors": 332,
+  "square_minor_checks": 923,
+  "equal_matrix": true,
+  "equal_inverse": true,
+  "equal_source_rows": true,
+  "equal_source_cols": true,
+  "equal_scales": true
+ },
+ {
+  "axis": 0,
+  "variant": 1,
+  "seed": 9701,
+  "accepted_draws": 111,
+  "xors": 342,
+  "square_minor_checks": 923,
+  "equal_matrix": true,
+  "equal_inverse": true,
+  "equal_source_rows": true,
+  "equal_source_cols": true,
+  "equal_scales": true
+ },
+ {
+  "axis": 1,
+  "variant": 0,
+  "seed": 9710,
+  "accepted_draws": 123,
+  "xors": 152,
+  "square_minor_checks": 69,
+  "equal_matrix": true,
+  "equal_inverse": true,
+  "equal_source_rows": true,
+  "equal_source_cols": true,
+  "equal_scales": true
+ },
+ {
+  "axis": 1,
+  "variant": 1,
+  "seed": 9711,
+  "accepted_draws": 117,
+  "xors": 157,
+  "square_minor_checks": 69,
+  "equal_matrix": true,
+  "equal_inverse": true,
+  "equal_source_rows": true,
+  "equal_source_cols": true,
+  "equal_scales": true
+ }
+]

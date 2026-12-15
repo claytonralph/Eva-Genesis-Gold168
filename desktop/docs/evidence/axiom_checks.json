@@ -1,0 +1,64 @@
+{
+ "omega_v_product_factorisation": {
+  "cases": 2000,
+  "max_ratio_multiplies": 2000,
+  "one_plus_C_multiplies": 2000,
+  "correlated_copy_controls": [
+   {
+    "n": 1,
+    "max_ratio": "2",
+    "collision_defect": "1"
+   },
+   {
+    "n": 2,
+    "max_ratio": "4",
+    "collision_defect": "3"
+   },
+   {
+    "n": 3,
+    "max_ratio": "8",
+    "collision_defect": "7"
+   },
+   {
+    "n": 4,
+    "max_ratio": "16",
+    "collision_defect": "15"
+   },
+   {
+    "n": 5,
+    "max_ratio": "32",
+    "collision_defect": "31"
+   },
+   {
+    "n": 6,
+    "max_ratio": "64",
+    "collision_defect": "63"
+   }
+  ],
+  "expected": "max ratio = N, defect = N - 1"
+ },
+ "omega_ii_t19_binary_equality": {
+  "cases": 10000,
+  "exact_equalities": 10000
+ },
+ "omega_vi_variance_identity": {
+  "cases": 2000,
+  "max_identity_residual": 5.273559366969494e-16,
+  "cauchy_schwarz_violations": 0,
+  "min_slack": 0.0006141515055122504
+ },
+ "omega_vii_attainability": {
+  "cases": 500,
+  "max_residual": 3.1086244689504383e-15,
+  "failures": 0
+ },
+ "omega_ix_centred_t18b": {
+  "sharpness_cases": 2000,
+  "sharpness_examples_exact_to_1e-9": 2000,
+  "max_condition_residual": 1.7763568394002505e-15,
+  "random_feasible_pairs": 3000,
+  "bound_violations": 0
+ },
+ "seconds": 1.02,
+ "numpy": "2.3.5"
+}

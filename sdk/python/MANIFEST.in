@@ -1,0 +1,2 @@
+include README.md LICENSE LICENSING.md sdk_integration_check.py
+include src/gold168/_suite/reference-data.zip

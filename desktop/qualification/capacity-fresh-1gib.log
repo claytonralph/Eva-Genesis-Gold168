@@ -1,0 +1,13 @@
+BEGIN 1 GiB (sparse input=False)
+1 GiB encrypt: 0%
+1 GiB encrypt: 25%
+1 GiB encrypt: 50%
+1 GiB encrypt: 75%
+1 GiB encrypt: 100%
+1 GiB decrypt: 0%
+1 GiB decrypt: 25%
+1 GiB decrypt: 50%
+1 GiB decrypt: 75%
+1 GiB decrypt: 100%
+PASS 1 GiB hash f791a36910c91c7c55c2fb8dfc2c054a18f608c4d6482a96bcf1cae430d11f92
+PASS

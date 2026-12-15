@@ -1,0 +1,75 @@
+{
+  "scope": "Unchanged research profiles, not security admission",
+  "files": {
+    "native/src/spec.json": "fffd0a8581d20af307c45745fbb0289d743d6ee8e9180c0a65a81635d1583ddf",
+    "native/src/lab168.py": "d451390b14394b2f734b43450f8be6ca7e9e9d48c4b717aa34f50583f49a7faf",
+    "native/src/circuits.json": "d8595113b1cc78b0bbc96a80a0d47ce8e2ef5f5ffda278f40ef48aa781f8b286",
+    "native/src/guarded_circuits.h": "54a17339f5d1fd54170cd279ce063b86cf98de0f65733e98c83dce245f419d3d",
+    "native/tests/vectors.json": "f4b5bed5bb4d8054d1eb362f54a3b67081823e20e1b1e16b7b6f6ad598de98ed"
+  },
+  "profiles": [
+    {
+      "name": "G12",
+      "rounds": 12,
+      "exponent": 3,
+      "inverse_exponent": 85,
+      "domain_hex": "4556412d47454e455349532f434f52452d56492f476f6c643136382f726f756e642d6b6579732f763100"
+    },
+    {
+      "name": "G16",
+      "rounds": 16,
+      "exponent": 3,
+      "inverse_exponent": 85,
+      "domain_hex": "4556412d47454e455349532f3136382d4c41422f76322f4731362f65332f7231362f726f756e642d6b6579732f763100"
+    },
+    {
+      "name": "G20",
+      "rounds": 20,
+      "exponent": 3,
+      "inverse_exponent": 85,
+      "domain_hex": "4556412d47454e455349532f3136382d4c41422f76322f4732302f65332f7232302f726f756e642d6b6579732f763100"
+    },
+    {
+      "name": "G24",
+      "rounds": 24,
+      "exponent": 3,
+      "inverse_exponent": 85,
+      "domain_hex": "4556412d47454e455349532f3136382d4c41422f76322f4732342f65332f7232342f726f756e642d6b6579732f763100"
+    },
+    {
+      "name": "H11-12",
+      "rounds": 12,
+      "exponent": 11,
+      "inverse_exponent": 104,
+      "domain_hex": "4556412d47454e455349532f3136382d4c41422f76322f4831312d31322f6531312f7231322f726f756e642d6b6579732f763100"
+    },
+    {
+      "name": "H23-12",
+      "rounds": 12,
+      "exponent": 23,
+      "inverse_exponent": 116,
+      "domain_hex": "4556412d47454e455349532f3136382d4c41422f76322f4832332d31322f6532332f7231322f726f756e642d6b6579732f763100"
+    },
+    {
+      "name": "H23-16",
+      "rounds": 16,
+      "exponent": 23,
+      "inverse_exponent": 116,
+      "domain_hex": "4556412d47454e455349532f3136382d4c41422f76322f4832332d31362f6532332f7231362f726f756e642d6b6579732f763100"
+    },
+    {
+      "name": "H126-12",
+      "rounds": 12,
+      "exponent": 126,
+      "inverse_exponent": 126,
+      "domain_hex": "4556412d47454e455349532f3136382d4c41422f76322f483132362d31322f653132362f7231322f726f756e642d6b6579732f763100"
+    },
+    {
+      "name": "H126-16",
+      "rounds": 16,
+      "exponent": 126,
+      "inverse_exponent": 126,
+      "domain_hex": "4556412d47454e455349532f3136382d4c41422f76322f483132362d31362f653132362f7231362f726f756e642d6b6579732f763100"
+    }
+  ]
+}

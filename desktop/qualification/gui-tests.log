@@ -1,0 +1,138 @@
+==== gui_regression
+PASS first full simulated run completed
+PASS BUG-001 reset on repeated suite
+PASS BUG-001 48/900 current and 900/900 cumulative separated
+PASS BUG-003 cancellation retained after navigation
+PASS profile run has correct denominator
+PASS BUG-003 completion retained after navigation
+PASS error status retained; controls unlocked
+PASS BUG-002 verification button fully visible at 1000x770 Large
+PASS fixed action remains visible after scrolling 1000x770
+PASS qualification actions visible at 1000x770
+PASS BUG-002 verification button fully visible at 900x600 Large
+PASS fixed action remains visible after scrolling 900x600
+PASS qualification actions visible at 900x600
+PASS BUG-002 verification button fully visible at 1160x790 Large
+PASS fixed action remains visible after scrolling 1160x790
+PASS qualification actions visible at 1160x790
+PASS only display preferences persisted
+PASS About navigation
+PASS restart restores preferences but not test results
+PASS invalid preferences recover safely
+==== gui_polish
+PASS official mark used by sidebar
+PASS evidence text preserved: Frozen specification
+PASS evidence text preserved: Specification 1.1
+PASS evidence text preserved: Mathematical provenance
+PASS evidence text preserved: Formal proofs
+PASS evidence text preserved: Benchmark reconciliation
+PASS evidence text preserved: Bibliography
+PASS evidence text preserved: Claims register
+PASS evidence text preserved: Specification changelog
+PASS evidence text preserved: Lean formalisation status
+PASS evidence text preserved: Reference qualification
+PASS evidence text preserved: Specification conformance
+PASS evidence text preserved: Field verification
+PASS search locates case-insensitive literal
+PASS find next advances
+PASS search missing term clears match
+PASS clear search resets cursor
+PASS compact logo at laptop window height
+PASS dashboard empty state
+PASS simulated 125% scaling verify action visible at 1160x790
+PASS simulated 125% scaling qualification controls visible at 1160x790
+PASS simulated 125% scaling navigation visible
+PASS simulated 150% scaling verify action visible at 1400x950
+PASS simulated 150% scaling qualification controls visible at 1400x950
+PASS simulated 150% scaling navigation visible
+==== gui_polaris
+PASS explicit mapping Test key (32 bytes)
+PASS explicit mapping Recorded input (21 bytes)
+PASS explicit mapping Expected output (21 bytes)
+PASS explicit mapping Expanded-key SHA-256
+PASS initial load failure read-only
+PASS initial failure message
+PASS recovery restores original text
+PASS later failure read-only
+PASS later failure message
+PASS successful recovery read-only
+PASS derived coverage total
+PASS application restarts
+PASS frozen membership and hashes unchanged
+==== gui_modern
+PASS all five navigation icons loaded
+PASS official emblem loaded
+PASS G12 tab selects correct frozen fixture list
+PASS G12 active tab exclusive
+PASS G20 tab selects correct frozen fixture list
+PASS G20 active tab exclusive
+PASS G24 tab selects correct frozen fixture list
+PASS G24 active tab exclusive
+PASS verified result fixed and visible
+PASS 900x600 Large: profile controls visible
+PASS 900x600 Large: result and verification fixed while scrolling
+PASS 900x600 Large: suite controls visible
+PASS 900x600 Large: complete navigation visible
+PASS 1000x770 Large: profile controls visible
+PASS 1000x770 Large: result and verification fixed while scrolling
+PASS 1000x770 Large: suite controls visible
+PASS 1000x770 Large: complete navigation visible
+PASS 1160x790 Large: profile controls visible
+PASS 1160x790 Large: result and verification fixed while scrolling
+PASS 1160x790 Large: suite controls visible
+PASS 1160x790 Large: complete navigation visible
+PASS evidence remains read only
+==== gui_prototype
+PASS official version title
+PASS previous disabled at start
+PASS next selects second fixture
+PASS previous selects first fixture
+PASS next disabled at end
+PASS profile resets browsing position
+PASS JSON official product label
+PASS CSV metadata matches verified result
+PASS CSV does not expose raw fixture values
+PASS copy preserves original evidence
+PASS copy disabled on load error
+PASS copy reenabled after recovery
+PASS compact large text browsing controls visible
+PASS frozen hashes unchanged
+==== gui_file_workspace
+PASS file navigation icon
+PASS worker completes
+PASS GUI encryption produces container
+PASS password fields cleared
+PASS worker completes
+PASS GUI decryption restores exact bytes
+PASS completed progress
+PASS worker completes
+PASS GUI authentication failure
+PASS compact action visibility
+PASS all navigation visible
+PASS frozen reference unchanged
+==== gui_full_debug
+PASS all file controls locked during operation
+PASS file controls restored on completion
+OUTPUT /tmp/gold-debug/patched-smoke
+PASS startup and fixture page
+PASS G12 selected verification
+PASS G20 selected verification
+PASS G24 selected verification
+PASS all fixture fields read-only
+PASS cancel suite
+PASS GUI full suite 900/900
+PASS GUI metadata export
+PASS evidence Frozen specification
+PASS evidence Specification 1.1
+PASS evidence Mathematical provenance
+PASS evidence Formal proofs
+PASS evidence Benchmark reconciliation
+PASS evidence Bibliography
+PASS evidence Claims register
+PASS evidence Specification changelog
+PASS evidence Lean formalisation status
+PASS evidence Reference qualification
+PASS evidence Specification conformance
+PASS evidence Field verification
+PASS large text setting
+PASS wrap setting

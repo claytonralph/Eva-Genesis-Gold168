@@ -1,0 +1,12 @@
+GOLD168 1.0 Prototype - installed Windows functional acceptance
+
+1. Close GOLD168 and extract this ZIP completely to a new folder.
+2. Double-click RUN-WINDOWS-TESTS.cmd. No administrator rights needed.
+3. Wait until the console reports Overall: PASS or FAIL. Several test windows may open and close.
+4. Return the GOLD168-acceptance-*.zip indicated in the console, even if a test fails.
+
+This runs the existing installed source tests with the interpreter recorded by the test installer.
+The report and logs are saved in a new folder in your user profile. The source is not modified,
+no dependencies are downloaded and only generated test data are used. POSIX-specific tests may
+be skipped on Windows. The tests do not certify cryptographic security or standalone installation.
+Close other work before running and check the returned ZIP for private paths before sharing it.

@@ -1,0 +1,19 @@
+{
+ "kats": 900,
+ "encrypt_ok": 900,
+ "decrypt_ok": 900,
+ "expanded_key_hash_ok": 900,
+ "matrices_rebuilt_from_cauchy_equal_stored": true,
+ "normative_files_byte_identical_to_1_0": {
+  "SPECIFICATION.md": true,
+  "spec.json": true,
+  "PROFILE_FREEZE.json": true,
+  "lab168.py": true,
+  "gold168.c": true,
+  "gold168.h": true,
+  "params.h": true,
+  "generate_params.py": true,
+  "qualify.py": true
+ },
+ "all_ok": true
+}

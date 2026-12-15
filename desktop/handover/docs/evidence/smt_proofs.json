@@ -1,0 +1,101 @@
+{
+ "z3_version": "4.13.0",
+ "results": [
+  {
+   "statement": "GF(2^7): a*b = b*a",
+   "status": "PROVED",
+   "seconds": 0.46
+  },
+  {
+   "statement": "GF(2^7): (a*b)*c = a*(b*c)",
+   "status": "UNKNOWN",
+   "seconds": 600.01
+  },
+  {
+   "statement": "GF(2^7): a*(b+c) = a*b + a*c",
+   "status": "PROVED",
+   "seconds": 4.55
+  },
+  {
+   "statement": "GF(2^7): 1*a = a",
+   "status": "PROVED",
+   "seconds": 0.01
+  },
+  {
+   "statement": "GF(2^7): no zero divisors (a,b != 0 -> a*b != 0)",
+   "status": "PROVED",
+   "seconds": 0.02
+  },
+  {
+   "statement": "GF(2^7): a != 0 -> a^127 = 1 (multiplicative group order 127)",
+   "status": "PROVED",
+   "seconds": 0.08
+  },
+  {
+   "statement": "Frobenius: (a+b)^2 = a^2 + b^2",
+   "status": "PROVED",
+   "seconds": 0.05
+  },
+  {
+   "statement": "S-box inverse: (a^3)^85 = a",
+   "status": "PROVED",
+   "seconds": 0.09
+  },
+  {
+   "statement": "S-box inverse: (a^85)^3 = a",
+   "status": "PROVED",
+   "seconds": 0.06
+  },
+  {
+   "statement": "S-box injective: a^3 = b^3 -> a = b",
+   "status": "PROVED",
+   "seconds": 0.1
+  },
+  {
+   "statement": "Gold identity: (y+a)^3 = y^3 + a*y^2 + a^2*y + a^3",
+   "status": "PROVED",
+   "seconds": 0.86
+  },
+  {
+   "statement": "fixed points of x^3 are exactly {0,1}",
+   "status": "PROVED",
+   "seconds": 0.01
+  },
+  {
+   "statement": "transvection involution: tau(tau(a)) = a",
+   "status": "PROVED",
+   "seconds": 0.01
+  },
+  {
+   "statement": "transvection GF(2)-linear: tau(a+b) = tau(a)+tau(b)",
+   "status": "PROVED",
+   "seconds": 0.01
+  },
+  {
+   "statement": "transvection preserves zero/non-zero",
+   "status": "PROVED",
+   "seconds": 0.09
+  },
+  {
+   "statement": "transvection fixes exactly the hyperplane bit1 = 0",
+   "status": "PROVED",
+   "seconds": 0.01
+  },
+  {
+   "statement": "frozen exponent pair: (a^11)^104 = a",
+   "status": "PROVED",
+   "seconds": 0.09
+  },
+  {
+   "statement": "frozen exponent pair: (a^23)^116 = a",
+   "status": "PROVED",
+   "seconds": 0.18
+  },
+  {
+   "statement": "frozen exponent pair: (a^126)^126 = a",
+   "status": "PROVED",
+   "seconds": 0.32
+  }
+ ],
+ "all_proved": false
+}

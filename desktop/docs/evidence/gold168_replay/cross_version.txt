@@ -1,0 +1,7 @@
+python3.11 run1 hashseed=1 rc=0 kats_sha=539defc27e519358 qual_sha=badf7b24adc9c98c secs=5.0
+python3.11 run2 hashseed=2 rc=0 kats_sha=539defc27e519358 qual_sha=badf7b24adc9c98c secs=3.48
+python3.12 run1 hashseed=1 rc=0 kats_sha=539defc27e519358 qual_sha=badf7b24adc9c98c secs=3.41
+python3.12 run2 hashseed=2 rc=0 kats_sha=539defc27e519358 qual_sha=badf7b24adc9c98c secs=3.97
+python3.13 run1 hashseed=1 rc=0 kats_sha=539defc27e519358 qual_sha=badf7b24adc9c98c secs=3.93
+python3.13 run2 hashseed=2 rc=0 kats_sha=539defc27e519358 qual_sha=badf7b24adc9c98c secs=3.43
+frozen: kats_sha=539defc27e519358 qual_sha=badf7b24adc9c98c

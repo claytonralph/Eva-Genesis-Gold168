@@ -1,0 +1,43 @@
+sanitizer replay passed
+{
+  "field_products": 16384,
+  "mds_minors": [
+    {
+      "axis": 0,
+      "group": 0,
+      "size": 6,
+      "nonzero_minors": 923
+    },
+    {
+      "axis": 0,
+      "group": 1,
+      "size": 6,
+      "nonzero_minors": 923
+    },
+    {
+      "axis": 1,
+      "group": 0,
+      "size": 4,
+      "nonzero_minors": 69
+    },
+    {
+      "axis": 1,
+      "group": 1,
+      "size": 4,
+      "nonzero_minors": 69
+    }
+  ],
+  "inherited_kats": 9,
+  "gold_vectors": 900,
+  "native": {
+    "gcc": {
+      "comparisons": 3600,
+      "invalid_cases": 8
+    },
+    "clang": {
+      "comparisons": 3600,
+      "invalid_cases": 8
+    }
+  },
+  "sanitizer_comparisons": 1800
+}

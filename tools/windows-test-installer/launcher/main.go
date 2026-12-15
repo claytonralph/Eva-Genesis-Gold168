@@ -1,0 +1,7 @@
+package main
+import("os";"os/exec";"path/filepath";"strings";"syscall";"fmt";"unsafe")
+var message = syscall.NewLazyDLL("user32.dll").NewProc("MessageBoxW")
+func msg(s string){a,_:=syscall.UTF16PtrFromString(s); b,_:=syscall.UTF16PtrFromString("GOLD168 1.0 Prototype");message.Call(0,uintptr(unsafe.Pointer(a)),uintptr(unsafe.Pointer(b)),0x10)}
+func cleanEnv() []string {var a []string; for _,v:=range os.Environ(){k:=strings.ToUpper(strings.SplitN(v,"=",2)[0]); if !strings.HasPrefix(k,"PYTHON") {a=append(a,v)}};return append(a,"PYTHONDONTWRITEBYTECODE=1","PYTHONNOUSERSITE=1")}
+func run() error {exe,e:=os.Executable();if e!=nil{return e};root:=filepath.Dir(exe);data,e:=os.ReadFile(filepath.Join(root,"python-path.txt"));if e!=nil{return e};py:=strings.TrimSpace(string(data));if !filepath.IsAbs(py)||!strings.EqualFold(filepath.Base(py),"pythonw.exe"){return fmt.Errorf("invalid installed Python path")}; src:=filepath.Join(root,"source"); log,e:=os.OpenFile(filepath.Join(root,"application.log"),os.O_CREATE|os.O_WRONLY|os.O_TRUNC,0600);if e!=nil{return e};defer log.Close();for _,args:=range [][]string{{"-I","-B",filepath.Join(src,"scripts","verify_package.py")},{"-B",filepath.Join(src,"main.py")}} {c:=exec.Command(py,args...);c.Dir=src;c.Env=cleanEnv();c.Stdout=log;c.Stderr=log;c.SysProcAttr=&syscall.SysProcAttr{HideWindow:true,CreationFlags:0x08000000};if e=c.Run();e!=nil{return fmt.Errorf("GOLD168 could not start or exited with an error. See %s: %w",log.Name(),e)}};return nil}
+func main(){if e:=run();e!=nil{msg(e.Error())}}

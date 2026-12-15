@@ -1,0 +1,5 @@
+x86_64 (gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.) byte_order=little-endian shake_selftests=9/9 kat_checks=3600/3600 rc=0 secs=1.43
+s390x (s390x-linux-gnu-gcc (Ubuntu 13.3.0-6ubun) byte_order=big-endian shake_selftests=9/9 kat_checks=3600/3600 rc=0 secs=3.37
+aarch64 (aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ub) byte_order=little-endian shake_selftests=9/9 kat_checks=3600/3600 rc=0 secs=1.54
+armhf32 (arm-linux-gnueabihf-gcc (Ubuntu 13.3.0-6) byte_order=little-endian shake_selftests=9/9 kat_checks=3600/3600 rc=0 secs=2.91
+i686_32 (i686-linux-gnu-gcc (Ubuntu 13.3.0-6ubunt) byte_order=little-endian shake_selftests=9/9 kat_checks=3600/3600 rc=0 secs=4.07

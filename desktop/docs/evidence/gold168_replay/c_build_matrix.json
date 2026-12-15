@@ -1,0 +1,110 @@
+{
+ "builds": {
+  "gcc -O0": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 1.825
+  },
+  "gcc -O1": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 1.181
+  },
+  "gcc -O2": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 1.133
+  },
+  "gcc -O3": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 0.421
+  },
+  "gcc -Os": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 1.339
+  },
+  "gcc -O3 -march=native": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 0.31
+  },
+  "gcc -O2 -fno-strict-aliasing -fwrapv": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 1.203
+  },
+  "clang -O0": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 1.942
+  },
+  "clang -O1": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 0.62
+  },
+  "clang -O2": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 0.26
+  },
+  "clang -O3": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 0.263
+  },
+  "clang -Os": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 0.636
+  },
+  "clang -O3 -march=native": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 0.238
+  },
+  "clang -O2 -fno-strict-aliasing -fwrapv": {
+   "built": true,
+   "kat_checks_passed": 3600,
+   "kat_checks": 3600,
+   "seconds": 0.306
+  }
+ },
+ "static_analysis": {
+  "gcc -fanalyzer": {
+   "exit": 0,
+   "diagnostics": 0,
+   "output": ""
+  },
+  "clang --analyze": {
+   "exit": 0,
+   "diagnostics": 0,
+   "output": ""
+  },
+  "gcc -Wconversion -Wsign-conversion -Wshadow -Wcast-qual": {
+   "exit": 0,
+   "diagnostics": 0,
+   "output": ""
+  },
+  "cppcheck --enable=all": {
+   "exit": 0,
+   "diagnostics": 0,
+   "output": ""
+  }
+ }
+}
