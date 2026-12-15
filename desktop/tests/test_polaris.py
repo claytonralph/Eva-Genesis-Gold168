@@ -36,7 +36,7 @@ class Polaris(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             root=Path(t)/'source';root.mkdir(); out=Path(t)/'other'
             with self.assertRaises(ValueError):new_output_dir(root/'new',root)
-            self.assertEqual(new_output_dir(out,root),out)
+            self.assertEqual(new_output_dir(out,root),out.resolve())
             with self.assertRaises(FileExistsError):external_new_path(out,root)
     def test_archive_no_overwrite(self):
         with tempfile.TemporaryDirectory() as t:

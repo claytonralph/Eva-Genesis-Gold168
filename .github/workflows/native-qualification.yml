@@ -84,6 +84,17 @@ jobs:
         & "$root/packaging/windows/BUILD-COMPLETE.ps1" -OutputDirectory $out -PythonExecutable $env:GOLD168_PYTHON -InnoCompiler $compiler
         if (-not (Test-Path "$out/installer/GOLD168-1.0-Prototype-Setup.exe" -PathType Leaf)) { throw 'Installer missing' }
         if (-not (Test-Path "$out/GOLD168-1.0-Windows-Portable.zip" -PathType Leaf)) { throw 'Portable missing' }
+    - name: Print failed source suite logs
+      if: ${{ failure() }}
+      shell: pwsh
+      run: |
+        $dir = "$env:RUNNER_TEMP/g168-windows/source-suites"
+        if (Test-Path -LiteralPath $dir) {
+          Get-ChildItem -LiteralPath $dir -Filter *.log -File | ForEach-Object {
+            Write-Host "=== $($_.Name) ==="
+            Get-Content -LiteralPath $_.FullName -Tail 100
+          }
+        }
     - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
       if: ${{ always() }}
       with:

@@ -14,7 +14,7 @@ class FullDebugTests(unittest.TestCase):
             src=Path(t)/'source'; src.write_bytes(b'x')
             with patch.object(model,'ROOT',root),patch.object(model,'HANDOVER',root/'handover'),patch.object(model.sys,'executable',str(runtime/'bin/python3')):
                 with self.assertRaises(VaultError):_paths(src,runtime/'new.g168')
-                self.assertEqual(_paths(src,Path(t)/'new.g168')[1],Path(t)/'new.g168')
+                self.assertEqual(_paths(src,Path(t)/'new.g168')[1],(Path(t)/'new.g168').resolve())
     def test_separate_reference_root_protected(self):
         with tempfile.TemporaryDirectory() as t:
             p=Path(t); ref=p/'reference'; ref.mkdir(); src=p/'input'; src.write_bytes(b'x')
