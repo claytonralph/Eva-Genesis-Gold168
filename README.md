@@ -1,24 +1,158 @@
-# GOLD168 1.0 Prototype
+# EVA-GENESIS | GOLD168
 
-**EVA-GENESIS · VTM Labs · Designed by Dr. Ralph Clayton**
+<p align="center">
+  <img src="docs/media/gold168-banner.svg" alt="EVA-GENESIS GOLD168 1.0 Prototype — Designed by Dr. Ralph Clayton, VTM Labs" width="100%">
+</p>
 
-GOLD168 is an offline desktop file-encryption application with G12, G20 and G24 profiles, authenticated file containers, a test-vector laboratory, and qualification tools. This repository contains source code and reproducibility materials, not a binary release.
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-c8a65a?style=flat-square" alt="Apache 2.0"></a>
+  <a href="#gold168-desktop"><img src="https://img.shields.io/badge/GOLD168-1.0%20Prototype-c8a65a?style=flat-square" alt="1.0 Prototype"></a>
+  <a href="#developer-sdk"><img src="https://img.shields.io/badge/SDK-Python%20%7C%20Go%20%7C%20C-263c55?style=flat-square" alt="Python, Go, C SDKs"></a>
+  <a href="desktop/docs/GOLD168-WHITE-PAPER.pdf"><img src="https://img.shields.io/badge/White%20paper-PDF-c8a65a?style=flat-square" alt="White paper"></a>
+  <a href="https://github.com/claytonralph/Eva-Genesis-Gold168/actions"><img src="https://github.com/claytonralph/Eva-Genesis-Gold168/actions/workflows/native-qualification.yml/badge.svg" alt="Native qualification workflow status"></a>
+</p>
 
-## Repository structure
+<p align="center">
+  <a href="#gold168-desktop">Desktop</a> · <a href="#architecture">Technology</a> · <a href="#developer-sdk">SDK</a> · <a href="#scientific-research">Research</a> · <a href="#engineering-evidence">Evidence</a> · <a href="#build-and-qualification">Build</a> · <a href="#vtm-labs-ecosystem">Ecosystem</a> · <a href="#support-vtm-labs">Donate</a>
+</p>
 
-| Path | Contents |
+**GOLD168 is an experimental symmetric cryptographic architecture and offline desktop file-encryption application, with a 168-bit block permutation, three round profiles and a hybrid authenticated file container.** The project brings together mathematical specifications, reproducible reference implementations, developer SDKs and a graphical application for practical evaluation.
+
+Original architecture, invention and development: **Dr. Ralph Clayton | [VTM Labs](https://vtmlabs.top/)**.
+
+## GOLD168 desktop
+
+<p align="center">
+  <a href="desktop/qualification/files-linux.png"><img src="desktop/qualification/files-linux.png" alt="Actual GOLD168 file encryption workspace on Linux" width="100%"></a>
+</p>
+
+<p align="center"><em>Recorded GOLD168 desktop application capture.</em></p>
+
+| Capability | Description |
 | --- | --- |
-| `desktop/` | Frozen desktop source, graphical assets, 900 vectors, specifications, Lean formalisation, white paper, tests and native packaging scripts |
-| `sdk/python/` | Python SDK and CLI source, packaging metadata, integration checks |
-| `sdk/go/` | Go CLI adapter and integration tests (local module namespace) |
-| `sdk/c/` | C reference library, CMake install/export configuration and consumer example |
-| `developer/` | Developer guide and known-answer vectors |
-| `tools/windows-test-installer/` | Source of the Python-dependent graphical test installer and launcher |
-| `tools/windows-acceptance/` | Installed Windows application test runner |
-| `tools/dependency-migration/` | Dependency comparison tools and generated public interoperability fixtures |
-| `.github/workflows/` | Manually triggered native build and qualification jobs |
+| File encryption and decryption | Offline single-file workflow using the authenticated G168FILE v1 container |
+| Profiles | G12, G20 and G24, with G20 as the interface default |
+| Password protection | scrypt key derivation, random per-file seed and authenticated wrapping |
+| File handling | Progress, cancellation, no-clobber output publication and a 32 GiB format limit |
+| Fixture laboratory | 900 recorded known-answer vectors with reference comparisons |
+| Qualification and evidence | Built-in checks, report export, evidence library and settings |
 
-## Run from source
+<table>
+<tr><td width="50%"><a href="desktop/qualification/fixtures-linux.png"><img src="desktop/qualification/fixtures-linux.png" alt="Actual fixture laboratory"></a></td><td width="50%"><a href="desktop/qualification/qualification-linux.png"><img src="desktop/qualification/qualification-linux.png" alt="Actual qualification workspace"></a></td></tr>
+<tr><td align="center"><b>Fixture laboratory</b></td><td align="center"><b>Qualification workspace</b></td></tr>
+</table>
+
+### Availability
+
+This is the public **source repository**, not a binary release. The Python-dependent Windows graphical test installer has been reported installed and running on a Windows PC. The standalone frozen Windows installer, macOS build and complete native Windows suite are not yet qualified. Linux functional qualification is recorded.
+
+<p align="center">
+  <a href="#run-from-source"><img src="https://img.shields.io/badge/Run-from%20source-c8a65a?style=for-the-badge" alt="Run from source"></a>
+  <a href="https://github.com/claytonralph/Eva-Genesis-Gold168/actions"><img src="https://img.shields.io/badge/Native-builds-263c55?style=for-the-badge" alt="Native builds"></a>
+  <a href="https://github.com/claytonralph/Eva-Genesis-Gold168/releases"><img src="https://img.shields.io/badge/Releases-GitHub-263c55?style=for-the-badge" alt="GitHub releases"></a>
+</p>
+
+[Desktop guide](desktop/README.md) · [File format](desktop/FILE_FORMAT.md) · [Native host checklist](desktop/NATIVE-HOST-CHECKLIST.md)
+
+## Architecture
+
+<p align="center">
+  <img src="docs/media/gold168-architecture.svg" alt="GOLD168 block permutation components and hybrid file protection architecture" width="100%">
+</p>
+
+| Parameter | Specification |
+| --- | --- |
+| Block size | 168 bits (21 bytes) |
+| Master key | 256 bits (32 bytes) |
+| State | 24 seven-bit words arranged in a 4 × 6 grid |
+| Algebraic field | GF(2⁷), polynomial x⁷ + x + 1 |
+| Nonlinear layer | Cubic power map |
+| Diffusion | Alternating row and column transformations |
+| Key expansion | Domain-separated SHAKE256 |
+| Profiles | G12 (12 rounds), G20 (20 rounds), G24 (24 rounds) |
+
+The desktop file container uses GOLD168 as part of the authenticated seed-wrapping construction. File payloads are encrypted with AES-256-GCM; this is not a pure GOLD168 payload mode. scrypt and HKDF-SHA256 provide key derivation. The raw block permutation is separate from the authenticated file format.
+
+[Specification 1.1](desktop/handover/docs/SPECIFICATION_1.1.md) · [Original reference specification](desktop/handover/reference/SPECIFICATION.md) · [G168FILE v1](desktop/FILE_FORMAT.md)
+
+## Developer SDK
+
+| Module | Purpose | Documentation |
+| --- | --- | --- |
+| Python | File-encryption SDK, command-line interface and package source | [Python SDK](sdk/python/README.md) |
+| Go | CLI-backed integration adapter | [Go SDK](sdk/go/README.md) |
+| C | Raw-block reference library, static/shared CMake package | [C SDK](sdk/c/README.md) |
+| Developer kit | Integration guide and generated known-answer vectors | [Developer guide](developer/README.md) |
+
+### Python
+
+From the repository root, with CPython 3.11 or later:
+
+```sh
+python -m pip install ./sdk/python
+python -m gold168 --help
+```
+
+The Python SDK is available here as source. Registry publication is not configured.
+
+### Go
+
+Install the Python SDK and set `GOLD168_PYTHON` to that interpreter. From `sdk/go`:
+
+```sh
+go test -v ./...
+```
+
+The Go adapter uses the Python CLI, not an independent cipher implementation. The module namespace remains `gold168.local/sdk` until a public module namespace is deliberately adopted.
+
+### C / CMake
+
+With CMake and OpenSSL development headers:
+
+```sh
+cmake -S sdk/c -B /path/to/build -DCMAKE_BUILD_TYPE=Release
+cmake --build /path/to/build
+ctest --test-dir /path/to/build --output-on-failure
+```
+
+The C module implements the raw-block reference; it is not the authenticated file container. See the [C SDK guide](sdk/c/README.md) for shared/static installation and external consumer builds.
+
+## Scientific research
+
+**EVA-GENESIS GOLD168 — Experimental Symmetric Cryptographic Architecture**  
+Dr. Ralph Clayton · VTM Labs · 2026
+
+<p align="center">
+  <a href="desktop/docs/GOLD168-WHITE-PAPER.pdf"><img src="https://img.shields.io/badge/Read%20the-Scientific%20White%20Paper-c8a65a?style=for-the-badge" alt="Read the scientific white paper PDF"></a>
+</p>
+
+| Resource | Access |
+| --- | --- |
+| Scientific white paper | [PDF](desktop/docs/GOLD168-WHITE-PAPER.pdf) · [Source text](desktop/docs/white_paper/WHITE_PAPER.md) |
+| Mathematical specification | [Specification 1.1](desktop/handover/docs/SPECIFICATION_1.1.md) |
+| Formal proof documentation | [Proofs](desktop/handover/docs/FORMAL_PROOFS.md) · [Lean status](desktop/handover/docs/LEAN_STATUS.md) |
+| Scientific claims and limitations | [Claims register](desktop/handover/docs/CLAIMS_REGISTER.md) |
+| Provenance and bibliography | [Mathematical provenance](desktop/handover/docs/MATHEMATICAL_PROVENANCE.md) · [Bibliography](desktop/handover/docs/BIBLIOGRAPHY.md) |
+
+<p align="center">
+  <a href="desktop/docs/white_paper/figures/fig2_grid.png"><img src="desktop/docs/white_paper/figures/fig2_grid.png" alt="Grid diffusion figure from the GOLD168 white paper" width="85%"></a>
+</p>
+
+## Engineering evidence
+
+<p align="center">
+  <img src="docs/media/gold168-evidence.svg" alt="Recorded local qualification: 80 unit tests, 900 vectors, 1800 C comparisons and 2 Go integration tests" width="100%">
+</p>
+
+These are recorded local qualification results, not a claim that the hosted native workflow has passed. See the [repository validation record](REPOSITORY-VALIDATION.md), [desktop qualification report](desktop/QUALIFICATION_REPORT.md) and [GUI qualification](desktop/GUI_FINAL_QUALIFICATION.md) for scope and historical evidence.
+
+### Security and research scope
+
+GOLD168 has undergone extensive mathematical, functional and implementation testing. No full-round cryptographic break has been identified in testing to date; known structural and reduced-round weaknesses remain. Independent review, dependency clearance and physical 32 GiB filesystem qualification remain open. The C reference is not constant-time. Use generated or non-confidential data for qualification. Functional tests and CI builds do not establish cryptographic security. See [SECURITY.md](SECURITY.md) and the [claims register](desktop/handover/docs/CLAIMS_REGISTER.md).
+
+## Build and qualification
+
+### Run from source
 
 Install CPython 3.11 or later with Tcl/Tk. From the repository root:
 
@@ -30,18 +164,78 @@ python -B desktop/main.py
 
 On Windows use `desktop/START-GOLD168.cmd` after installing the dependencies. For Linux and macOS see `desktop/start-gold168.sh`. Keep generated files outside `desktop/`: its SHA-256 manifest covers the entire tree. Do not edit the manifest merely to bypass an integrity failure. Git line-ending conversion is disabled to preserve those hashes.
 
-## Tests and builds
+### Tests and native builds
 
-From `desktop/`, run `python -B -m unittest discover -s tests -v`. For the complete GUI and unit suites use `python -B scripts/qualify_native_source.py /path/to/new/external/results` from a graphical session (Xvfb on headless Linux). See [native build instructions](desktop/NATIVE-HOST-CHECKLIST.md). SDK usage is documented in each SDK directory and [developer/README.md](developer/README.md).
+From `desktop/`, run `python -B -m unittest discover -s tests -v`. For complete GUI and unit suites use `python -B scripts/qualify_native_source.py /path/to/new/external/results` from a graphical session (Xvfb on headless Linux).
 
-GitHub Actions: open **Actions → GOLD168 native qualification → Run workflow** and select jobs. The Windows job builds a frozen standalone application and Inno Setup installer; Linux/macOS jobs build portable native bundles. Other jobs exercise SDKs, the dependency migration pilot and Lean. All outputs are temporary CI artifacts, not published GitHub Releases. No run is triggered automatically on push. Native jobs use the existing 46.0.4 functional control, not a security-cleared backend. The proposed 51.0.1 migration is a separate qualification job. GUI availability, runner storage and toolchain installation can affect results.
+Open [GitHub Actions](https://github.com/claytonralph/Eva-Genesis-Gold168/actions) → **GOLD168 native qualification** → **Run workflow** and select jobs.
 
-## Security and status
+| Job | Purpose |
+| --- | --- |
+| Windows | Frozen standalone application and Inno Setup installer |
+| Linux | Native portable bundle |
+| macOS | ARM64 native portable bundle |
+| SDK | Python, Go and C integration checks |
+| Dependency | Updated backend migration pilot |
+| Lean | Mathematical formalisation compilation |
 
-GOLD168 has undergone extensive mathematical, functional and implementation testing. No full-round cryptographic break has been identified in testing to date; known structural and reduced-round weaknesses remain. Independent review, dependency clearance and physical 32 GiB filesystem qualification remain open. The C reference is not constant-time. Use generated or non-confidential data for qualification. Functional tests and CI builds do not establish cryptographic security. See [SECURITY.md](SECURITY.md), [file format](desktop/FILE_FORMAT.md) and [scientific claims register](desktop/handover/docs/CLAIMS_REGISTER.md).
+All outputs are temporary CI artifacts, not published GitHub Releases. No run is triggered automatically on push. Native jobs use the existing 46.0.4 functional control, not a security-cleared backend. The proposed 51.0.1 migration is a separate qualification job. GUI availability, runner storage and toolchain installation can affect results.
 
-The Python-dependent test installer has been reported installed and running on a Windows PC; the standalone frozen installer, macOS build and complete native Windows suite are not yet qualified. No binaries or release assets are distributed here.
+### Repository structure
 
-## Licensing
+| Path | Contents |
+| --- | --- |
+| `desktop/` | Frozen application source, branding, specifications, Lean formalisation, white paper, tests and packaging scripts |
+| `sdk/python/` | Python SDK, CLI and packaging metadata |
+| `sdk/go/` | Go CLI adapter and integration tests |
+| `sdk/c/` | C reference library, CMake install/export configuration and consumer example |
+| `developer/` | Developer guide and known-answer vectors |
+| `tools/windows-test-installer/` | Python-dependent graphical test installer and launcher source |
+| `tools/windows-acceptance/` | Installed Windows application test runner |
+| `tools/dependency-migration/` | Dependency comparison tools and generated public interoperability fixtures |
+| `.github/workflows/` | Manually triggered native build and qualification jobs |
 
-Copyright 2026 Dr. Ralph Clayton / VTM Labs. The original GOLD168 source code and project documentation in this distribution are licensed under the Apache License, Version 2.0 (SPDX: Apache-2.0). Third-party materials retain their own applicable licences and notices. Official branding remains reserved; no trademark permission is granted beyond Apache-2.0 section 6. See [LICENSE](LICENSE) and [third-party inventory](desktop/licensing/README.md). No registry publishing is configured. The Go module remains `gold168.local/sdk` until a public module namespace is deliberately adopted.
+## VTM Labs ecosystem
+
+<p align="center">
+  <a href="https://vtmlabs.top/"><img src="https://img.shields.io/badge/Official%20website-VTM%20Labs-c8a65a?style=for-the-badge" alt="VTM Labs official website"></a>
+  <a href="https://github.com/claytonralph"><img src="https://img.shields.io/badge/GitHub-Dr.%20Ralph%20Clayton-263c55?style=for-the-badge" alt="Dr. Ralph Clayton GitHub"></a>
+</p>
+
+| Project | Focus |
+| --- | --- |
+| [EVA-GENESIS GOLD168](https://github.com/claytonralph/Eva-Genesis-Gold168) | Symmetric architecture, file encryption and reference SDKs |
+| [EVA-GALAXY GUARDIAN / FK-1](https://github.com/claytonralph/Eva-Galaxy) | Continuously renewed hybrid secure channels |
+| [FK-1 Developer SDK](https://github.com/claytonralph/Eva-Galaxy-FK01) | Go library and Python integration |
+| [EVA-GALAXY KEYFORGE](https://github.com/claytonralph/Eva-Galaxy-KEYFORGE) | Cryptographic randomness and entropy engineering |
+| [EVA-GALAXY VAULT](https://github.com/claytonralph/EVA-Galaxy--VAULT) | Offline encrypted archives |
+| [EVA-GALAXY FK1-Hyper](https://github.com/claytonralph/Eva-Galaxy-FK1-Hyper) | Related communications project |
+
+Related FK-1 scientific publications: [Technical white paper on Zenodo](https://zenodo.org/records/24844622) · [Consolidated scientific research](https://zenodo.org/records/24853925). These publications concern FK-1, not GOLD168.
+
+## Support VTM Labs
+
+Support independent scientific research, open-source development and laboratory hardware acquisition.
+
+<p align="center">
+  <a href="#support-vtm-labs"><img src="https://img.shields.io/badge/Donate-Zcash%20%7C%20Bitcoin%20%7C%20Litecoin-c8a65a?style=for-the-badge" alt="Support VTM Labs"></a>
+</p>
+
+| Cryptocurrency | Donation address |
+| --- | --- |
+| Zcash (ZEC) | `t1g4FKjmc4jxvVKZVRYesgHjzryFJx7SwPE` |
+| Bitcoin (BTC) | `bc1qtwyqjs53ea3hfhnwer49zag5w6wnqezf3rljxp` |
+| Litecoin (LTC) | `ltc1qhsjqh3lt6uvg6h7upx959rkml070yk7ul99f9m` |
+
+These are the donation addresses published by [EVA-GALAXY](https://github.com/claytonralph/Eva-Galaxy#support-vtm-labs). Use the corresponding native cryptocurrency network and verify the address before sending. Contributions are voluntary.
+
+## Licence
+
+Copyright 2026 Dr. Ralph Clayton / VTM Labs. The original GOLD168 source code and project documentation in this distribution are licensed under the [Apache License, Version 2.0](LICENSE) (SPDX: Apache-2.0). Third-party materials retain their own applicable licences and notices. Official branding remains reserved; no trademark permission is granted beyond Apache-2.0 section 6. See the [third-party inventory](desktop/licensing/README.md).
+
+<p align="center">
+  <img src="desktop/assets/gold168-mark-112.png" width="72" alt="GOLD168 official emblem"><br>
+  <b>EVA-GENESIS · GOLD168</b><br>
+  <a href="https://vtmlabs.top/">VTM Labs</a> · <a href="https://github.com/claytonralph/Eva-Galaxy">EVA-GALAXY</a> · <a href="https://github.com/claytonralph/Eva-Genesis-Gold168">GOLD168</a><br>
+  © 2026 Dr. Ralph Clayton
+</p>
