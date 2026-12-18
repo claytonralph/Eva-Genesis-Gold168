@@ -1,0 +1,19 @@
+{
+  "archive_sha256": "5d52f3c47dae28101ecf83137392c779997eece0dabf6deb0a34fbf53ba4edca",
+  "artifact_id": 17271406044,
+  "candidate_commit": "44bcdfb7ebd533a384a255eda85f7efb79a4e1a4",
+  "codesign_exit": 1,
+  "gatekeeper_exit": 3,
+  "installed_fixture_vectors_passed": 900,
+  "installed_named_checks_passed": 25,
+  "installed_regular_files": 370,
+  "installed_report_sha256": "008176f52b021837d722633ef6b54e2b4aad19f1740a2da45a2e8df4eba86fd1",
+  "installed_typed_entries": 457,
+  "launcher_and_removal": "PASS",
+  "native_runner_installation": "PASS",
+  "platform": "macos-arm64",
+  "run_id": 50396431543,
+  "schema": "gold168.native-installed-acceptance-summary.v1",
+  "scope": "Hosted runner installed application acceptance; no independent cryptographic certification or consumer clean-machine distribution claim",
+  "signing_status": "UNSIGNED / Gatekeeper rejected"
+}

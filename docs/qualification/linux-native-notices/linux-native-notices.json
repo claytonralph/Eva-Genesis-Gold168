@@ -1,0 +1,293 @@
+{
+  "files": [
+    {
+      "file": "_internal/_cffi_backend.cpython-314-x86_64-linux-gnu.so",
+      "sha256": "7d1eff7fbb874ee72228fd426103da2b9eef528979156077bdec736d5b4f61a2",
+      "status": "UNMATCHED"
+    },
+    {
+      "file": "_internal/libX11.so.6",
+      "notice": "libx11-6_amd64.copyright.txt",
+      "notice_sha256": "0b380a7fd5b2228f26e9585e56f14812efd3350f3df307507d2bc055dfd8de3e",
+      "package": "libx11-6:amd64",
+      "sha256": "edd2ddf6e00a81c40b8645f7dbb6d6603c6a0a78d583bdbe7491d8a84de6e3b6",
+      "source_package": "libx11",
+      "source_version": "2:1.8.7-1ubuntu0.1",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "2:1.8.7-1ubuntu0.1"
+    },
+    {
+      "file": "_internal/libXau.so.6",
+      "notice": "libxau6_amd64.copyright.txt",
+      "notice_sha256": "118dd263a7b91c8f21c489f949bf13281dff9e766deea92b829dac4dce66601a",
+      "package": "libxau6:amd64",
+      "sha256": "8040da3f8516c1acfe39f04ff022480cdb273705ba5e7a4ca70bbdb1527cd67a",
+      "source_package": "libxau",
+      "source_version": "1:1.0.9-1build6",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "1:1.0.9-1build6"
+    },
+    {
+      "file": "_internal/libXdmcp.so.6",
+      "notice": "libxdmcp6_amd64.copyright.txt",
+      "notice_sha256": "1bcbb50f8603fe8b86d330bfa460b772ea04fbd3c70e4499f0768b5340b9fd6e",
+      "package": "libxdmcp6:amd64",
+      "sha256": "667d97d6da16016400ab10de9f83ef4ab209ceb6adf68ff9650225ec13e723b0",
+      "source_package": "libxdmcp",
+      "source_version": "1:1.1.3-0ubuntu6",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "1:1.1.3-0ubuntu6"
+    },
+    {
+      "file": "_internal/libXext.so.6",
+      "notice": "libxext6_amd64.copyright.txt",
+      "notice_sha256": "bc57e445ca1d9fe082c8d54189dd411ff26caa8552c9c63d44ea06a982f32124",
+      "package": "libxext6:amd64",
+      "sha256": "2907e6a996465de5b32a0dd10534d4416b87f1dee5670aaa7b19301a1fc93f44",
+      "source_package": "libxext",
+      "source_version": "2:1.3.4-1build2",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "2:1.3.4-1build2"
+    },
+    {
+      "file": "_internal/libXft.so.2",
+      "notice": "libxft2_amd64.copyright.txt",
+      "notice_sha256": "5960983c962c864d7d73eae6bb9b3b06c1940a23fc6d22ce10ef0f0cde8fd48d",
+      "package": "libxft2:amd64",
+      "sha256": "368eee2879589cb6716f03ba23dee35b97faa0a4102c715776c7224bef8e3164",
+      "source_package": "xft",
+      "source_version": "2.3.6-1build1",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "2.3.6-1build1"
+    },
+    {
+      "file": "_internal/libXrender.so.1",
+      "notice": "libxrender1_amd64.copyright.txt",
+      "notice_sha256": "ed2a78123a5076b4f11da38cb1ffb85b5cb9fdc26b5746c517b1d7e7a9029704",
+      "package": "libxrender1:amd64",
+      "sha256": "5cabe611491af463891e31f1fe339aa9d596ab67a742ad43fcc9b4badb202af8",
+      "source_package": "libxrender",
+      "source_version": "1:0.9.10-1.1ubuntu0.1",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "1:0.9.10-1.1ubuntu0.1"
+    },
+    {
+      "file": "_internal/libXss.so.1",
+      "notice": "libxss1_amd64.copyright.txt",
+      "notice_sha256": "3ebbe713ac6980aefc18dcf407c94f51bbf02852463294bbb6dc1ee1f9fad9c3",
+      "package": "libxss1:amd64",
+      "sha256": "1e165bf4777952eb9bb34c93f12e4fbd5de082a7f88a3c39fcd05e87dd8ddb07",
+      "source_package": "libxss",
+      "source_version": "1:1.2.3-1build3",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "1:1.2.3-1build3"
+    },
+    {
+      "file": "_internal/libbrotlicommon.so.1",
+      "notice": "libbrotli1_amd64.copyright.txt",
+      "notice_sha256": "24a64e5bb83d0960d1835696a1e23c0896ad6055b0ca47c66ab0eb9a766324b1",
+      "package": "libbrotli1:amd64",
+      "sha256": "f8cd338ec62f719333abd5cba29a6e0bdb4597dfdffed000ffb868b47e02f2e9",
+      "source_package": "brotli",
+      "source_version": "1.1.0-2ubuntu0.1",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "1.1.0-2ubuntu0.1"
+    },
+    {
+      "file": "_internal/libbrotlidec.so.1",
+      "notice": "libbrotli1_amd64.copyright.txt",
+      "notice_sha256": "24a64e5bb83d0960d1835696a1e23c0896ad6055b0ca47c66ab0eb9a766324b1",
+      "package": "libbrotli1:amd64",
+      "sha256": "d5060475e7259904af3600d01e809710305b296441815bcaa540119a66530a70",
+      "source_package": "brotli",
+      "source_version": "1.1.0-2ubuntu0.1",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "1.1.0-2ubuntu0.1"
+    },
+    {
+      "file": "_internal/libbsd.so.0",
+      "notice": "libbsd0_amd64.copyright.txt",
+      "notice_sha256": "978426553ab7b9cfb4503d98e578a77b8c3142c099100aa9791fd21be5a95f97",
+      "package": "libbsd0:amd64",
+      "sha256": "e86cd4f0019f42c2ba5e60602e0edc8694d2948377d98c3654d0f6bddb5254bb",
+      "source_package": "libbsd",
+      "source_version": "0.12.1-1build1.1",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "0.12.1-1build1.1"
+    },
+    {
+      "file": "_internal/libbz2.so.1.0",
+      "notice": "libbz2-1.0_amd64.copyright.txt",
+      "notice_sha256": "832ed535ff3c3d025a8d2348eb1b697b89addcf2eaadbc17650262040b9145e2",
+      "package": "libbz2-1.0:amd64",
+      "sha256": "cc08c9f50a8009ffd6391e0116a100369b11ca9238fa52392c019e6645b122a1",
+      "source_package": "bzip2",
+      "source_version": "1.0.8-5.1ubuntu0.1",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "1.0.8-5.1ubuntu0.1"
+    },
+    {
+      "file": "_internal/libcrypto.so.3",
+      "notice": "libssl3t64_amd64.copyright.txt",
+      "notice_sha256": "6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35",
+      "package": "libssl3t64:amd64",
+      "sha256": "6866ed711dab8927e1bf82bf1cd30e828bdfc34f3cc1e83b1c9eb01ce6c37d9a",
+      "source_package": "openssl",
+      "source_version": "3.0.13-0ubuntu3.16",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "3.0.13-0ubuntu3.16"
+    },
+    {
+      "file": "_internal/libexpat.so.1",
+      "notice": "libexpat1_amd64.copyright.txt",
+      "notice_sha256": "60919fe1a156395ff14511bb6ff79756c50ade2fff59ac60c9bae1d8a7fe6292",
+      "package": "libexpat1:amd64",
+      "sha256": "072ae554df205fdea5da6491ad04d431253b6c311610a039a9293e8c3c50f717",
+      "source_package": "expat",
+      "source_version": "2.6.1-2ubuntu0.7",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "2.6.1-2ubuntu0.7"
+    },
+    {
+      "file": "_internal/libffi.so.8",
+      "notice": "libffi8_amd64.copyright.txt",
+      "notice_sha256": "737ff68f0eb104d3b0d96b291c3a8f40a775a3ec2b53f9b2e4bcfe3188bde118",
+      "package": "libffi8:amd64",
+      "sha256": "00f593fe192f2851b8ce23b25cec2488d769beb5a8f63e8c9e563071e1075153",
+      "source_package": "libffi",
+      "source_version": "3.4.6-1build1",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "3.4.6-1build1"
+    },
+    {
+      "file": "_internal/libfontconfig.so.1",
+      "notice": "libfontconfig1_amd64.copyright.txt",
+      "notice_sha256": "b215a61cdd3e62b5b17cc28b1852c78acb3dd38be0fb30706f7efc050dba91db",
+      "package": "libfontconfig1:amd64",
+      "sha256": "a94b4059b27766f563894c8f7e61762b6f6b2e25c59ef36b730164d4b75c6c98",
+      "source_package": "fontconfig",
+      "source_version": "2.15.0-1.1ubuntu2",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "2.15.0-1.1ubuntu2"
+    },
+    {
+      "file": "_internal/libfreetype.so.6",
+      "notice": "libfreetype6_amd64.copyright.txt",
+      "notice_sha256": "ce6d766883ea111e7f47acc09e9d49be8827daa6a03f2c2707243a425d41f0e9",
+      "package": "libfreetype6:amd64",
+      "sha256": "992dac80abe3a3854f3eb2668da4207c029664ceca5f122ddb46e2a8169e9499",
+      "source_package": "freetype",
+      "source_version": "2.13.2+dfsg-1ubuntu0.2",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "2.13.2+dfsg-1ubuntu0.2"
+    },
+    {
+      "file": "_internal/libgcc_s.so.1",
+      "notice": "libgcc-s1_amd64.copyright.txt",
+      "notice_sha256": "20390f8a6f3b1e4d7cb45dd8652dabb259bbef688cbad839bcdb0b9ba7252f79",
+      "package": "libgcc-s1:amd64",
+      "sha256": "d93224d2b0dab4247598be683adca02f5cf00586f99c187579cd7e92058fb7cb",
+      "source_package": "gcc-14",
+      "source_version": "14.2.0-4ubuntu2~24.04.1",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "14.2.0-4ubuntu2~24.04.1"
+    },
+    {
+      "file": "_internal/liblzma.so.5",
+      "notice": "liblzma5_amd64.copyright.txt",
+      "notice_sha256": "a2dc8fac0f496e1c58aff67018cf0c6b88336316afa5642f9335b71642e28aa8",
+      "package": "liblzma5:amd64",
+      "sha256": "26b37d25f7ca2a2d348de8ecabacda12e921cd933b21fa069a179760db77219d",
+      "source_package": "xz-utils",
+      "source_version": "5.6.1+really5.4.5-1ubuntu0.4",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "5.6.1+really5.4.5-1ubuntu0.4"
+    },
+    {
+      "file": "_internal/libmd.so.0",
+      "notice": "libmd0_amd64.copyright.txt",
+      "notice_sha256": "4365ef6255ad553fce69dd4bc0e093472c5d0e41b8ea493a545cc926ce171aa6",
+      "package": "libmd0:amd64",
+      "sha256": "423e18586b6ea740f4465afd64f7a9a4cb7264ed979c8e7256f9085af5345fef",
+      "source_package": "libmd",
+      "source_version": "1.1.0-2build1.1",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "1.1.0-2build1.1"
+    },
+    {
+      "file": "_internal/libpng16.so.16",
+      "notice": "libpng16-16t64_amd64.copyright.txt",
+      "notice_sha256": "4620d402b97601a910946acccbbe2e15bdffac11615bf9046520990d3b00f2b9",
+      "package": "libpng16-16t64:amd64",
+      "sha256": "89c0c6569a8c00480d451401ad4c0a74942e62dc57f229a970592fdc5adb29e8",
+      "source_package": "libpng1.6",
+      "source_version": "1.6.43-5ubuntu0.7",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "1.6.43-5ubuntu0.7"
+    },
+    {
+      "file": "_internal/libpython3.14.so.1.0",
+      "sha256": "5031f41599dd6597e878d132aeaa5f6bbbe3fea993adf8eec1025a1d94174c86",
+      "status": "UNMATCHED"
+    },
+    {
+      "file": "_internal/libssl.so.3",
+      "notice": "libssl3t64_amd64.copyright.txt",
+      "notice_sha256": "6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35",
+      "package": "libssl3t64:amd64",
+      "sha256": "a40e7b67489bbd257e432c700ff8f6a1ad796425b5eccecdc2930127fdd86624",
+      "source_package": "openssl",
+      "source_version": "3.0.13-0ubuntu3.16",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "3.0.13-0ubuntu3.16"
+    },
+    {
+      "file": "_internal/libtcl8.6.so",
+      "notice": "libtcl8.6_amd64.copyright.txt",
+      "notice_sha256": "e925aa8863f0c9eda3625ce2cb16c0d5017fca248c5bd6af97006df5d9c6199c",
+      "package": "libtcl8.6:amd64",
+      "sha256": "2d072235d4a518cb02fd8c6a2dd052119545a9a4406cb69e8cdeef156571dec2",
+      "source_package": "tcl8.6",
+      "source_version": "8.6.14+dfsg-1build1",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "8.6.14+dfsg-1build1"
+    },
+    {
+      "file": "_internal/libtk8.6.so",
+      "notice": "libtk8.6_amd64.copyright.txt",
+      "notice_sha256": "55756939bc322e1ddb187794a0deb8bdf72349ecba34b429446782cd04ea4cef",
+      "package": "libtk8.6:amd64",
+      "sha256": "1f2c8a80fc92fb02ead07853e397d247f3b9316b58f78782e4e5d9ac8e9fe728",
+      "source_package": "tk8.6",
+      "source_version": "8.6.14-1build1",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "8.6.14-1build1"
+    },
+    {
+      "file": "_internal/libz.so.1",
+      "notice": "zlib1g_amd64.copyright.txt",
+      "notice_sha256": "9e5b96d63773a5d177ba264254390f792be07e41748ebd94730981c6cac31cc6",
+      "package": "zlib1g:amd64",
+      "sha256": "f61677c7bdb7c2aa2a243ea781bfd16afcb361cede7b4ef76127a9d8eb9a5242",
+      "source_package": "zlib",
+      "source_version": "1:1.3.dfsg-3.1ubuntu2.3",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "1:1.3.dfsg-3.1ubuntu2.3"
+    },
+    {
+      "file": "_internal/libzstd.so.1",
+      "notice": "libzstd1_amd64.copyright.txt",
+      "notice_sha256": "35e85e8e9bbb71492c5f5dddf39ed65b68775a02ad8d710c25d097b497f06c49",
+      "package": "libzstd1:amd64",
+      "sha256": "0a2128bc10841fb29e76d08d945864dfb0b6a66da5df6df5d8299197439e54bb",
+      "source_package": "libzstd",
+      "source_version": "1.5.5+dfsg2-2build1.1",
+      "status": "EXACT_HOST_FILE_AND_NOTICE",
+      "version": "1.5.5+dfsg2-2build1.1"
+    }
+  ],
+  "matched": 25,
+  "schema": "gold168.linux-native-notice-matching.v1",
+  "scope": "Only byte-identical current host library files and their packaged notices; other components and redistribution review remain open",
+  "unmatched": 2
+}

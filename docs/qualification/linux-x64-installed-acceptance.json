@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "6f8198d363193bcc2adf4c42e0954f75e44e7597fb45b787bfa009cc2068e398",
+  "artifact_id": 17269433865,
+  "candidate_commit": "44bcdfb7ebd533a384a255eda85f7efb79a4e1a4",
+  "installed_fixture_vectors_passed": 900,
+  "installed_named_checks_passed": 25,
+  "installed_regular_files": 495,
+  "installed_report_sha256": "b432bb15b5db8f1dfe55517fa65c267b1effcea432f69490a62f36273c490470",
+  "installed_typed_entries": 573,
+  "launcher_and_removal": "PASS",
+  "native_runner_installation": "PASS",
+  "platform": "linux-x64",
+  "run_id": 50396431543,
+  "schema": "gold168.native-installed-acceptance-summary.v1",
+  "scope": "Hosted runner installed application acceptance; no independent cryptographic certification or consumer clean-machine distribution claim"
+}

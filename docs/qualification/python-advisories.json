@@ -1,0 +1,128 @@
+{
+  "packages": [
+    {
+      "all_release_files_yanked": false,
+      "name": "altgraph",
+      "osv_advisories": [],
+      "pypi_advisories": [],
+      "version": "0.17.5"
+    },
+    {
+      "all_release_files_yanked": false,
+      "name": "certifi",
+      "osv_advisories": [],
+      "pypi_advisories": [],
+      "version": "2026.11.20"
+    },
+    {
+      "all_release_files_yanked": false,
+      "name": "cffi",
+      "osv_advisories": [],
+      "pypi_advisories": [],
+      "version": "2.1.1"
+    },
+    {
+      "all_release_files_yanked": false,
+      "name": "cryptography",
+      "osv_advisories": [],
+      "pypi_advisories": [],
+      "version": "51.0.1"
+    },
+    {
+      "all_release_files_yanked": false,
+      "name": "macholib",
+      "osv_advisories": [],
+      "pypi_advisories": [],
+      "version": "1.16.4"
+    },
+    {
+      "all_release_files_yanked": false,
+      "name": "packaging",
+      "osv_advisories": [],
+      "pypi_advisories": [],
+      "version": "26.4"
+    },
+    {
+      "all_release_files_yanked": false,
+      "name": "pefile",
+      "osv_advisories": [],
+      "pypi_advisories": [],
+      "version": "2024.8.26"
+    },
+    {
+      "all_release_files_yanked": false,
+      "name": "pycparser",
+      "osv_advisories": [],
+      "pypi_advisories": [],
+      "version": "3.12"
+    },
+    {
+      "all_release_files_yanked": false,
+      "name": "pyinstaller",
+      "osv_advisories": [],
+      "pypi_advisories": [],
+      "version": "6.22.3"
+    },
+    {
+      "all_release_files_yanked": false,
+      "name": "pyinstaller-hooks-contrib",
+      "osv_advisories": [],
+      "pypi_advisories": [],
+      "version": "2026.11"
+    },
+    {
+      "all_release_files_yanked": false,
+      "name": "pywin32-ctypes",
+      "osv_advisories": [],
+      "pypi_advisories": [],
+      "version": "0.2.3"
+    },
+    {
+      "all_release_files_yanked": false,
+      "name": "setuptools",
+      "osv_advisories": [],
+      "pypi_advisories": [],
+      "version": "84.2.1"
+    }
+  ],
+  "platforms": {
+    "linux-x64": {
+      "altgraph": "0.17.5",
+      "cffi": "2.1.1",
+      "cryptography": "51.0.1",
+      "packaging": "26.4",
+      "pycparser": "3.12",
+      "pyinstaller": "6.22.3",
+      "pyinstaller-hooks-contrib": "2026.11",
+      "setuptools": "84.2.1"
+    },
+    "macos-arm64": {
+      "altgraph": "0.17.5",
+      "certifi": "2026.11.20",
+      "cffi": "2.1.1",
+      "cryptography": "51.0.1",
+      "macholib": "1.16.4",
+      "packaging": "26.4",
+      "pycparser": "3.12",
+      "pyinstaller": "6.22.3",
+      "pyinstaller-hooks-contrib": "2026.11",
+      "setuptools": "84.2.1"
+    },
+    "windows": {
+      "altgraph": "0.17.5",
+      "cffi": "2.1.1",
+      "cryptography": "51.0.1",
+      "packaging": "26.4",
+      "pefile": "2024.8.26",
+      "pycparser": "3.12",
+      "pyinstaller": "6.22.3",
+      "pyinstaller-hooks-contrib": "2026.11",
+      "pywin32-ctypes": "0.2.3",
+      "setuptools": "84.2.1"
+    }
+  },
+  "schema": "gold168.python-advisory-scan.v1",
+  "scope": "Exact recorded build-toolchain versions, including runtime dependencies; not native-library or cryptographic clearance",
+  "status": "NO_ADVISORIES_RETURNED",
+  "utc": "2026-12-18T21:55:17.613677+00:00"
+}
