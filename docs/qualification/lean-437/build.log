@@ -1,0 +1,35 @@
+✔ [3/17] Built Gold168.Basic (65s)
+✔ [5/17] Built Gold168.Cipher (465ms)
+✔ [7/17] Built Gold168.Transvection (3.5s)
+✔ [9/17] Built Gold168.Matrices (13s)
+✔ [11/17] Built Gold168.PowerMaps (105s)
+ℹ [13/17] Built Gold168.Audit (133ms)
+info: Gold168/Audit.lean:15:0: 'Gold168.no_small_factor' depends on axioms: [propext, Classical.choice]
+info: Gold168/Audit.lean:16:0: 'Gold168.mul_comm'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gold168/Audit.lean:17:0: 'Gold168.no_zero_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gold168/Audit.lean:18:0: 'Gold168.order_127_chk' depends on axioms: [propext, Classical.choice]
+info: Gold168/Audit.lean:19:0: 'Gold168.mul_assoc_chk' depends on axioms: [propext, Classical.choice, mul_assoc_chk._native.native_decide.ax_1_1]
+info: Gold168/Audit.lean:20:0: 'Gold168.mul_distrib_chk' depends on axioms: [propext, Classical.choice, mul_distrib_chk._native.native_decide.ax_1_1]
+info: Gold168/Audit.lean:21:0: 'Gold168.cube_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gold168/Audit.lean:22:0: 'Gold168.cube_right_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gold168/Audit.lean:23:0: 'Gold168.pair_11_104_chk' depends on axioms: [propext, Classical.choice]
+info: Gold168/Audit.lean:24:0: 'Gold168.gold_identity_chk' depends on axioms: [propext, Classical.choice]
+info: Gold168/Audit.lean:25:0: 'Gold168.cube_fixed_points_chk' depends on axioms: [propext, Classical.choice]
+info: Gold168/Audit.lean:26:0: 'Gold168.cycles_cube_chk' depends on axioms: [propext, Classical.choice, cycles_cube_chk._native.native_decide.ax_1_1]
+info: Gold168/Audit.lean:27:0: 'Gold168.degrees_chk' depends on axioms: [propext, Classical.choice, degrees_chk._native.native_decide.ax_1_1]
+info: Gold168/Audit.lean:28:0: 'Gold168.tau_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gold168/Audit.lean:29:0: 'Gold168.tau_gf2_linear_chk' depends on axioms: [propext, Classical.choice]
+info: Gold168/Audit.lean:30:0: 'Gold168.tau_not_field_linear' depends on axioms: [propext, Classical.choice]
+info: Gold168/Audit.lean:31:0: 'Gold168.cauchy_00' depends on axioms: [propext, Classical.choice]
+info: Gold168/Audit.lean:32:0: 'Gold168.inverse_00' depends on axioms: [propext, Classical.choice]
+info: Gold168/Audit.lean:33:0: 'Gold168.mds_00' depends on axioms: [propext, Classical.choice, mds_00._native.native_decide.ax_1_1]
+info: Gold168/Audit.lean:34:0: 'Gold168.mds_10' depends on axioms: [propext, Classical.choice, mds_10._native.native_decide.ax_1_1]
+info: Gold168/Audit.lean:35:0: 'Gold168.basis_roundtrip_chk' depends on axioms: [propext,
+ Classical.choice,
+ basis_roundtrip_chk._native.native_decide.ax_1_1]
+info: Gold168/Audit.lean:36:0: 'Gold168.decrypt_encrypt' depends on axioms: [propext]
+info: Gold168/Audit.lean:37:0: 'Gold168.xorKey_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gold168/Audit.lean:38:0: 'Gold168.domain_key_injective' depends on axioms: [propext]
+info: Gold168/Audit.lean:39:0: 'Gold168.frozen_domains_distinct' does not depend on any axioms
+✔ [15/17] Built Gold168 (138ms)
+Build completed successfully (17 jobs).

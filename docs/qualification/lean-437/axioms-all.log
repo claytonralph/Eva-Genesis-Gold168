@@ -1,0 +1,81 @@
+'Gold168.allBelow_spec' depends on axioms: [propext, Quot.sound]
+'Gold168.anyBelow_spec' depends on axioms: [propext, Quot.sound]
+'Gold168.no_small_factor' depends on axioms: [propext, Classical.choice]
+'Gold168.mul_closed_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.mul_comm_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.mul_comm'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold168.mul_one_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.no_zero_divisors_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.no_zero_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold168.inverse_exists_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.order_127_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.frobenius_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.mul_assoc_chk' depends on axioms: [propext,
+ Classical.choice,
+ Gold168.mul_assoc_chk._native.native_decide.ax_1_1]
+'Gold168.mul_distrib_chk' depends on axioms: [propext,
+ Classical.choice,
+ Gold168.mul_distrib_chk._native.native_decide.ax_1_1]
+'Gold168.dec_enc_rounds' depends on axioms: [propext]
+'Gold168.decrypt_encrypt' depends on axioms: [propext]
+'Gold168.xorKey_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold168.domain_key_injective' depends on axioms: [propext]
+'Gold168.frozen_domains_distinct' does not depend on any axioms
+'Gold168.cauchy_00' depends on axioms: [propext, Classical.choice]
+'Gold168.points_00' does not depend on any axioms
+'Gold168.inverse_00' depends on axioms: [propext, Classical.choice]
+'Gold168.mds_00' depends on axioms: [propext, Classical.choice, Gold168.mds_00._native.native_decide.ax_1_1]
+'Gold168.minor_count_00' depends on axioms: [propext,
+ Classical.choice,
+ Gold168.minor_count_00._native.native_decide.ax_1_1]
+'Gold168.cauchy_01' depends on axioms: [propext, Classical.choice]
+'Gold168.points_01' does not depend on any axioms
+'Gold168.inverse_01' depends on axioms: [propext, Classical.choice]
+'Gold168.mds_01' depends on axioms: [propext, Classical.choice, Gold168.mds_01._native.native_decide.ax_1_1]
+'Gold168.minor_count_01' depends on axioms: [propext,
+ Classical.choice,
+ Gold168.minor_count_01._native.native_decide.ax_1_1]
+'Gold168.cauchy_10' depends on axioms: [propext, Classical.choice]
+'Gold168.points_10' does not depend on any axioms
+'Gold168.inverse_10' depends on axioms: [propext, Classical.choice]
+'Gold168.mds_10' depends on axioms: [propext, Classical.choice, Gold168.mds_10._native.native_decide.ax_1_1]
+'Gold168.minor_count_10' depends on axioms: [propext,
+ Classical.choice,
+ Gold168.minor_count_10._native.native_decide.ax_1_1]
+'Gold168.cauchy_11' depends on axioms: [propext, Classical.choice]
+'Gold168.points_11' does not depend on any axioms
+'Gold168.inverse_11' depends on axioms: [propext, Classical.choice]
+'Gold168.mds_11' depends on axioms: [propext, Classical.choice, Gold168.mds_11._native.native_decide.ax_1_1]
+'Gold168.minor_count_11' depends on axioms: [propext,
+ Classical.choice,
+ Gold168.minor_count_11._native.native_decide.ax_1_1]
+'Gold168.basis_roundtrip_chk' depends on axioms: [propext,
+ Classical.choice,
+ Gold168.basis_roundtrip_chk._native.native_decide.ax_1_1]
+'Gold168.cube_inv_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.inv_cube_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.pair_11_104_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.pair_23_116_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.pair_126_126_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.cube_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold168.cube_right_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold168.gold_identity_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.cube_fixed_points_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.cycles_cube_chk' depends on axioms: [propext,
+ Classical.choice,
+ Gold168.cycles_cube_chk._native.native_decide.ax_1_1]
+'Gold168.cycles_11_chk' depends on axioms: [propext,
+ Classical.choice,
+ Gold168.cycles_11_chk._native.native_decide.ax_1_1]
+'Gold168.cycles_126_chk' depends on axioms: [propext,
+ Classical.choice,
+ Gold168.cycles_126_chk._native.native_decide.ax_1_1]
+'Gold168.degrees_chk' depends on axioms: [propext, Classical.choice, Gold168.degrees_chk._native.native_decide.ax_1_1]
+'Gold168.tau_involution_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.tau_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gold168.tau_closed_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.tau_gf2_linear_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.tau_zero_nonzero_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.tau_fixed_set_chk' depends on axioms: [propext, Classical.choice]
+'Gold168.tau_fixed_count' depends on axioms: [propext, Classical.choice]
+'Gold168.tau_not_field_linear' depends on axioms: [propext, Classical.choice]

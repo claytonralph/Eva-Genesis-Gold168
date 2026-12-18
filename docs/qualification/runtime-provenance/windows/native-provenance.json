@@ -1,0 +1,1766 @@
+{
+  "bundled_notice_files": {
+    "CPython/LICENSE.txt": "935cf13e19f8c31b497d20b05d73623431a226b230c3599bc30fa3348979bc68",
+    "PyInstaller/pyinstaller-6.22.3.dist-info/licenses/COPYING.txt": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64",
+    "altgraph/altgraph-0.17.5.dist-info/LICENSE": "6c194d6db0c64d45535d10c95142b9b0cda7b7dcc7f1ddee302b3d536f3dbe46",
+    "cffi/cffi-2.1.1.dist-info/licenses/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63",
+    "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb",
+    "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+    "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE.BSD": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb",
+    "packaging/packaging-26.4.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+    "packaging/packaging-26.4.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "packaging/packaging-26.4.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+    "pefile/pefile-2024.8.26.dist-info/LICENSE": "b44409c067c6da52bfb54bb6624fb11a7b52157c3a13ae1400232f8196e86ad3",
+    "pycparser/pycparser-3.12.dist-info/licenses/LICENSE": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90",
+    "pyinstaller-hooks-contrib/pyinstaller_hooks_contrib-2026.11.dist-info/licenses/LICENSE": "91d0baaff00773038e72c0a1fc9d5d2d38706b7a2b9c04f34296608f931b9cd0",
+    "pywin32-ctypes/pywin32_ctypes-0.2.3.dist-info/LICENSE.txt": "dfa83b3e2709adfcdb838d9ad55823ca674abb780e60563d9dd9544ccbf785e9",
+    "setuptools/setuptools-84.2.1.dist-info/licenses/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+    "setuptools/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE": "ade78d04982d69972d444a8e14a94f87a2334dd3855cc80348ea8e240aa0df2d",
+    "setuptools/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+    "setuptools/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE": "458502e12d97bbf64438606a20044aa85eb05fb0a8a807bb35dbec253fd1fc04",
+    "setuptools/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+    "setuptools/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE": "9755a18519666e5f0f4cae3daad3d7012bcae48a600b31237d75e9fe134e6683",
+    "setuptools/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d",
+    "setuptools/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+    "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+    "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+    "setuptools/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6",
+    "setuptools/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+    "setuptools/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+    "setuptools/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d"
+  },
+  "bundled_notice_inventory_sha256": "f6e0c26ff9d1c740349a91d569d7a90b1d8d9b62e5cdc6ab348c9e9fd8c1f60d",
+  "host_openssl": "OpenSSL 3.5.10 1 Dec 2026",
+  "matched": 26,
+  "native_files": [
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Windows, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "14.51.36247.0"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "vcruntime140.dll",
+          "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/VCRUNTIME140.dll",
+      "same_basename_sources": [
+        {
+          "name": "vcruntime140.dll",
+          "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "vcruntime140.dll",
+          "sha256": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0",
+          "source": "WINDOWS_SYSTEM32"
+        },
+        {
+          "name": "vcruntime140.dll",
+          "sha256": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140.dll",
+          "sha256": "fae8113c9ee6178b94a1ff2f137d50e14f0365197880394609f17804e834d67b",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140.dll",
+          "sha256": "4ab24a8ca1a0d8b96b71ae75352d813e4060edf7767a0c28aac1c4c7ca5814a9",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140.dll",
+          "sha256": "82d5dc084df1518d65731a79a9b85bc57aaed5c7ba32deedc52684c03e74e107",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140.dll",
+          "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140.dll",
+          "sha256": "3dd51ceefab6c79e5c22b72bf2c11da7d28f390fc4b7852cc71656a61f51f261",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140.dll",
+          "sha256": "270ba17bf89cc2eb6e6ce536eb78e4614ab5499f653ab7e07fe9e3d33bf3b6e3",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140.dll",
+          "sha256": "391cc4fab267cf4a3f492d1b5f5e5592d556a8b7e6c612a6a71b687bc9fd8383",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        }
+      ],
+      "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Windows, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "14.51.36247.0"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "vcruntime140_1.dll",
+          "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/VCRUNTIME140_1.dll",
+      "same_basename_sources": [
+        {
+          "name": "vcruntime140_1.dll",
+          "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "vcruntime140_1.dll",
+          "sha256": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63",
+          "source": "WINDOWS_SYSTEM32"
+        },
+        {
+          "name": "vcruntime140_1.dll",
+          "sha256": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140_1.dll",
+          "sha256": "5f16105ba46c4715e85da47d3a0cec48a0d8ac7d7837a934a0f63fc5ed26365c",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140_1.dll",
+          "sha256": "05addd8e4899a6fdd357c15bc2c5a9fec8277d1670e63a6e536a57dfe5660ee3",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140_1.dll",
+          "sha256": "1767462b9b67e36b95b13b37db96abb4eac288bc0653054c7a840effdc283775",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140_1.dll",
+          "sha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140_1.dll",
+          "sha256": "3667158e396e409345578d93e82167594e45626941daa8766ac17e062c4f214f",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140_1.dll",
+          "sha256": "f3754fc6ec87bcf84e05f3287b5de7bd305a30a0e1db7d478cb6353600682784",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        },
+        {
+          "name": "vcruntime140_1.dll",
+          "sha256": "5d53e275b5d8fe0c317ce1cacef7f42005dcea0c671bc0718e8c44cf7574c0aa",
+          "source": "VISUAL_STUDIO_X64_REDIST"
+        }
+      ],
+      "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e"
+    },
+    {
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "_bz2.pyd",
+          "sha256": "6a85fcb38e8085ea0d11c43b2507bdbb2b493ce869b6ce0cddb1c027790b8e62",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/_bz2.pyd",
+      "same_basename_sources": [
+        {
+          "name": "_bz2.pyd",
+          "sha256": "6a85fcb38e8085ea0d11c43b2507bdbb2b493ce869b6ce0cddb1c027790b8e62",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "6a85fcb38e8085ea0d11c43b2507bdbb2b493ce869b6ce0cddb1c027790b8e62"
+    },
+    {
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "_cffi_backend.cp314-win_amd64.pyd",
+          "sha256": "9e99b2184c60f21a88cafc374386ded3559e8694ed7cf111f2869e066d303334",
+          "source": "CFFI_PYPI_WHEEL"
+        }
+      ],
+      "file": "GOLD168/_internal/_cffi_backend.cp314-win_amd64.pyd",
+      "same_basename_sources": [
+        {
+          "name": "_cffi_backend.cp314-win_amd64.pyd",
+          "sha256": "9e99b2184c60f21a88cafc374386ded3559e8694ed7cf111f2869e066d303334",
+          "source": "CFFI_PYPI_WHEEL"
+        }
+      ],
+      "sha256": "9e99b2184c60f21a88cafc374386ded3559e8694ed7cf111f2869e066d303334"
+    },
+    {
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "_ctypes.pyd",
+          "sha256": "3e934dd40386d47440609a03dc5c6562b237641a3b88ed14ea7fde38148f62e6",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/_ctypes.pyd",
+      "same_basename_sources": [
+        {
+          "name": "_ctypes.pyd",
+          "sha256": "3e934dd40386d47440609a03dc5c6562b237641a3b88ed14ea7fde38148f62e6",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "3e934dd40386d47440609a03dc5c6562b237641a3b88ed14ea7fde38148f62e6"
+    },
+    {
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "_decimal.pyd",
+          "sha256": "f1afa71cd986fa8c2fa0baf9c06d9c2aa706c441c0b15bc7916d9be37d3646d3",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/_decimal.pyd",
+      "same_basename_sources": [
+        {
+          "name": "_decimal.pyd",
+          "sha256": "f1afa71cd986fa8c2fa0baf9c06d9c2aa706c441c0b15bc7916d9be37d3646d3",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "f1afa71cd986fa8c2fa0baf9c06d9c2aa706c441c0b15bc7916d9be37d3646d3"
+    },
+    {
+      "embedded_version_markers": [
+        "OpenSSL 3.0.0"
+      ],
+      "exact_matches": [
+        {
+          "name": "_hashlib.pyd",
+          "sha256": "d6c1a2850a0c82244213342c4a033428a2ce81c77c295635b6f244d95671e5b3",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/_hashlib.pyd",
+      "same_basename_sources": [
+        {
+          "name": "_hashlib.pyd",
+          "sha256": "d6c1a2850a0c82244213342c4a033428a2ce81c77c295635b6f244d95671e5b3",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "d6c1a2850a0c82244213342c4a033428a2ce81c77c295635b6f244d95671e5b3"
+    },
+    {
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "_lzma.pyd",
+          "sha256": "805b2ed6207e859d848aa5e2e5cf555aefdbebef4a4b914738b2d881abbba078",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/_lzma.pyd",
+      "same_basename_sources": [
+        {
+          "name": "_lzma.pyd",
+          "sha256": "805b2ed6207e859d848aa5e2e5cf555aefdbebef4a4b914738b2d881abbba078",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "805b2ed6207e859d848aa5e2e5cf555aefdbebef4a4b914738b2d881abbba078"
+    },
+    {
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "_queue.pyd",
+          "sha256": "e2771e7aaa765480b4be7cff81d96c8ce743c11006b89ade05f2f7036065db5c",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/_queue.pyd",
+      "same_basename_sources": [
+        {
+          "name": "_queue.pyd",
+          "sha256": "e2771e7aaa765480b4be7cff81d96c8ce743c11006b89ade05f2f7036065db5c",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "e2771e7aaa765480b4be7cff81d96c8ce743c11006b89ade05f2f7036065db5c"
+    },
+    {
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "_socket.pyd",
+          "sha256": "6a0c05b2d54cf20ebe5acc0975cd485af88a681f88b83acaa8006b1e12794589",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/_socket.pyd",
+      "same_basename_sources": [
+        {
+          "name": "_socket.pyd",
+          "sha256": "6a0c05b2d54cf20ebe5acc0975cd485af88a681f88b83acaa8006b1e12794589",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "6a0c05b2d54cf20ebe5acc0975cd485af88a681f88b83acaa8006b1e12794589"
+    },
+    {
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "_ssl.pyd",
+          "sha256": "0c60e5bed939f140a2e121cbb06fe4ee2e5cd02ae1e0ade26ea644059f9326ce",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/_ssl.pyd",
+      "same_basename_sources": [
+        {
+          "name": "_ssl.pyd",
+          "sha256": "0c60e5bed939f140a2e121cbb06fe4ee2e5cd02ae1e0ade26ea644059f9326ce",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "0c60e5bed939f140a2e121cbb06fe4ee2e5cd02ae1e0ade26ea644059f9326ce"
+    },
+    {
+      "embedded_version_markers": [
+        "9.0.5"
+      ],
+      "exact_matches": [
+        {
+          "name": "_tkinter.pyd",
+          "sha256": "cbd1ce19825917d3ddd956cf20f47c4a2b737e45831cbea69ffc983d373895fd",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/_tkinter.pyd",
+      "same_basename_sources": [
+        {
+          "name": "_tkinter.pyd",
+          "sha256": "cbd1ce19825917d3ddd956cf20f47c4a2b737e45831cbea69ffc983d373895fd",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "cbd1ce19825917d3ddd956cf20f47c4a2b737e45831cbea69ffc983d373895fd"
+    },
+    {
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "_wmi.pyd",
+          "sha256": "6a9bd388eac7bca294c2f4518fd818e1c99977d2969f7a62e564a78b04525b2f",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/_wmi.pyd",
+      "same_basename_sources": [
+        {
+          "name": "_wmi.pyd",
+          "sha256": "6a9bd388eac7bca294c2f4518fd818e1c99977d2969f7a62e564a78b04525b2f",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "6a9bd388eac7bca294c2f4518fd818e1c99977d2969f7a62e564a78b04525b2f"
+    },
+    {
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "_zstd.pyd",
+          "sha256": "4350b3d141131c0359e431a293f5b313ba7bad0374425d1a53e0bc34b2b22e31",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/_zstd.pyd",
+      "same_basename_sources": [
+        {
+          "name": "_zstd.pyd",
+          "sha256": "4350b3d141131c0359e431a293f5b313ba7bad0374425d1a53e0bc34b2b22e31",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "4350b3d141131c0359e431a293f5b313ba7bad0374425d1a53e0bc34b2b22e31"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-console-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-console-l1-1-0.dll",
+          "sha256": "5c1cbd16acf9191f17525f5dd887d944b4eb0083c5ec1adb68ce1b82639182ae",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-console-l1-1-0.dll",
+          "sha256": "9d8cdf89848759969a1006155cc3c832d5fcf771848b09dd2fbad8f057e4ae9b",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "88ace577a9c51061cb7d1a36babbbefa48212fadc838ffde98fdfff60de18386"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-datetime-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-datetime-l1-1-0.dll",
+          "sha256": "e353ecf9deb083da0f00f40f2fe99cc4eea4a904e7118a1cac4ef6e43f89b154",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-datetime-l1-1-0.dll",
+          "sha256": "2319b0b79ad94c6e3748e8e56528f1d64d32f3d16146fb2129f382202c06b4d4",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "1bd81dfd19204b44662510d9054852fb77c9f25c1088d647881c9b976cc16818"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-debug-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-debug-l1-1-0.dll",
+          "sha256": "d3b5273eccc758493c9cfac5cc43ea74f08216bb1c195609ab27e9b2a241d8b3",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-debug-l1-1-0.dll",
+          "sha256": "624ae1c4cd8e61b96aaf9dbb3f8a0a30e995c97e6934067955c23afdd7d4b61f",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "591358eb4d1531e9563ee0813e4301c552ce364c912ce684d16576eabf195dc3"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-errorhandling-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-errorhandling-l1-1-0.dll",
+          "sha256": "d71714c34fabf8a93ae316a0d8679bb8cdc843f6128c9afd42e18e0de70b1a91",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-errorhandling-l1-1-0.dll",
+          "sha256": "48c5be560224e979b80f13ec17a7025c566c75fb6ce2bc8d6c85b49e0dcf15b6",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "d56ce7b1cd76108ad6c137326ec694a14c99d48c3d7b0ace8c3ff4d9bcee3ce8"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-fibers-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-fibers-l1-1-0.dll",
+          "sha256": "5136a48072ae71a7a4946085a763e1e69fa63361b043c00cc03ad5975e1508bd",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "91d249d7bc0e38ef6bcb17158b1fdc6dd8888dc086615c9b8b750b87e52a5fb3"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-fibers-l1-1-1.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-fibers-l1-1-1.dll",
+          "sha256": "d61b0b8973b0191ab1ad134c96aa3cedaf264f537a5f7e05f47d831fb42db794",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "fc9d86cec621383eab636ebc87ddd3f5c19a3cb2a33d97be112c051d0b275429"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-file-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-file-l1-1-0.dll",
+          "sha256": "72e79ce895ab6506d2c85bcd1709ef6a250b63c990c76c9df530ec4e5b5cbb6a",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-file-l1-1-0.dll",
+          "sha256": "732d3c7678bf3cf4b6adfa6a6b5efb773a16f0abc8cd2d0012842f05a91ae24e",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "1ca895aba4e7435563a6b43e85eba67a0f8c74aa6a6a94d0fc48fa35535e2585"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-file-l1-2-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-file-l1-2-0.dll",
+          "sha256": "bd9e07bbc62ce82dbc30c23069a17fbfa17f1c26a9c19e50fe754d494e6cd0b1",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-file-l1-2-0.dll",
+          "sha256": "1fa3ed8b2b8edc233003e9d4e04d9b6ca5a16eb66e7e5c570d6e49fbea0da1f0",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "4cadbc0c39da7c6722206fdcebd670abe5b8d261e7b041dd94f9397a89d1990d"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-file-l2-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-file-l2-1-0.dll",
+          "sha256": "355633a84db0816ab6a340a086fb41c65854c313bd08d427a17389c42a1e5b69",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-file-l2-1-0.dll",
+          "sha256": "202e4ed162fefb0ba232ba4482c330c59fc17288eb56654ef6304cef561e5297",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "93c624b366ba16c643fc8933070a26f03b073ad0cf7f80173266d67536c61989"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-handle-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-handle-l1-1-0.dll",
+          "sha256": "8a52a26afaf4d7cd698cf79dcd339ec3f1b3ab3c0031a8ae9064d50f63462b99",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-handle-l1-1-0.dll",
+          "sha256": "6ac813dbebf93b42dff5594ffccab4e4eafde00063162544564400ea3d4666b2",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "39095f59c41d76ec81bb2723d646fde4c148e7cc3402f4980d2ade95cb9c84f9"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-heap-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-heap-l1-1-0.dll",
+          "sha256": "6a803d6cbe4dcbb6e4c9e8b8945d92d7edbd1f51cfb875d3d6c312d83840dde2",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-heap-l1-1-0.dll",
+          "sha256": "a4b86f02bca101172f68a64b19b94b2f3fc786a52a2b3bae806c5c21cbee2ba4",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "8f105771b236dbcb859de271f0a6822ce1cb79c36988dd42c9e3f6f55c5f7eb9"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-interlocked-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-interlocked-l1-1-0.dll",
+          "sha256": "26f90d2086687edf6fc02be5dcfd7575faad2022c3d716cdd0b5ca3e70a3c022",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-interlocked-l1-1-0.dll",
+          "sha256": "c093e7f96244d2c9067463556e0790aed0a879905d922b24e42732b37f67d8a1",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "53b25e753ca785bf8b695d89dde5818a318890211dc992a89146f16658f0b606"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-kernel32-legacy-l1-1-1.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-kernel32-legacy-l1-1-1.dll",
+          "sha256": "7c1244eb7613262c419415fc2e167c99033a5c7f9861148645a20d3d90c5420f",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "a9b13a1cd1b8c19b0c6b4afcd5bb0dd29c0e2288231ac9e6db8510094ce68ba6"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-libraryloader-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-libraryloader-l1-1-0.dll",
+          "sha256": "4a02983d6632c2fb92409d56269ca9a5bb0c31d33a8f2a89b0ab847d263c3f96",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-libraryloader-l1-1-0.dll",
+          "sha256": "1648eef29b8b3e68319902bc7efba65389e11d6deded2ac9461a1b65b00f4131",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "7f39ba298b41e4963047341288cab36b6a241835ee11ba4ad70f44dacd40906c"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-localization-l1-2-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-localization-l1-2-0.dll",
+          "sha256": "b39a515b9e48fc6589703d45e14dcea2273a02d7fa6f2e1d17985c0228d32564",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-localization-l1-2-0.dll",
+          "sha256": "90ce470a6d6f64e17d6eeaa329dff27493c3b255263f8a0ebdd4cf107668b88b",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "6ee44dd0d8510dc024c9f7c79b1b9fa88c987b26b6beb6653ddd11751c34e5dc"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-memory-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-memory-l1-1-0.dll",
+          "sha256": "d699e0c0de1d2f12bb69b3d464faa7ad4734d18a3e725877d8a96aabf29c0542",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-memory-l1-1-0.dll",
+          "sha256": "01a71a9c5abf32893535d8ca98584dabb27efdc6dcd829854bcd2554cfc78607",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "0512a35316ec9180437f86696a84c5c06a7e4e82e050055a656e5bf9fca206f9"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-namedpipe-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-namedpipe-l1-1-0.dll",
+          "sha256": "5ebd891df029e795372f8665db7f15b4964d434aa8d58eb2b50634bc58d74132",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-namedpipe-l1-1-0.dll",
+          "sha256": "72d02a526f128be8bafd82f41f88c984de6ba3de3eadc6e69957b4f8ec5595ce",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "c05f1fffe3b5a2738ea54ce9485cca026fb9635f982626fba1e1dcc531897273"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-processenvironment-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-processenvironment-l1-1-0.dll",
+          "sha256": "6088c2aa22ae8a579518c347163571e243d9a74d542176d63520f370040382e3",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-processenvironment-l1-1-0.dll",
+          "sha256": "0caa1f30130c0656d75b3cd2f5f24b148449af07b868d8705f9405002759a549",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "c4eca98c3c67b6395d5b005b00ac1eb0318b86b23aa71035a44c2b1602befba9"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-processthreads-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-processthreads-l1-1-0.dll",
+          "sha256": "bc5ddb364256a38e57b21b1a16b5736a8eacbae32b4c3760514cf51629066881",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-processthreads-l1-1-0.dll",
+          "sha256": "adf255e65cbf21b4ee6c5d565ec1e3f8570bd3a85b6374822a5f0cfb50a099aa",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "5ccb89e93d67bc3288d4e84649c5346e66e15e3d7cd65d989daf3f4cb584be9a"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-processthreads-l1-1-1.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-processthreads-l1-1-1.dll",
+          "sha256": "ccb974c24ddfa7446278ca55fc8b236d0605d2caaf273db8390d1813fc70cd5b",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-processthreads-l1-1-1.dll",
+          "sha256": "58f0ea579db0a61e1b5cf4e9db40b0e858efc11c96bde8a3f2af55178c4ac9c3",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "4ad565a8ba3ef0ea8ab87221ad11f83ee0bc844ce236607958406663b407333e"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-profile-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-profile-l1-1-0.dll",
+          "sha256": "753494588fa1c14146a9a3f7d0f02ddd0a6850ba6a719e2513a64cf9dbf1ae7d",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-profile-l1-1-0.dll",
+          "sha256": "dd8c17ba9189a194e1529a3fdd24cb7b31e9f82d75b688899ce8d0edf4aa2c32",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "7809160932f44e59b021699f5bc68799eb7293ee1fa926d6fcca3c3445302e61"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-rtlsupport-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-rtlsupport-l1-1-0.dll",
+          "sha256": "ea04e9b6cf4646d36ab691ff93964f0c7b0b01fd194b8db37a96fb1513ae656a",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-rtlsupport-l1-1-0.dll",
+          "sha256": "196a63db5bb51c288ee3da8bead1eeb7bc4a6816b4bf94ede16feaff27d0e646",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "9dc1e91e71c7c054854bd1487cb4e6946d82c9f463430f1c4e8d1471005172b1"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-string-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-string-l1-1-0.dll",
+          "sha256": "ac18630de43781ac58f0a8a1aba4304292e0f73db93acbe606b1814fecea0822",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-string-l1-1-0.dll",
+          "sha256": "47fe45c2002eb1eda1a2e40e06c42122e4c19de2c399125df8560e37c61e61d7",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "60fc31d2a0c634412f529dba76af3b9bf991352877c6dae528186d3935704cfd"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-synch-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-synch-l1-1-0.dll",
+          "sha256": "59e86b54319f7a6872cd888582c75559b96ae6f67c0dfe554184538b0ed08cd7",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-synch-l1-1-0.dll",
+          "sha256": "b1b0f801d99e5ec1aab682b2977264f415d9311386afb8a8096305a7e5f0843e",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "3a72b4f29f39a265d32ad12f0ce15dbf60129c840e10d84d427829ede45e78ad"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-synch-l1-2-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-synch-l1-2-0.dll",
+          "sha256": "0c5c4dfea72595fb7ae410f8fa8da983b53a83ce81aea144fa20cab613e641b7",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-synch-l1-2-0.dll",
+          "sha256": "fa633da7003d3649d94786eba5dde4cff4b7bee64edabd8a435ad8119b8bbb67",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "efc1e4460984a73cf47a3def033af1c8f3b1dbc1a56cd27781d3aacf3e3330cb"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-sysinfo-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-sysinfo-l1-1-0.dll",
+          "sha256": "2fa840523904c7b133ded29ec073a9c24184202e8847c9e731897fdd8473b367",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-sysinfo-l1-1-0.dll",
+          "sha256": "65d7851daedb08525c4e7ba31269641541423b8b1c4dbfd0c510a9579efc2724",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "b203d862ddef1dd62bf623fc866c7f7a9c317c1c2ae30d1f52cb41f955b5698e"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-sysinfo-l1-2-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-sysinfo-l1-2-0.dll",
+          "sha256": "e8c939173cdc583866c1bf674fe1831c5ccec9ca200f1a451e3f36ba264369f3",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "2703635d835396afd0f138d7c73751afe7e33a24f4225d08c1690b0a371932c0"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-timezone-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-timezone-l1-1-0.dll",
+          "sha256": "7d4252ab1b79c5801b58a08ce16efd3b30d8235733028e5823f3709bd0a98bcf",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-timezone-l1-1-0.dll",
+          "sha256": "cd0d06ea8c9fa7e436b6efa8e00b67408fe06f43891f0af3327515651b08456d",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "33f4fddc181066fce06b2227bded813f95e94ed1f3d785e982c6b6b56c510c57"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-core-util-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-core-util-l1-1-0.dll",
+          "sha256": "77b53d3970c7e3f68e0c31b7f3cd64b671a3003c5a771d4659c48339331f2994",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-core-util-l1-1-0.dll",
+          "sha256": "8a1b083df96880b978d187b91f57f822b522bf10ec20b81470df63a643795214",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "6eda016742a6171205a387a14b3c0b331841567740376f56768f8c151724207d"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-conio-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-conio-l1-1-0.dll",
+          "sha256": "3067981026fad83882f211bfe32210ce17f89c6a15916c13e62069e00d5a19e3",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-conio-l1-1-0.dll",
+          "sha256": "11228d41c7f979129f51c52dec819d86f8a84a0a62bdd384bdaa3ea868d09d52",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "b762061b688aae679afe788904d2c9970f74a7dac98f3b42463d08f25e483d3f"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-convert-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-convert-l1-1-0.dll",
+          "sha256": "cd5256b2fb46deaa440950e4a68466b2b0ff61f28888383094182561738d10a9",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-convert-l1-1-0.dll",
+          "sha256": "a8666b6d14f4c717702fb57916524ec1befbe57b2b9ae4f82e1766a8b7be24ce",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "ebb2ae5535a64f65daeab8235585114fc9dd2cf1a49f5852d446250b998b6ae4"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-environment-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-environment-l1-1-0.dll",
+          "sha256": "c4ed8f65c5a0dbf325482a69ab9f8cbd8c97d6120b87ce90ac4cba54ac7d377a",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-environment-l1-1-0.dll",
+          "sha256": "9408a91da2b0cb23b42aa1d74a6cc7b366f74c515d7948bf805a7d9189250081",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "17d63275d00bdd8670422b95bd264c532998e0a1b041079e54fce4b6b7a55819"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-filesystem-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "sha256": "6c86e40c956eb6a77313fa8dd9c46579c5421fa890043f724c004a66796d37a6",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "sha256": "48302a5af93e944833809be5fa53479caaac2e1884eef4f6fbc23a5d4ba691fc",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "9a9e2a65a281644e368d0f272b95ba5f6b445d1c35910d06056c5ebeb77402db"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-heap-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-heap-l1-1-0.dll",
+          "sha256": "7050043b0362c928aa63dd7800e5b123c775425eba21a5c57cbc052ebc1b0ba2",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-heap-l1-1-0.dll",
+          "sha256": "b5d949d71ba3ba672cfaacc9bffb883d3867eac8d134d15d37fe740e4ffcaf86",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "bab9ac3ec83e380ae51e4295ef3bf2c738627812d3a49d1e713661abbc8dc57a"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-locale-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-locale-l1-1-0.dll",
+          "sha256": "fab41a942f623590402e4150a29d0f6f918ee096dba1e8b320ade3ec286c7475",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-locale-l1-1-0.dll",
+          "sha256": "2f3cd943a9819b408b5e67b3abe40a34a862692e4557322ae96f44615b9eba75",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "bd14c67ea28e21d6257ad780a37122c9b5773f69e693f5db6bffaee4d839526e"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-math-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-math-l1-1-0.dll",
+          "sha256": "9b05a43fdc185497e8c2cea3c6b9eb0d74327bd70913a298a6e8af64514190e8",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-math-l1-1-0.dll",
+          "sha256": "c347c944ce06b51e49a03640b40179371dd44eac5c8caac489e1145f37dc6fed",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "606d66d82db562ea7979179d06486a0f94d079941d26b80a1e2c49d29959df6f"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-private-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-private-l1-1-0.dll",
+          "sha256": "ccaf41e616b9a872d35c8083cbf8fdc14371fa3ef159fe699514643c26a4ebf3",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-private-l1-1-0.dll",
+          "sha256": "bdc00a29f995315b3163365cb9c7f2d235668dcc1bf8d10f625d0023399bbcd9",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "1bc82bed6143d2bf1b6b08a7809f4a5e29317d6fddd338a7da3c0223522e4bbf"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-process-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-process-l1-1-0.dll",
+          "sha256": "b06b2d8c944bff73bd5a4aad1cad6a4d724633e7bd6c6b9e236e35a99b1d35f2",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-process-l1-1-0.dll",
+          "sha256": "e52dda8d37aae2a273be39f9f63351afcac60eb53e1aa65ef436b6417c35c43a",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "f6156b1020380ec4f0e48577ebedaaef5fb1ab1f337d8b4e72e6a33a7567a9cc"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-runtime-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "sha256": "bf55134f17b93d8ac4d8159a952bee17cb0c925f5256aa7f747c13e5f2d00661",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "sha256": "5e58177fef01d28760772e0d5ff29ce56ada41860052dac7cf02d0c5a29ef501",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "c5902934d026d7e15fbe9917d474f3322846a41a25e66f4b2b1f758801879f4b"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-stdio-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-stdio-l1-1-0.dll",
+          "sha256": "293c76a26fbc0c86dcf5906dd9d9ddc77a5609ea8c191e88bdc907c03b80a3a5",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-stdio-l1-1-0.dll",
+          "sha256": "a9bec3795661d19638182e417ffbd016513973037543cbcffb287b9783f8f5e8",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "a9c5a153d8c0286f9b41a2b1c65854ad9e6471b8755b7de87bae4470e60bcab6"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-string-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-string-l1-1-0.dll",
+          "sha256": "01e3c0aa24ce9f8d62753702df5d7a827c390af5e2b76d1f1a5b96c777fd1a4e",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-string-l1-1-0.dll",
+          "sha256": "07c957570799ad3e029da9f0af97cc0355f1bcbdea1e5e129e2e69b78730d09a",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "25b8f83a7767211b11132775a0e27a45aa4ec8ab4e6572599f9c172ae3606b40"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-time-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-time-l1-1-0.dll",
+          "sha256": "f4163cbc464a82fce47442447351265a287561c8d64ecc2f2f97f5e73bcb4347",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-time-l1-1-0.dll",
+          "sha256": "0e577763309f4ce2bb589dc1cf93d352d46b420c61af94317c7b5e03ab2241c9",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "7c7f6393f06de11750adb09cc5698ae55cd9fb27b2e51e207286feb1b5b2b156"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/api-ms-win-crt-utility-l1-1-0.dll",
+      "same_basename_sources": [
+        {
+          "name": "api-ms-win-crt-utility-l1-1-0.dll",
+          "sha256": "bba068f29609630e8c6547f1e9219e11077426c4f1e4a93b712bfba11a149358",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "api-ms-win-crt-utility-l1-1-0.dll",
+          "sha256": "679d9f2fdad17fccda16c0122a41a68ce06a9b2025f48145092081e40036839b",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "d8ba5f17b9ffcbf3aeaf3fa1da226832d2fa90f81acce0cd669464e76ce434ac"
+    },
+    {
+      "embedded_version_markers": [
+        "OpenSSL 4.1.1"
+      ],
+      "exact_matches": [
+        {
+          "name": "_rust.pyd",
+          "sha256": "2ae1a27cbab160132751b03aea62b83a397ba1c050e17e786204c1061dc3468b",
+          "source": "CRYPTOGRAPHY_PYPI_WHEEL"
+        }
+      ],
+      "file": "GOLD168/_internal/cryptography/hazmat/bindings/_rust.pyd",
+      "same_basename_sources": [
+        {
+          "name": "_rust.pyd",
+          "sha256": "2ae1a27cbab160132751b03aea62b83a397ba1c050e17e786204c1061dc3468b",
+          "source": "CRYPTOGRAPHY_PYPI_WHEEL"
+        }
+      ],
+      "sha256": "2ae1a27cbab160132751b03aea62b83a397ba1c050e17e786204c1061dc3468b"
+    },
+    {
+      "authenticode": {
+        "company": "The OpenSSL Project, https://www.openssl.org/",
+        "signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+        "status": "Valid",
+        "version": "3.5.10"
+      },
+      "embedded_version_markers": [
+        "OpenSSL 3.5.10"
+      ],
+      "exact_matches": [
+        {
+          "name": "libcrypto-3.dll",
+          "sha256": "2e9c9fc7863e9eeb8bc5a75b6e149425fe89e55bd6215928daeedba495baa01a",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/libcrypto-3.dll",
+      "same_basename_sources": [
+        {
+          "name": "libcrypto-3.dll",
+          "sha256": "2e9c9fc7863e9eeb8bc5a75b6e149425fe89e55bd6215928daeedba495baa01a",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "2e9c9fc7863e9eeb8bc5a75b6e149425fe89e55bd6215928daeedba495baa01a"
+    },
+    {
+      "authenticode": {
+        "company": null,
+        "signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+        "status": "Valid",
+        "version": null
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "libffi-8.dll",
+          "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/libffi-8.dll",
+      "same_basename_sources": [
+        {
+          "name": "libffi-8.dll",
+          "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a"
+    },
+    {
+      "authenticode": {
+        "company": "The OpenSSL Project, https://www.openssl.org/",
+        "signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+        "status": "Valid",
+        "version": "3.5.10"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "libssl-3.dll",
+          "sha256": "bb341d208efc9bd568ee39200c7fe590057a4ffc08f1553978e11cd740e0caa9",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/libssl-3.dll",
+      "same_basename_sources": [
+        {
+          "name": "libssl-3.dll",
+          "sha256": "bb341d208efc9bd568ee39200c7fe590057a4ffc08f1553978e11cd740e0caa9",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "bb341d208efc9bd568ee39200c7fe590057a4ffc08f1553978e11cd740e0caa9"
+    },
+    {
+      "authenticode": {
+        "company": null,
+        "signer": "",
+        "status": "NotSigned",
+        "version": null
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "libtommath.dll",
+          "sha256": "2d760fefb452665b6af8c8d9d29f3a8378f10fc0847cdd9938ea0cb5edf1d573",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/libtommath.dll",
+      "same_basename_sources": [
+        {
+          "name": "libtommath.dll",
+          "sha256": "2d760fefb452665b6af8c8d9d29f3a8378f10fc0847cdd9938ea0cb5edf1d573",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "2d760fefb452665b6af8c8d9d29f3a8378f10fc0847cdd9938ea0cb5edf1d573"
+    },
+    {
+      "authenticode": {
+        "company": "Python Software Foundation",
+        "signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+        "status": "Valid",
+        "version": "3.14.11"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "python3.dll",
+          "sha256": "8077ff03aeee45e0c74e27be7444d5daab05912072446cd6a574fc7b95d81243",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/python3.dll",
+      "same_basename_sources": [
+        {
+          "name": "python3.dll",
+          "sha256": "8077ff03aeee45e0c74e27be7444d5daab05912072446cd6a574fc7b95d81243",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "8077ff03aeee45e0c74e27be7444d5daab05912072446cd6a574fc7b95d81243"
+    },
+    {
+      "authenticode": {
+        "company": "Python Software Foundation",
+        "signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+        "status": "Valid",
+        "version": "3.14.11"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "python314.dll",
+          "sha256": "b197419fe856549a3615d2040de386aca089b8c4a76905079dd2fed2bad528b4",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/python314.dll",
+      "same_basename_sources": [
+        {
+          "name": "python314.dll",
+          "sha256": "b197419fe856549a3615d2040de386aca089b8c4a76905079dd2fed2bad528b4",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "b197419fe856549a3615d2040de386aca089b8c4a76905079dd2fed2bad528b4"
+    },
+    {
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "select.pyd",
+          "sha256": "aa93f8e8ba90cddf92d27e5462794f4ee36e0b30b112167267492c08cb49d9af",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/select.pyd",
+      "same_basename_sources": [
+        {
+          "name": "select.pyd",
+          "sha256": "aa93f8e8ba90cddf92d27e5462794f4ee36e0b30b112167267492c08cb49d9af",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "aa93f8e8ba90cddf92d27e5462794f4ee36e0b30b112167267492c08cb49d9af"
+    },
+    {
+      "authenticode": {
+        "company": "",
+        "signer": "",
+        "status": "NotSigned",
+        "version": "9.0.5"
+      },
+      "embedded_version_markers": [
+        "9.0.5"
+      ],
+      "exact_matches": [
+        {
+          "name": "tcl90.dll",
+          "sha256": "84d22b1922b899b8f1e9ad63aa8e7dde50dda0d218de721789e9d3c90cc0006c",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/tcl90.dll",
+      "same_basename_sources": [
+        {
+          "name": "tcl90.dll",
+          "sha256": "84d22b1922b899b8f1e9ad63aa8e7dde50dda0d218de721789e9d3c90cc0006c",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "84d22b1922b899b8f1e9ad63aa8e7dde50dda0d218de721789e9d3c90cc0006c"
+    },
+    {
+      "authenticode": {
+        "company": "",
+        "signer": "",
+        "status": "NotSigned",
+        "version": "9.0.5"
+      },
+      "embedded_version_markers": [
+        "9.0.5"
+      ],
+      "exact_matches": [
+        {
+          "name": "tcl9tk90.dll",
+          "sha256": "fcb418d143703b9cee33ca0a246f388b47c2574cb37c210d2a19f34dbbd1a316",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/tcl9tk90.dll",
+      "same_basename_sources": [
+        {
+          "name": "tcl9tk90.dll",
+          "sha256": "fcb418d143703b9cee33ca0a246f388b47c2574cb37c210d2a19f34dbbd1a316",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "fcb418d143703b9cee33ca0a246f388b47c2574cb37c210d2a19f34dbbd1a316"
+    },
+    {
+      "authenticode": {
+        "company": "Microsoft Corporation",
+        "signer": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "status": "Valid",
+        "version": "10.0.26100.1742 (WinBuild.160101.0800)"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/ucrtbase.dll",
+      "same_basename_sources": [
+        {
+          "name": "ucrtbase.dll",
+          "sha256": "ebdb6391c6f8bff7e5ebf4d3f5d84fca941207cb22feff6e2151136fff7d11d5",
+          "source": "WINDOWS_SYSTEM32"
+        },
+        {
+          "name": "ucrtbase.dll",
+          "sha256": "2ab2a74bcb5bfd8248d232eb3bc56698fb5173b9ff7fc0daf87d8120d0f448d7",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        },
+        {
+          "name": "ucrtbase.dll",
+          "sha256": "3a4e4aa4332cc39d97c2dc3a22d0e18b8f8cdef90ec770257458c3021b608bc5",
+          "source": "WINDOWS_SDK_X64_REDIST"
+        }
+      ],
+      "sha256": "2e5fb14b7bf8540278f3614a12f0226e56a7cc9e64b81cbd976c6fcf2f71cbfb"
+    },
+    {
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "unicodedata.pyd",
+          "sha256": "c7c354a1543d76580816ecac6b078b282ab3146c7370ea8d58b274098b33a761",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/unicodedata.pyd",
+      "same_basename_sources": [
+        {
+          "name": "unicodedata.pyd",
+          "sha256": "c7c354a1543d76580816ecac6b078b282ab3146c7370ea8d58b274098b33a761",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "c7c354a1543d76580816ecac6b078b282ab3146c7370ea8d58b274098b33a761"
+    },
+    {
+      "authenticode": {
+        "company": "",
+        "signer": "",
+        "status": "NotSigned",
+        "version": "1.4"
+      },
+      "embedded_version_markers": [],
+      "exact_matches": [
+        {
+          "name": "zlib1.dll",
+          "sha256": "4dd2da3ccd0a7a13c2a27aaefe487c52570c3bb44557afbdaa5ea49cfb90d4f8",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "file": "GOLD168/_internal/zlib1.dll",
+      "same_basename_sources": [
+        {
+          "name": "zlib1.dll",
+          "sha256": "4dd2da3ccd0a7a13c2a27aaefe487c52570c3bb44557afbdaa5ea49cfb90d4f8",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "sha256": "4dd2da3ccd0a7a13c2a27aaefe487c52570c3bb44557afbdaa5ea49cfb90d4f8"
+    }
+  ],
+  "platform": "windows",
+  "portable_sha256": "1d357ae29c6150be826f5f2cda99828c386e2fd04ae66534c237cee26140d1b3",
+  "python": "3.14.11 (tags/v3.14.11:28de0e3, Dec  8 2026, 12:52:58) [MSC v.1944 64 bit (AMD64)]",
+  "schema": "gold168.runtime-provenance.v1",
+  "scope": "Exact byte identity against pinned host Python, pinned PyPI wheel and Windows system components; matching names/version markers alone do not establish byte identity or licence clearance",
+  "section_content_matches": 0,
+  "unmatched": 44,
+  "wheels": [
+    {
+      "name": "cffi-2.1.1-cp314-cp314-win_amd64.whl",
+      "notice_hashes": {
+        "cffi-2.1.1.dist-info/licenses/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+      },
+      "sha256": "3222ba5d678f80a030e6afbcc33dc1ae5cb45facabb61cee2c7016b8432fde48"
+    },
+    {
+      "name": "cryptography-51.0.1-cp311-abi3-win_amd64.whl",
+      "notice_hashes": {
+        "cryptography-51.0.1.dist-info/licenses/LICENSE": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb",
+        "cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+        "cryptography-51.0.1.dist-info/licenses/LICENSE.BSD": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+      },
+      "sha256": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854"
+    }
+  ]
+}

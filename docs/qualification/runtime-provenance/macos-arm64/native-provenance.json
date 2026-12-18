@@ -1,0 +1,1323 @@
+{
+  "bundled_notice_files": {
+    "CPython/LICENSE.txt": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231",
+    "PyInstaller/pyinstaller-6.22.3.dist-info/licenses/COPYING.txt": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64",
+    "Tcl/license.terms": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
+    "altgraph/altgraph-0.17.5.dist-info/LICENSE": "6c194d6db0c64d45535d10c95142b9b0cda7b7dcc7f1ddee302b3d536f3dbe46",
+    "cffi/cffi-2.1.1.dist-info/licenses/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63",
+    "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb",
+    "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+    "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE.BSD": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb",
+    "packaging/packaging-26.4.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+    "packaging/packaging-26.4.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "packaging/packaging-26.4.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+    "pycparser/pycparser-3.12.dist-info/licenses/LICENSE": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90",
+    "pyinstaller-hooks-contrib/pyinstaller_hooks_contrib-2026.11.dist-info/licenses/LICENSE": "91d0baaff00773038e72c0a1fc9d5d2d38706b7a2b9c04f34296608f931b9cd0",
+    "setuptools/setuptools-84.2.1.dist-info/licenses/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+    "setuptools/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE": "ade78d04982d69972d444a8e14a94f87a2334dd3855cc80348ea8e240aa0df2d",
+    "setuptools/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+    "setuptools/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE": "458502e12d97bbf64438606a20044aa85eb05fb0a8a807bb35dbec253fd1fc04",
+    "setuptools/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+    "setuptools/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE": "9755a18519666e5f0f4cae3daad3d7012bcae48a600b31237d75e9fe134e6683",
+    "setuptools/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d",
+    "setuptools/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+    "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+    "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+    "setuptools/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6",
+    "setuptools/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+    "setuptools/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+    "setuptools/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d"
+  },
+  "bundled_notice_inventory_sha256": "6620b437b4908dd4fc5f7d0e69bd6cdb385b92101f377736316d9ca0858f05c9",
+  "host_openssl": "OpenSSL 3.5.10 1 Dec 2026",
+  "matched": 0,
+  "native_files": [
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "Python",
+          "sha256": "06be2ba38952689233f9ff6f51918fa238f349d813830a2f89099bfe93573b19",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/Python.framework/Versions/3.14/Python",
+      "same_basename_sources": [
+        {
+          "name": "Python",
+          "sha256": "06be2ba38952689233f9ff6f51918fa238f349d813830a2f89099bfe93573b19",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "python",
+          "sha256": "f59f1c4e5c6fc06b8a9e41a772605852cbad8ddfce0efb630c6c4487520e57e2",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Python",
+          "sha256": "347af6200c4d47141aa9867a9ea11e3d523ab2f5bf1c415f427784a15d5ce7ca",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Python",
+          "sha256": "0089f09b6c27fc37ad274ca2d6a05d40080231f58c747f41995f1ae663db2fd6",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Python",
+          "sha256": "a2909857658602ef7df5918adbba48ecb8f103fc98d4f52fefd4e6d815941b52",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "python",
+          "sha256": "4e28e811a89aeac6eed668ae641c7f85f5831e42e8dc6cd9a85a3bcc032ec46a",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Python",
+          "sha256": "da80cb992a19f963d1f041fb4c95f2df1fb1c1a914b553b38ed825b35f683437",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Python",
+          "sha256": "8868c2a88bf2b13e70b347d133d39ccb00e4a792cfd84c36ec6028bdd256ea81",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "python",
+          "sha256": "acae9af690ff37590ab8fb5e1142f254f1eaa5c462be1a225954c1cd37f2cbaa",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Python",
+          "sha256": "102f695c3726ca74249d5be3d2bd5db9ef08ec6220fb2ada3e7eaa4bdb17ad91",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Python",
+          "sha256": "14e61fb22a897d238248dfd8fe3b472b4541338c293368b4747803055b8bb3aa",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "python",
+          "sha256": "d4f152f2a753c94e0e7935c8ebbe6b2609979e1df7898422b577d0076383d08b",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Python",
+          "sha256": "93d04da16de15e537a76fa1278accf982dd35ff1107e06460433315512eb381f",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "python",
+          "sha256": "cbc1c55f58f768755aa418df987285b5a0b086e75752be69cd79604e2c59b378",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Python",
+          "sha256": "34da12ef57e304a0efa23ef6f410f80893918d41c14c92f21a360821813f3f06",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "5ab92cd2611229a60cd5a9ac737987df1279f6a4eedf40b6e07e1e777946d8e7",
+      "section_count": 16,
+      "sha256": "d35a9bb494c0a3092cac01ceb6e58610b4a7b6c324d1e25fa7554f13f5038f71"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "Tcl",
+          "sha256": "0d69b9a2a997302ae73e89150978dc08e2ef50ca91f2fffec8dabc7ef22a3588",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [
+        "9.0.5",
+        "Tcl 9.0.5"
+      ],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/Tcl",
+      "same_basename_sources": [
+        {
+          "name": "Tcl",
+          "sha256": "0d69b9a2a997302ae73e89150978dc08e2ef50ca91f2fffec8dabc7ef22a3588",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Tcl",
+          "sha256": "f68c3914315d552bc4e111b110ee5b12569a19932e4a36025b0dbe45d060ec60",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Tcl",
+          "sha256": "255a7eed2cb2d3864b1ace2b100f91c40976fea0ac61f73b9cc01dc19bbda61f",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "83640c1d020dc9e8c301f0c24dd868335f5451e1268e1b2fdff12acea2d11c98",
+      "section_count": 13,
+      "sha256": "a9f84179fafaec3715a479a64b39efa6a68639192f8264e56c694a34824af8c8"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "Tk",
+          "sha256": "9b8b486307d7fae2d0b547a1bbb1ff74abe274dd82e86026dd1977df88410f7d",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Tk",
+          "sha256": "eeeb65b1c2c4a5dc71ae74bfbb89760bfd6cb9a0ac2159b6777dd182f7c8aded",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [
+        "9.0.5"
+      ],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/Tk",
+      "same_basename_sources": [
+        {
+          "name": "Tk",
+          "sha256": "9b8b486307d7fae2d0b547a1bbb1ff74abe274dd82e86026dd1977df88410f7d",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Tk",
+          "sha256": "9be7305969d427e19bc04f2fa396ce97b7c884852ee08f456e7e1b0ff5a18b51",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "Tk",
+          "sha256": "eeeb65b1c2c4a5dc71ae74bfbb89760bfd6cb9a0ac2159b6777dd182f7c8aded",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "b348bf9ccb900685fe0c3286710714437bda94b99123689c80faf35624410b61",
+      "section_count": 28,
+      "sha256": "744f5ed3e39de615c6862a3ab1c55e21ee9b331f4fa315cf0d02734685fc4e02"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_cffi_backend.cpython-314-darwin.so",
+          "sha256": "7a3ea590a8ba470a09d11267ca583fe7c3a08b15b2699578ef5e048041127684",
+          "source": "CFFI_PYPI_WHEEL"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/_cffi_backend.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_cffi_backend.cpython-314-darwin.so",
+          "sha256": "7a3ea590a8ba470a09d11267ca583fe7c3a08b15b2699578ef5e048041127684",
+          "source": "CFFI_PYPI_WHEEL"
+        }
+      ],
+      "section_content_sha256": "ba58e96d5ef0f1eb27e4431ddfc8a1f5277f35724fc3227efcc20fe3c4f3e9a8",
+      "section_count": 11,
+      "sha256": "3b2b7d5389e23a98e0309c545903d8ea41da15cf50555990d26cadaa3cb9bab3"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_rust.abi3.so",
+          "sha256": "6d46b9ff26015da65d7433cb30bd0fd886ca24babd6cec147402f6f5eca31793",
+          "source": "CRYPTOGRAPHY_PYPI_WHEEL"
+        }
+      ],
+      "embedded_version_markers": [
+        "OpenSSL 4.1.1"
+      ],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/cryptography/hazmat/bindings/_rust.abi3.so",
+      "same_basename_sources": [
+        {
+          "name": "_rust.abi3.so",
+          "sha256": "6d46b9ff26015da65d7433cb30bd0fd886ca24babd6cec147402f6f5eca31793",
+          "source": "CRYPTOGRAPHY_PYPI_WHEEL"
+        }
+      ],
+      "section_content_sha256": "fdcf00b6bc5ff0b508c1676f45244a220ff869cbdc0459ec9910b8ef30460f00",
+      "section_count": 15,
+      "sha256": "f50a1e85edc50f7c25e0bcac078540f7860ab0f1d1af9e43d4a5da1fa7967cde"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "libcrypto.3.dylib",
+          "sha256": "f6451ea8292817cdb8187c4255691652ecb2531e5050ac87cc737b6f7e79f5e4",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [
+        "OpenSSL 3.5.10"
+      ],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/libcrypto.3.dylib",
+      "same_basename_sources": [
+        {
+          "name": "libcrypto.3.dylib",
+          "sha256": "f6451ea8292817cdb8187c4255691652ecb2531e5050ac87cc737b6f7e79f5e4",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "libcrypto.3.dylib",
+          "sha256": "be1a9bf786f1ae89a708afa5e5b3188caa20c46ee9bae5df242b90ef63c64ccd",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "libcrypto.3.dylib",
+          "sha256": "009c8357b906c6db755a9c1ab8a5221986b8f17b98b2966556257053e547f4ad",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "libcrypto.3.dylib",
+          "sha256": "2b2d14fc8f354e21ff8e613ef1fd74d9a93473ade5dd270eb7e3550720539d92",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "libcrypto.3.dylib",
+          "sha256": "b94d7ad4b8ef4f111e585fe3c3902048cd03337db54181332ce112998176b96d",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "e84c05e3a97f5229eb5d7f13a45ae8e438b0db34c72d4b36767475d5cf668a51",
+      "section_count": 12,
+      "sha256": "ce6157b5e34d380c44f6b89d36f1ee547464db0d3f65c8c4c60110fb370fcc08"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "libssl.3.dylib",
+          "sha256": "f58bb14dcc9ed8e25bd3f2c1118dc54e795f41f5d3d2f891928f54a7084718ee",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "libssl.3.dylib",
+          "sha256": "e9d753c6562135a738be80cd8291b0b66aa328912a5dd5c433f8fa3a02f09961",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/libssl.3.dylib",
+      "same_basename_sources": [
+        {
+          "name": "libssl.3.dylib",
+          "sha256": "f58bb14dcc9ed8e25bd3f2c1118dc54e795f41f5d3d2f891928f54a7084718ee",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "libssl.3.dylib",
+          "sha256": "22f984c4947e9ea11528ad86d219f145ae9cd45983e3850d34d781d1b38ce5d6",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "libssl.3.dylib",
+          "sha256": "195b106d3d8dcb1dcf7bf9d042b7fad83505c8b79c8cf6b2a71223ff8595704d",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "libssl.3.dylib",
+          "sha256": "4278742a962e0b5d6610ca8a6b7082f35d9594c7bb25466e04e7f1f226540f2a",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "libssl.3.dylib",
+          "sha256": "e9d753c6562135a738be80cd8291b0b66aa328912a5dd5c433f8fa3a02f09961",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "1548c6cea5c197f271bb9a4722042df832d466a7090ca257e608dc8157cd2a77",
+      "section_count": 10,
+      "sha256": "bc94c90fc19592f48bdbbe38117a2c0865f55c896f1c0baded743c64407d627f"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "libzstd.1.dylib",
+          "sha256": "bb54ac86fb1d61352582cdf37de197714c5b12c99b7fda1ce6e2160a656cc1f6",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "libzstd.1.dylib",
+          "sha256": "f0b073a1af1be10cbf45fc4f2603524162c2fa9c5f92bf575dbdb31759867f96",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/libzstd.1.dylib",
+      "same_basename_sources": [
+        {
+          "name": "libzstd.1.dylib",
+          "sha256": "bb54ac86fb1d61352582cdf37de197714c5b12c99b7fda1ce6e2160a656cc1f6",
+          "source": "CPYTHON_TOOLCHAIN"
+        },
+        {
+          "name": "libzstd.1.dylib",
+          "sha256": "f0b073a1af1be10cbf45fc4f2603524162c2fa9c5f92bf575dbdb31759867f96",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "8e121020dc288d9e75d56206372e36ff0f609ade21fc1d9867f486667ff9c4ab",
+      "section_count": 10,
+      "sha256": "18b660450f154c2bd5047bbc3c288711d0bc605350f4b3e30647e115f88b1975"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_bisect.cpython-314-darwin.so",
+          "sha256": "fa9a5861f3f24bfb5e080e91963c93de2cd5f4a7012cfc7d60c68992659e6951",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_bisect.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_bisect.cpython-314-darwin.so",
+          "sha256": "fa9a5861f3f24bfb5e080e91963c93de2cd5f4a7012cfc7d60c68992659e6951",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "0cf817ea23ad0fb9ed02fe3690cab5ebc6573b9d6deb2603b096ce664f4b70f1",
+      "section_count": 10,
+      "sha256": "a61297ce40659384a8a042ff98d174abb341972760a326dd61dbfc746fa91e9d"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_blake2.cpython-314-darwin.so",
+          "sha256": "7d7bfb812b6e92195b014673f6b2a579a93f17a1b4b4fc55d221e4d9ae3bb8d4",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_blake2.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_blake2.cpython-314-darwin.so",
+          "sha256": "7d7bfb812b6e92195b014673f6b2a579a93f17a1b4b4fc55d221e4d9ae3bb8d4",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "641efde198085e083587ac41b92bde1290bef433b00d05ba69ee54c0e9022291",
+      "section_count": 11,
+      "sha256": "dfccd292e8afc1f4947f3e066fba57beddb11ddd97eb1987a49f823fb41e62de"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_bz2.cpython-314-darwin.so",
+          "sha256": "651f5a3f7ca36f08ee73b57793e27b90d03eea750466d7c1151f1cf142055c46",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_bz2.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_bz2.cpython-314-darwin.so",
+          "sha256": "651f5a3f7ca36f08ee73b57793e27b90d03eea750466d7c1151f1cf142055c46",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "82d12d5355efea78d11ebd387b99e39f0011d88ebd3b2370e8cbfde08adebf4d",
+      "section_count": 10,
+      "sha256": "258958f3c4f921968277b28a6ed621f574140c668ae36fca8705d614993b3c65"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_codecs_cn.cpython-314-darwin.so",
+          "sha256": "c57610dede66d05cb323d48b44d4c4fa4d5bf8debc41db4babc47b822d5e5037",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_codecs_cn.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_codecs_cn.cpython-314-darwin.so",
+          "sha256": "c57610dede66d05cb323d48b44d4c4fa4d5bf8debc41db4babc47b822d5e5037",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "44016c56db74def0537178552aaffb99fb4ba983060b268dd947b070ee3f4f06",
+      "section_count": 10,
+      "sha256": "4ffef05c74fe4fd2bbc2ccb0ec4e56595c67e82643251542486c16dc2e8b8948"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_codecs_hk.cpython-314-darwin.so",
+          "sha256": "5897ab8a93bb50e16be00c8f135451e2d38438f6fa91db835d373596e65e97db",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_codecs_hk.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_codecs_hk.cpython-314-darwin.so",
+          "sha256": "5897ab8a93bb50e16be00c8f135451e2d38438f6fa91db835d373596e65e97db",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "a31ca3fb043748b46373caf13ac75686ba0d724ab987f4bdedec64f90131d0a3",
+      "section_count": 10,
+      "sha256": "874d7afae4e77617c0b6bc72ad6884b7b19fea4d29c00f0574783da505de9ad7"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_codecs_iso2022.cpython-314-darwin.so",
+          "sha256": "71e1a5939892f87c431e8b3b0a457dfa723ac77feecd6bc082533dd7b0cdbce9",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_codecs_iso2022.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_codecs_iso2022.cpython-314-darwin.so",
+          "sha256": "71e1a5939892f87c431e8b3b0a457dfa723ac77feecd6bc082533dd7b0cdbce9",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "25781d284a65679d315f70cfe5de827d34adae8d9ef3b7e5b97be6a648876478",
+      "section_count": 10,
+      "sha256": "a76b8780b897d92dfeba0959d808d04e8b80d6f6716f95ae5f1de39c900a16bb"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_codecs_jp.cpython-314-darwin.so",
+          "sha256": "ba281c47a39f40fbc3e3a600093614b5f4aa15868dfdb8abba6e2aefe118baba",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_codecs_jp.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_codecs_jp.cpython-314-darwin.so",
+          "sha256": "ba281c47a39f40fbc3e3a600093614b5f4aa15868dfdb8abba6e2aefe118baba",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "37b0383ceff6c330e3d8ed3107fc323ce9768a85f93453c35c7c304497ccc2aa",
+      "section_count": 10,
+      "sha256": "2adc8ec2ce49f5fbfb2d081ad2e419a0d2dc264d929faf4a866f94795d9ae47b"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_codecs_kr.cpython-314-darwin.so",
+          "sha256": "80805d5e8d9e85690eb42bcbacea6d7263d5ed72310db731fe55aa2d62c9993e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_codecs_kr.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_codecs_kr.cpython-314-darwin.so",
+          "sha256": "80805d5e8d9e85690eb42bcbacea6d7263d5ed72310db731fe55aa2d62c9993e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "1f1ba0e82d3890b211329c1c00b31c5139f656240275ac7eb2f5649a48b0ec03",
+      "section_count": 10,
+      "sha256": "410e25d92eb2051795e3ea7c2b113d98e001fcb05a11aff5230d60be8e25e4de"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_codecs_tw.cpython-314-darwin.so",
+          "sha256": "d4ee344e888ed9ebd6eb2d4881ba9822341c3925d18eef43781ca8999e753ed2",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_codecs_tw.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_codecs_tw.cpython-314-darwin.so",
+          "sha256": "d4ee344e888ed9ebd6eb2d4881ba9822341c3925d18eef43781ca8999e753ed2",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "65dbd42ca2c8a9e8ffa70e14adbc3648413cf4e99ddcdca3aa5a34650dd280ea",
+      "section_count": 10,
+      "sha256": "8554e6b6d276bae500730e38dca7b44586de3e7b00bb718af49f5f0df49956ec"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_csv.cpython-314-darwin.so",
+          "sha256": "78c39a8aa60c74b510e09861530712f006dfb95dd06fc11ce0547f323bb10518",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_csv.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_csv.cpython-314-darwin.so",
+          "sha256": "78c39a8aa60c74b510e09861530712f006dfb95dd06fc11ce0547f323bb10518",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "e4e9b6cde5526a86328864461815ae8a0997b73f06d47c10677d55a0fdeca2b5",
+      "section_count": 10,
+      "sha256": "001d6adb180c3ceb353fff4d4b9fbbcd7f3c25f9773b547b33a119255914e90f"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_ctypes.cpython-314-darwin.so",
+          "sha256": "9f3bfba4b84f80786d96fca79cda05dc1ce1cc0e48eb904f8167d02263484b45",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_ctypes.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_ctypes.cpython-314-darwin.so",
+          "sha256": "9f3bfba4b84f80786d96fca79cda05dc1ce1cc0e48eb904f8167d02263484b45",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "c5fbcefa3bd11fa116624e7a18d6a25d60a05474970b335470f13a662db0e0de",
+      "section_count": 11,
+      "sha256": "e791a74a57d79bb46c7824dd5ab944e86099e9a3f271cbf526cd46b27c478fc7"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_decimal.cpython-314-darwin.so",
+          "sha256": "9b6963b1bc2f01a0a08198151beb5f373318c3e72ff4912055dde1e9bcbb146c",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_decimal.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_decimal.cpython-314-darwin.so",
+          "sha256": "9b6963b1bc2f01a0a08198151beb5f373318c3e72ff4912055dde1e9bcbb146c",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "373ebed4e3cacfad52d41be21f77c007662b23f4381d1a1d00efbdb0a973f845",
+      "section_count": 10,
+      "sha256": "bae8100cb9e81b92acc4996cadc3bcf72553e4f6804625b1f130faf915b33b3f"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_hashlib.cpython-314-darwin.so",
+          "sha256": "61fe098db1eb89ddf1b2e6a55af8edf3378d8af87956a268b5c1534540efe4b7",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [
+        "OpenSSL 3.0.0"
+      ],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_hashlib.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_hashlib.cpython-314-darwin.so",
+          "sha256": "61fe098db1eb89ddf1b2e6a55af8edf3378d8af87956a268b5c1534540efe4b7",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "3d315cef2a5c8c32a966936a4dfafdff90c13cdbb820ef0d62882bb4d6ca21eb",
+      "section_count": 10,
+      "sha256": "88be15b42bef8bb98b9c49533af3e8bd6dee6a3246e4f63f14184d3ea0b52110"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_heapq.cpython-314-darwin.so",
+          "sha256": "79fe850298ae6ad6a6c9ed0a3c6b1795b0497a65fa4fbc9865280eee8cebcf33",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_heapq.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_heapq.cpython-314-darwin.so",
+          "sha256": "79fe850298ae6ad6a6c9ed0a3c6b1795b0497a65fa4fbc9865280eee8cebcf33",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "d5825c65fe75461cb3c54467b6766544bc76582b7bdbf560e655809b32f07667",
+      "section_count": 9,
+      "sha256": "f30f174b3f176c95fec6990aa932c7a8242939d22cfec65b324a13568836dcf5"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_json.cpython-314-darwin.so",
+          "sha256": "2bfbd7fae5a15c44c8dd17f1d118d1549bd1a69b8e61748defde1cab25f7434e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_json.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_json.cpython-314-darwin.so",
+          "sha256": "2bfbd7fae5a15c44c8dd17f1d118d1549bd1a69b8e61748defde1cab25f7434e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "c13c1b882ccca4cf4011b8f21d887298830ff6675d2e6885471d70689c721522",
+      "section_count": 9,
+      "sha256": "2cf2456c6a8c7781015fcbbc7eb5fc9f6619747690534b003fb1e079f4e0e24d"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_lzma.cpython-314-darwin.so",
+          "sha256": "e79856510b08c5ea4ec839ecaab3861ed4c62f1825b91b067f3f05b293dff970",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_lzma.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_lzma.cpython-314-darwin.so",
+          "sha256": "e79856510b08c5ea4ec839ecaab3861ed4c62f1825b91b067f3f05b293dff970",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "371fb3fc67b9b0524196c071b882121871a7368c6f7e4aa0c3a816b91d35ed48",
+      "section_count": 10,
+      "sha256": "b6c610e5d1921ad37f868c1a44f96829b8476b846456b447d31601d1793ddf6d"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_md5.cpython-314-darwin.so",
+          "sha256": "2cea8ba2cda571581d11c4fe2d6a8e59ffc278a51c3a07b27735fe066058ca83",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_md5.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_md5.cpython-314-darwin.so",
+          "sha256": "2cea8ba2cda571581d11c4fe2d6a8e59ffc278a51c3a07b27735fe066058ca83",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "8a2af9fa8f9cf2b2bb32bf074de0a830c6cca9f435046607c6db3625dcf7b7e7",
+      "section_count": 11,
+      "sha256": "bec5efab06b2aae7ef967c01ff46b67c1576fb0b8ca4ad605d23ea408c0094f3"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_multibytecodec.cpython-314-darwin.so",
+          "sha256": "64da533c323a418a29dfc3e87c8828494b8b4f23d7ad1c49dea972200f2b764e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_multibytecodec.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_multibytecodec.cpython-314-darwin.so",
+          "sha256": "64da533c323a418a29dfc3e87c8828494b8b4f23d7ad1c49dea972200f2b764e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "2c2a70ceac9c630c40efcbff675bed650511602b914df71444c7c517780aa645",
+      "section_count": 10,
+      "sha256": "809dbde9beb503a1df25bd697a475cdf58d35130919b665cba4cbc150fe45186"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_pickle.cpython-314-darwin.so",
+          "sha256": "4cbcfc669b2a64fbfc7303043b045d56a072379ce46c5d504fe86e99a1b14a58",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_pickle.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_pickle.cpython-314-darwin.so",
+          "sha256": "4cbcfc669b2a64fbfc7303043b045d56a072379ce46c5d504fe86e99a1b14a58",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "2a5e319103928cadc79d18611c0fcfe6da3b535bf7bd0e1886f0b30ba6b10e6a",
+      "section_count": 10,
+      "sha256": "b0cb97034079e93236279b87fd41210c99d154c2c3eaa431de8b4afed121ce9b"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_posixsubprocess.cpython-314-darwin.so",
+          "sha256": "2a532fd99d0d7d45fb73dc8a1b211a518d077a985908878b9f0e16acd96dbf56",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_posixsubprocess.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_posixsubprocess.cpython-314-darwin.so",
+          "sha256": "2a532fd99d0d7d45fb73dc8a1b211a518d077a985908878b9f0e16acd96dbf56",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "8833ce81e201c79f08ec3c9d083c3a76ebe4575536132d7bbf3735e676dc2859",
+      "section_count": 9,
+      "sha256": "c702961425271adf926f3a697df63c5eee868270f68bbda5ffd0b93e16e85893"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_queue.cpython-314-darwin.so",
+          "sha256": "b0c588845d17ddb9926c523e337c2435f61b4786d18c00bfc45d19992f664c6e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_queue.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_queue.cpython-314-darwin.so",
+          "sha256": "b0c588845d17ddb9926c523e337c2435f61b4786d18c00bfc45d19992f664c6e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "59731439642f15d90d9c497cbed35303fc62d0475251010ceca45345e9ed0246",
+      "section_count": 10,
+      "sha256": "1e429f652374a1268450aab78210ea0cf1e43da889016af61d7714256cabe6ee"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_random.cpython-314-darwin.so",
+          "sha256": "3f4c8a538377cd3e2d0f43731f159257ef4de976a292c17f453a42cf7467bdcd",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_random.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_random.cpython-314-darwin.so",
+          "sha256": "3f4c8a538377cd3e2d0f43731f159257ef4de976a292c17f453a42cf7467bdcd",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "8fd45547e0e1022d7b92328acb15cc58db884668195ed7ebe47db12fcc4477be",
+      "section_count": 9,
+      "sha256": "49eca37de8f3fa58e52cc710710e889673a8ae31b3e58c56cd83a2898d83bef8"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_scproxy.cpython-314-darwin.so",
+          "sha256": "9a649bba8e6cd597a6c01d2d02ee2cb81822503d38e06dc0d1c97f7f2227b31b",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_scproxy.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_scproxy.cpython-314-darwin.so",
+          "sha256": "9a649bba8e6cd597a6c01d2d02ee2cb81822503d38e06dc0d1c97f7f2227b31b",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "18bfaf7a4efc5e944c432f6ae83cf295d3e2749d5720e9a284bba188db458bf8",
+      "section_count": 8,
+      "sha256": "1a03cd30c0152e9e12a537840f029793e95f4aca6a2241a39a39e3a4c8c2511f"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_sha1.cpython-314-darwin.so",
+          "sha256": "cb7245be38de76d400225fca86672123fc92317c29636d0c5e404eb0434b107b",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_sha1.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_sha1.cpython-314-darwin.so",
+          "sha256": "cb7245be38de76d400225fca86672123fc92317c29636d0c5e404eb0434b107b",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "b5e72e718566c3d6a5940c3a5eee3b68d273096b9615cbd024769fff4268ba51",
+      "section_count": 10,
+      "sha256": "c3150a3e9bfe5c14fce7a9a8a29eb7e928c88d304ef85d5dae26c84cf2c5c667"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_sha2.cpython-314-darwin.so",
+          "sha256": "6d2c78bedca47eb3dd3daa33401f7a65985ace7366f16bd333a2505b7d15710c",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_sha2.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_sha2.cpython-314-darwin.so",
+          "sha256": "6d2c78bedca47eb3dd3daa33401f7a65985ace7366f16bd333a2505b7d15710c",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "7d29a1ce61a0930ff42ee565f1a62d70dcf75fa56eb4a93b16b26d8bdbafe0ff",
+      "section_count": 11,
+      "sha256": "5a6645157901f020bd47d73079196a3600bf08bf29e698d112d09a8e9f9a5db7"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_sha3.cpython-314-darwin.so",
+          "sha256": "d1c9fe388c5eb53f42e09a07b46883665321bc95af7ece233bee8a2a6fe30a6d",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_sha3.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_sha3.cpython-314-darwin.so",
+          "sha256": "d1c9fe388c5eb53f42e09a07b46883665321bc95af7ece233bee8a2a6fe30a6d",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "be6ab863705684bbf7b924a0dea7569986af4bfe5272d7c206096ae909d5de1d",
+      "section_count": 11,
+      "sha256": "fcf6cb220882c034666627fe98d126284bde80571b8b19077119489477be6610"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_socket.cpython-314-darwin.so",
+          "sha256": "8e7da415fe30758f71241a2c5d242aa841cd89035c6f7a8a837ec0d1409de777",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_socket.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_socket.cpython-314-darwin.so",
+          "sha256": "8e7da415fe30758f71241a2c5d242aa841cd89035c6f7a8a837ec0d1409de777",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "d791d5a6d901a7f181db3628deb41bc36b5db20be37bf56f457cfd76c1e7f90d",
+      "section_count": 10,
+      "sha256": "36f127ea749c68634847bc035d37b2d722e657c754ba8058f9394da32b49d0e0"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_ssl.cpython-314-darwin.so",
+          "sha256": "2527fbdff40d355de80e9267b8478c58faf3543d8a92c4f60a2d68b02b2b1710",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_ssl.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_ssl.cpython-314-darwin.so",
+          "sha256": "2527fbdff40d355de80e9267b8478c58faf3543d8a92c4f60a2d68b02b2b1710",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "65f6e814ead88db673c16686053b904507d8cd59ff9532a08463c49c1262e394",
+      "section_count": 10,
+      "sha256": "a56bae5ded868592574d56e3177f2c77b65f8257826f9a2ee510017dac8c223b"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_statistics.cpython-314-darwin.so",
+          "sha256": "bb7f36e55d606ad39cf22a3eb65484062de96d000ee21e8c50e037528679c537",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_statistics.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_statistics.cpython-314-darwin.so",
+          "sha256": "bb7f36e55d606ad39cf22a3eb65484062de96d000ee21e8c50e037528679c537",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "f630db1f9a6569daf759161bf34b3852451986c992afdec61978ae82945fc3a1",
+      "section_count": 9,
+      "sha256": "5fd6be54e3677e0d1bc5cbd11c86d0ce42daee52c9e2e2a7533b424826a5ac67"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_struct.cpython-314-darwin.so",
+          "sha256": "13a219f523b4aa6741b593ea5cfd3ecaafcdf38bf0c388eb09d5f5e97c3cdec3",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_struct.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_struct.cpython-314-darwin.so",
+          "sha256": "13a219f523b4aa6741b593ea5cfd3ecaafcdf38bf0c388eb09d5f5e97c3cdec3",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "032665b373f239a675731b2176064aec91f0dc8be335939027232682a6507b69",
+      "section_count": 10,
+      "sha256": "13a02f216f92deda2ba1c776721c35fe30f7c614285e494f1ed412038e9a14b0"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_tkinter.cpython-314-darwin.so",
+          "sha256": "c5fd1aa44bdb6538084a968d6117c24c59f6f2e18fac48c5b3174c4b505f7694",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_tkinter.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_tkinter.cpython-314-darwin.so",
+          "sha256": "c5fd1aa44bdb6538084a968d6117c24c59f6f2e18fac48c5b3174c4b505f7694",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "bc03be7fba435649d950daa785f0f6e5815a6c0d8a65a717b0012cabbe5a739f",
+      "section_count": 9,
+      "sha256": "bdca587c8848bc6ac74e28daff608d4a8172ec84b4d47282b5f8fcebc8164375"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "_zstd.cpython-314-darwin.so",
+          "sha256": "97bc1356ecdda53aa12b6e97a871254c8368497c8a7db0e41fdee47d79b57db2",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/_zstd.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "_zstd.cpython-314-darwin.so",
+          "sha256": "97bc1356ecdda53aa12b6e97a871254c8368497c8a7db0e41fdee47d79b57db2",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "2231ff832b0b78a68a3025cf24f5de7b45ec9df9010da4542ceed6fb4f44189d",
+      "section_count": 10,
+      "sha256": "03ec748e95e3b4a89031dcd7726dfc295011fbd3700858d624a83bb7948fc9d4"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "array.cpython-314-darwin.so",
+          "sha256": "4f4e2b94ee9c99ace4bac121623cc8276118cdb24eebb24f0ffc66d3bbe80e59",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/array.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "array.cpython-314-darwin.so",
+          "sha256": "4f4e2b94ee9c99ace4bac121623cc8276118cdb24eebb24f0ffc66d3bbe80e59",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "0298382c37470b40e9b5f99943c20b9971cae04f34042eb0ac3681a79051866a",
+      "section_count": 10,
+      "sha256": "aed68533e6f5ac43eb908692dda948ce8f4ef9faeb6a55d856e5cb6f755fc3a3"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "binascii.cpython-314-darwin.so",
+          "sha256": "ff589922c33d292106c5d5a4a5774f4b9add1fd8828b348fadad6410303ee38e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/binascii.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "binascii.cpython-314-darwin.so",
+          "sha256": "ff589922c33d292106c5d5a4a5774f4b9add1fd8828b348fadad6410303ee38e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "7c2910e2dacb0a212cd705c182cf3a3f722c844f86938873b6a4655efe1c16fc",
+      "section_count": 10,
+      "sha256": "3453cea0586ca6ba9f66915acc6096dece22a16e57471841687420638b8d5fc5"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "fcntl.cpython-314-darwin.so",
+          "sha256": "59c4aa46e4e01d6948df82e7fafdc1c4a9ccc39c23fc4b23321878fd7844481e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/fcntl.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "fcntl.cpython-314-darwin.so",
+          "sha256": "59c4aa46e4e01d6948df82e7fafdc1c4a9ccc39c23fc4b23321878fd7844481e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "b397fa03b59a5422e17a6bb5a081dc8fd462e0d80d0e1a2f31d8d5bcebbb5529",
+      "section_count": 9,
+      "sha256": "95e116cd21acc6e1bbad32fa72c38bbeb5979dc05adc9de5d7a9e9466bd29b29"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "grp.cpython-314-darwin.so",
+          "sha256": "fad8d5e114136a575341818785b770aa98e0ca4f415e688aae3fe02ac7d3b906",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/grp.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "grp.cpython-314-darwin.so",
+          "sha256": "fad8d5e114136a575341818785b770aa98e0ca4f415e688aae3fe02ac7d3b906",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "9e9411bee784531d2de20632956cf005951ea4beed6e8d68420d4964ed056d3f",
+      "section_count": 10,
+      "sha256": "57d82ca4daf93e2555ba6f53bc59dd741c4d93501d312ac4f8e8e3c87ec13660"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "math.cpython-314-darwin.so",
+          "sha256": "9b468be89cb8f348e10d6672639c573f7d96da924a61ce0c3665a46a7250e4f9",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/math.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "math.cpython-314-darwin.so",
+          "sha256": "9b468be89cb8f348e10d6672639c573f7d96da924a61ce0c3665a46a7250e4f9",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "9856a9c391692a5661a33dc4ed0661040adbee32be8b3c53e47826e5a5165db4",
+      "section_count": 10,
+      "sha256": "4b5abaf8b704f07bf2c9317b71fb9185c6ceea12051b859c9bce7c89f04eb56c"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "pyexpat.cpython-314-darwin.so",
+          "sha256": "1af68bdbd7474cd6c7c38c70eca52c116c04c84e6887578a9daaf97467ac59bd",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/pyexpat.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "pyexpat.cpython-314-darwin.so",
+          "sha256": "1af68bdbd7474cd6c7c38c70eca52c116c04c84e6887578a9daaf97467ac59bd",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "47671b77ef9201bf60a575ca1cae487631f008d68edf68dfbba130331185e2fa",
+      "section_count": 10,
+      "sha256": "019697d4832cf76fb6e871eedbd30a766595fb953c00c2c048914b58f748a691"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "resource.cpython-314-darwin.so",
+          "sha256": "906a487926a5571a5655f42d0193da50c12124f909a37a6c1ddeead4e44874bc",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/resource.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "resource.cpython-314-darwin.so",
+          "sha256": "906a487926a5571a5655f42d0193da50c12124f909a37a6c1ddeead4e44874bc",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "2b86dd93072f5a0cfba757337353b082222b4cd26ea28dd82b4a6aaa69dc3ec6",
+      "section_count": 9,
+      "sha256": "cba631ee37b636d88bb35809b577e6c639c7d3e1e6ffd33daf1830f5cb45deb9"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "select.cpython-314-darwin.so",
+          "sha256": "bb4ead7173ee3c9d1057b44fee361fab74111e55a7afc9e75640eb62ed26b258",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/select.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "select.cpython-314-darwin.so",
+          "sha256": "bb4ead7173ee3c9d1057b44fee361fab74111e55a7afc9e75640eb62ed26b258",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "1f0ce68d9136dcca392ee21e61faf52edc4a2a1159d97ca283148c1f3214d0ed",
+      "section_count": 9,
+      "sha256": "7d28a753721f0f3fcd8d28b4c9e3c49f5aba77f926372c5630cccb6a1c9f581d"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "unicodedata.cpython-314-darwin.so",
+          "sha256": "2446c1b7a5d6e7e68cfbdf224a02d03edd17d98fedc8ea2d55c6943c7009acc0",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/unicodedata.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "unicodedata.cpython-314-darwin.so",
+          "sha256": "2446c1b7a5d6e7e68cfbdf224a02d03edd17d98fedc8ea2d55c6943c7009acc0",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "10adca5269e0a36a08dc783c138717cd228ca18f1bfc0f3ef76b3bda30627a0f",
+      "section_count": 10,
+      "sha256": "a3229a1918cc9e9de5c0c0c88ba525a522a13544bf4c42ada839b9fcbe2638b3"
+    },
+    {
+      "all_file_backed_section_matches": [
+        {
+          "name": "zlib.cpython-314-darwin.so",
+          "sha256": "2f2af0895a85eb1ddc3c0b12f3ddd081db037fc9fe4af3b4fded64e5cfe9b86e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "embedded_version_markers": [],
+      "exact_matches": [],
+      "file": "GOLD168/_internal/python3.14/lib-dynload/zlib.cpython-314-darwin.so",
+      "same_basename_sources": [
+        {
+          "name": "zlib.cpython-314-darwin.so",
+          "sha256": "2f2af0895a85eb1ddc3c0b12f3ddd081db037fc9fe4af3b4fded64e5cfe9b86e",
+          "source": "CPYTHON_TOOLCHAIN"
+        }
+      ],
+      "section_content_sha256": "ac44b8c1a29f3c264e9992d9c4578ce903dab52b77385c834fda99fb53dfaa6c",
+      "section_count": 10,
+      "sha256": "f1e9ee8a2c927ffcfd0fd421b79a1b74348bfcb9d9010571b62f6811c63d2bc4"
+    }
+  ],
+  "platform": "macos-arm64",
+  "portable_sha256": "5d52f3c47dae28101ecf83137392c779997eece0dabf6deb0a34fbf53ba4edca",
+  "python": "3.14.11 (v3.14.11:28de0e370c6, Dec  8 2026, 09:29:26) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "schema": "gold168.runtime-provenance.v1",
+  "scope": "Exact byte identity against pinned host Python, pinned PyPI wheel and Windows system components; matching names/version markers alone do not establish byte identity or licence clearance",
+  "section_content_matches": 50,
+  "unmatched": 50,
+  "wheels": [
+    {
+      "name": "cffi-2.1.1-cp314-cp314-macosx_11_0_arm64.whl",
+      "notice_hashes": {
+        "cffi-2.1.1.dist-info/licenses/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+      },
+      "sha256": "661c298b4821edebead0c91edd2b00374d67ad7c5a1f7a91d4442633b79d6a72"
+    },
+    {
+      "name": "cryptography-51.0.1-cp311-abi3-macosx_11_0_arm64.whl",
+      "notice_hashes": {
+        "cryptography-51.0.1.dist-info/licenses/LICENSE": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb",
+        "cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+        "cryptography-51.0.1.dist-info/licenses/LICENSE.BSD": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+      },
+      "sha256": "bd30acaa76c9f3a0037cb2a9250558bf207b98b9fc97dc1322654986f8a789c2"
+    }
+  ]
+}

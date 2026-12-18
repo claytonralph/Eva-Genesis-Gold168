@@ -1,0 +1,69 @@
+{
+  "files": [
+    {
+      "file": "openssl-LICENSE.txt.txt",
+      "git_blob_sha1": "49cc83d2ee29d13453188217f0e4edd70c7f842f",
+      "label": "openssl",
+      "ref": "openssl-3.5.10",
+      "repository": "openssl/openssl",
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+      "upstream_path": "LICENSE.txt"
+    },
+    {
+      "file": "tcl-license.terms.txt",
+      "git_blob_sha1": "d8049cd9e7ca055f7e584a76f88861a294b30c9c",
+      "label": "tcl",
+      "ref": "core-9-0-5",
+      "repository": "tcltk/tcl",
+      "sha256": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
+      "upstream_path": "license.terms"
+    },
+    {
+      "file": "tk-license.terms.txt",
+      "git_blob_sha1": "01264352c87ca7e34771bd1ee18bed5201ef139f",
+      "label": "tk",
+      "ref": "core-9-0-5",
+      "repository": "tcltk/tk",
+      "sha256": "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198",
+      "upstream_path": "license.terms"
+    },
+    {
+      "file": "cpython-LICENSE.txt",
+      "git_blob_sha1": "20cf39097c68baa17cc566b64e76d34ebf034044",
+      "label": "cpython",
+      "ref": "v3.14.11",
+      "repository": "python/cpython",
+      "sha256": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231",
+      "upstream_path": "LICENSE"
+    },
+    {
+      "file": "cpython-windows-build-get_externals.bat.txt",
+      "git_blob_sha1": "76e18b7cbf1a44e61fb5e6ded663c394991cd46a",
+      "label": "cpython-windows-build",
+      "ref": "v3.14.11",
+      "repository": "python/cpython",
+      "sha256": "37a3b52c79042af9e57cdb3e9b9744a05c4f17859ef32a65daf8f698d4373754",
+      "upstream_path": "PCbuild/get_externals.bat"
+    },
+    {
+      "file": "cpython-macos-build-build-installer.py.txt",
+      "git_blob_sha1": "f57b2c2c953bef81f00df82db89df3c798937318",
+      "label": "cpython-macos-build",
+      "ref": "v3.14.11",
+      "repository": "python/cpython",
+      "sha256": "3a99e90374b575528e4ba751477a8b849258ebb6d81f562b434088a0ccfc5a2c",
+      "upstream_path": "Mac/BuildScript/build-installer.py"
+    },
+    {
+      "file": "cpython-windows-properties-python.props.txt",
+      "git_blob_sha1": "f60cf9c07195dbee245cadeb328af119a046ef8e",
+      "label": "cpython-windows-properties",
+      "ref": "v3.14.11",
+      "repository": "python/cpython",
+      "sha256": "5e862494e16b8b9c216c7fa29a6041ec6b2f034153c031b5a1e9d1328a5af30b",
+      "upstream_path": "PCbuild/python.props"
+    }
+  ],
+  "scope": "Verified upstream source blobs, not legal clearance or all downstream patches",
+  "status": "PASS"
+}
