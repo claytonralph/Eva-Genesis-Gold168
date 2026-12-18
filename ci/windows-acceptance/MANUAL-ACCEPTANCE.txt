@@ -1,0 +1,18 @@
+Windows edition/build:
+Host architecture:
+Standard non-administrator user (yes/no):
+No Python installed before setup (yes/no):
+Installer SHA256 verified:
+Graphical install:
+Start menu launch:
+G12 roundtrip and SHA256 comparison:
+G20 roundtrip and SHA256 comparison:
+G24 roundtrip and SHA256 comparison:
+Wrong password rejected with no output:
+Existing destination unchanged:
+Cancellation removes partial result:
+Settings retained on relaunch:
+About and navigation at normal and large font scaling:
+Uninstall and shortcut removed:
+Any errors or abnormal behaviour:
+Date and tester initials:

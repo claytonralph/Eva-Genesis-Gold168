@@ -1,0 +1,38 @@
+name: GOLD168 Windows acceptance kit
+'on':
+  push:
+    branches: [ci/windows-acceptance-kit]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  assembly:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Download existing qualified artifacts, without rebuilding
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh run download 50335235733 -n windows-runtime314-candidate-binaries -D "$RUNNER_TEMP/native-binaries"
+          gh run download 50335235733 -n windows-runtime314-candidate-evidence -D "$RUNNER_TEMP/native-evidence"
+      - name: Verify expected bytes and assemble acceptance kit
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          printf '%s  %s\n' '21e1899f0a44d8a666535e0391b0face83d20690f3e0ff5e1783c1854cf22c9a' native-binaries/installer/GOLD168-1.0-Prototype-Setup.exe '76ca655c1a8f2880e44124bcc28f7f0eb83f28914f7b21cff1b4fa92373ff2ba' native-evidence/g168-windows/PORTABLE-SHA256SUMS.txt | sha256sum -c -
+          mkdir acceptance-kit
+          cp "$GITHUB_WORKSPACE/ci/windows-acceptance/"* acceptance-kit/
+          cp native-binaries/installer/GOLD168-1.0-Prototype-Setup.exe acceptance-kit/
+          cp native-evidence/g168-windows/PORTABLE-SHA256SUMS.txt acceptance-kit/
+          printf '%s\n' '21e1899f0a44d8a666535e0391b0face83d20690f3e0ff5e1783c1854cf22c9a' > acceptance-kit/installer-sha256.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: GOLD168-1.0-Windows-Acceptance-Runtime314
+          retention-days: 30
+          if-no-files-found: error
+          path: ${{ runner.temp }}/acceptance-kit/
