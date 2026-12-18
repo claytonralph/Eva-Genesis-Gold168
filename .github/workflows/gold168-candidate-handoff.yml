@@ -1,0 +1,39 @@
+name: GOLD168 consolidated candidate handoff verification
+'on':
+  push:
+    branches: [ci/candidate-handoff]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  assemble:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify source freeze and download qualified inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -B desktop/scripts/verify_package.py
+          for platform in windows linux-x64 macos-arm64; do
+            gh run download 50335235733 -n "$platform-runtime314-candidate-binaries" -D "$RUNNER_TEMP/artifacts/$platform"
+          done
+          gh run download 50331440522 -n sdk-51-candidate-evidence -D "$RUNNER_TEMP/artifacts/sdk"
+      - name: Verify exact download hashes and assemble source and developer handoff
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -B ci/assemble-handoff.py "$RUNNER_TEMP/artifacts" "$RUNNER_TEMP/handoff"
+          cd "$RUNNER_TEMP/handoff"
+          sha256sum -c SHA256SUMS.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: GOLD168-1.0-Prototype-source-SDK-qualified-candidate-handoff
+          path: ${{ runner.temp }}/handoff/
+          if-no-files-found: error
+          retention-days: 30
