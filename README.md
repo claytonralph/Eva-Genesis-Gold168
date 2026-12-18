@@ -55,6 +55,8 @@ This is the public **source repository** for GOLD168 1.0 Prototype. Native relea
 
 [Windows graphical installer acceptance kit](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50336254971/artifacts/17244652347) (download and extract; use a clean standard-user test machine; unsigned candidate, not a release).
 
+[Consolidated source and SDK/developer-kit candidate handoff](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50399391151/artifacts/17272087895) (SHA-256 verified; 94/94 internal files checked, all six application assets and SDK archive independently rehashed; application files remain at the platform links above).
+
 [Exact candidate qualification record](RELEASE-CANDIDATE-QUALIFICATION.md). GitHub Actions artifacts expire and may require a signed-in GitHub account. Windows installed acceptance passed with user confirmation and verified receipts; Linux and macOS also passed hosted installation/removal; consumer signing, remaining runtime security and redistribution review remain release gates.
 
 <p align="center">

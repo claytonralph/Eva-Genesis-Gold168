@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "source_commit": "1f65d5575e87f80b70cf9243bc2a682229fa13c9",
+  "inputs": [
+    {
+      "path": "windows/GOLD168-1.0-Windows-Portable.zip",
+      "bytes": 18536886,
+      "sha256": "1d357ae29c6150be826f5f2cda99828c386e2fd04ae66534c237cee26140d1b3",
+      "artifact_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733/artifacts/17244760105"
+    },
+    {
+      "path": "windows/installer/GOLD168-1.0-Prototype-Setup.exe",
+      "bytes": 15774300,
+      "sha256": "21e1899f0a44d8a666535e0391b0face83d20690f3e0ff5e1783c1854cf22c9a",
+      "artifact_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733/artifacts/17244760105"
+    },
+    {
+      "path": "linux-x64/GOLD168-1.0-Portable.tar.gz",
+      "bytes": 33979746,
+      "sha256": "6f8198d363193bcc2adf4c42e0954f75e44e7597fb45b787bfa009cc2068e398",
+      "artifact_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733/artifacts/17244068005"
+    },
+    {
+      "path": "linux-x64/installer/GOLD168-1.0-Linux-amd64.deb",
+      "bytes": 26459252,
+      "sha256": "0efd59858f4222638ff9193c4bc02ca410944097bf37a1963b7aabdfea940d2b",
+      "artifact_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733/artifacts/17244068005"
+    },
+    {
+      "path": "macos-arm64/GOLD168-1.0-Portable.tar.gz",
+      "bytes": 17062629,
+      "sha256": "5d52f3c47dae28101ecf83137392c779997eece0dabf6deb0a34fbf53ba4edca",
+      "artifact_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733/artifacts/17243943414"
+    },
+    {
+      "path": "macos-arm64/installer/GOLD168-1.0-macOS-arm64.dmg",
+      "bytes": 19732250,
+      "sha256": "b3729abbbf2151233e9ed6c23e4f815b2ced7d0d76315239ccd2c941fd6f4eef",
+      "artifact_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733/artifacts/17243943414"
+    },
+    {
+      "path": "sdk/g168-sdk-distribution.tar.gz",
+      "bytes": 413310,
+      "sha256": "d6858461f67d3af223e2cc066e418263cc8efd2bf5b6d814852b022c9ff698e6",
+      "artifact_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50331440522/artifacts/17241029630"
+    }
+  ]
+}

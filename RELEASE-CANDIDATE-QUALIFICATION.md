@@ -91,3 +91,7 @@ Independent security review, full platform redistribution notices, signing/authe
 - [Native inventory and notices](docs/qualification/runtime-provenance/). The candidate binary hashes remain unchanged. 
 
 **Disposition:** Formalisation gate PASS for the stated 61 theorems and identified assumptions. Linux and macOS scoped native provenance PASS at their respective byte/section levels. Windows Microsoft redistributable byte provenance and distribution rights remain open. Independent cryptographic review, final redistribution compliance, ordinary consumer installation scope and signing/authenticity remain gates; unsigned macOS Gatekeeper rejection is documented. Public release and registry publication are HOLD.
+
+## Consolidated handoff
+
+[Verification run 50399391151](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50399391151) passed. [Source and SDK/developer kit artifact](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50399391151/artifacts/17272087895) has SHA-256 `6ba070473da6e892d6f791690d11f8d51b8edda3a5b1e17b3964157677877cfb`; downloaded artifact ZIP integrity and all 94 internal SHA-256 manifest entries independently checked. All six exact prior desktop packages and the qualified SDK archive were retrieved and rehashed, matching 7/7 expected hashes; [input receipt](docs/qualification/qualified-inputs-handoff.json). Source archive is pinned to `1f65d5575e87f80b70cf9243bc2a682229fa13c9`. Held application binaries were not duplicated. No final public release or SDK registry upload was performed.
