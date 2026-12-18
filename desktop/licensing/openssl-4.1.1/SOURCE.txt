@@ -1,0 +1,3 @@
+OpenSSL 4.1.1 upstream files: https://github.com/openssl/openssl/tree/openssl-4.1.1
+LICENSE.txt original Git blob: 49cc83d2ee29d13453188217f0e4edd70c7f842f
+AUTHORS.md original Git blob: 5b036a0d8358167c87c7fa275cc671cd222dcce6

@@ -19,10 +19,9 @@ from app.output_paths import external_new_path
 
 
 def check_version(version):
-    # Accept stable cryptography releases in the pinned requirements range.
-    match = re.fullmatch(r'(\d+)\.\d+(?:\.\d+)*(?:\.post\d+)?', version)
-    if not match or not 43 <= int(match.group(1)) < 47:
-        raise ValueError('cryptography must be a stable version >=43,<47; found ' + version)
+    # Release candidate is qualified against one exact backend.
+    if version != '51.0.1':
+        raise ValueError('cryptography must be exactly 51.0.1; found ' + version)
 
 
 def check_filesystem(directory):

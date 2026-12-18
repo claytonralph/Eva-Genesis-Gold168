@@ -32,6 +32,7 @@ try {
     if (-not (Test-Path $exe)) { throw 'Expected executable missing.' }
     $bundle = Join-Path $out 'dist\GOLD168'
     Copy-Item -LiteralPath (Join-Path $root 'licensing') -Destination (Join-Path $bundle 'licensing') -Recurse
+    & $PythonExecutable -B scripts/collect_runtime_notices.py (Join-Path $bundle 'licensing/runtime-notices') --bundle $bundle; Check-Exit
     $manifest = Join-Path $out 'PORTABLE-SHA256SUMS.txt'
     & $PythonExecutable -B scripts/bundle_gate.py snapshot $bundle $manifest; Check-Exit
     $report = Join-Path $out 'packaged-qualification.json'

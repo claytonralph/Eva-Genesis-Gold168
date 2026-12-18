@@ -44,7 +44,7 @@ Original architecture, invention and development: **Dr. Ralph Clayton | [VTM Lab
 
 ### Availability
 
-This is the public **source repository**, not a binary release. The Python-dependent Windows graphical test installer has been reported installed and running on a Windows PC. The standalone frozen Windows installer, macOS build and complete native Windows suite are not yet qualified. Linux functional qualification is recorded.
+This is the public **source repository**. The 46.0.4 functional control successfully built a Windows x64 standalone installer and portable bundle, and Linux x64 and macOS ARM64 portable applications. Its native test evidence is recorded below. Those temporary control artifacts are not the final distribution; 51.0.1 is the selected backend for the release candidate. Public binaries await the remaining acceptance and distribution gates.
 
 <p align="center">
   <a href="#run-from-source"><img src="https://img.shields.io/badge/Run-from%20source-c8a65a?style=for-the-badge" alt="Run from source"></a>
@@ -103,7 +103,7 @@ Install the Python SDK and set `GOLD168_PYTHON` to that interpreter. From `sdk/g
 go test -v ./...
 ```
 
-The Go adapter uses the Python CLI, not an independent cipher implementation. The module namespace remains `gold168.local/sdk` until a public module namespace is deliberately adopted.
+The Go adapter uses the Python CLI, not an independent cipher implementation. The repository module namespace is `github.com/claytonralph/Eva-Genesis-Gold168/sdk/go`. A versioned Go module requires a verified `sdk/go/v1.0.0` tag; registry availability is not yet claimed.
 
 ### C / CMake
 
@@ -144,7 +144,7 @@ Dr. Ralph Clayton · VTM Labs · 2026
   <img src="docs/media/gold168-evidence.svg" alt="Recorded local qualification: 80 unit tests, 900 vectors, 1800 C comparisons and 2 Go integration tests" width="100%">
 </p>
 
-These are recorded local qualification results, not a claim that the hosted native workflow has passed. See the [repository validation record](REPOSITORY-VALIDATION.md), [desktop qualification report](desktop/QUALIFICATION_REPORT.md) and [GUI qualification](desktop/GUI_FINAL_QUALIFICATION.md) for scope and historical evidence.
+The earlier local qualification is shown above. Hosted control builds also passed: [Windows native run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/49627517687) (nine GUI suites, 900 vectors, 25 packaged checks, 1,069 portable files); [Linux/macOS native and SDK run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50330221901) (both native builds, Python SDK interoperability, two Go tests, four CMake tests and 1,800 C comparisons). The latter run also successfully tested the candidate cryptography 51.0.1 backend on original source. Lean setup failed before compilation. These are functional, not security, results. See the [repository validation record](REPOSITORY-VALIDATION.md), [desktop qualification report](desktop/QUALIFICATION_REPORT.md) and [GUI qualification](desktop/GUI_FINAL_QUALIFICATION.md) for scope and historical evidence.
 
 ### Security and research scope
 
@@ -173,13 +173,13 @@ Open [GitHub Actions](https://github.com/claytonralph/Eva-Genesis-Gold168/action
 | Job | Purpose |
 | --- | --- |
 | Windows | Frozen standalone application and Inno Setup installer |
-| Linux | Native portable bundle |
-| macOS | ARM64 native portable bundle |
+| Linux | Native portable bundle, DEB and physical capacity test |
+| macOS | ARM64 native portable bundle and disk image |
 | SDK | Python, Go and C integration checks |
 | Dependency | Updated backend migration pilot |
 | Lean | Mathematical formalisation compilation |
 
-All outputs are temporary CI artifacts, not published GitHub Releases. No run is triggered automatically on push. Native jobs use the existing 46.0.4 functional control, not a security-cleared backend. The proposed 51.0.1 migration is a separate qualification job. GUI availability, runner storage and toolchain installation can affect results.
+All outputs are temporary CI artifacts, not published GitHub Releases. The release-candidate jobs pin and verify cryptography 51.0.1. The historical dependency pilot replays against the earlier source. Automatic runs are restricted to a dedicated qualification branch; main is not configured to rebuild on push. GUI availability, runner storage and toolchain installation can affect results.
 
 ### Repository structure
 

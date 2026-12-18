@@ -6,9 +6,9 @@ from scripts.native_preflight import check_version, check_filesystem
 
 class PreflightTests(unittest.TestCase):
     def test_pinned_versions(self):
-        for version in ('43.0.0','46.0.4','46.0.4.post1'):
+        for version in ('51.0.1',):
             check_version(version)
-        for version in ('42.0.1','47.0.0','46.0.0rc1','46.0.0.dev1','invalid'):
+        for version in ('43.0.0','46.0.4','48.0.1','51.0.0','51.0.1.post1','51.0.2','51.0.1rc1','invalid'):
             with self.subTest(version=version), self.assertRaises(ValueError):
                 check_version(version)
     def test_filesystem_and_cleanup(self):

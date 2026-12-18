@@ -17,6 +17,7 @@ export PYTHONDONTWRITEBYTECODE=1
 "$python" -B -m PyInstaller --noconfirm --clean --onedir --name GOLD168 --add-data "$root/handover:handover" --add-data "$root/assets:assets" --distpath "$out/dist" --workpath "$out/work" --specpath "$out" "$root/main.py"
 bundle="$out/dist/GOLD168"
 cp -R "$root/licensing" "$bundle/licensing"
+"$python" -B scripts/collect_runtime_notices.py "$bundle/licensing/runtime-notices" --bundle "$bundle"
 manifest="$out/POSIX-PORTABLE-MANIFEST.json"
 report="$out/packaged-qualification.json"
 "$python" -B scripts/posix_bundle.py snapshot "$bundle" "$manifest"

@@ -1,5 +1,5 @@
 # GOLD168 Python SDK 1.0
-Install the supplied local wheel with `python -m pip install /path/to/gold168-1.0.0-py3-none-any.whl` (requires cryptography >=43,<47). Use Python 3.11+.
+Install the supplied local wheel with `python -m pip install /path/to/gold168-1.0.0-py3-none-any.whl` (requires cryptography 51.0.1). Use Python 3.11+.
 
 ```python
 from gold168 import encrypt_file, decrypt_file, verify_vectors

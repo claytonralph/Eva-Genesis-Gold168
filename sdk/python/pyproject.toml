@@ -9,7 +9,7 @@ readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.11"
-dependencies = ["cryptography>=43,<47"]
+dependencies = ["cryptography==51.0.1"]
 [project.scripts]
 gold168 = "gold168.__main__:main"
 [tool.setuptools.packages.find]

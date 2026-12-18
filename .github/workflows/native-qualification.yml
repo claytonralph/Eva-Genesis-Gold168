@@ -2,18 +2,18 @@ name: GOLD168 native qualification
 'on':
   push:
     branches:
-      - ci/remaining-native-qualification
+      - ci/release-candidate-51
     paths:
       - .github/workflows/native-qualification.yml
       - desktop/**
   workflow_dispatch:
     inputs:
       windows:
-        description: Build Windows x64 control executable and installer
+        description: Build Windows x64 candidate application and installer
         type: boolean
         default: true
       macos:
-        description: Build macOS ARM64 control portable archive
+        description: Build macOS ARM64 candidate application and DMG
         type: boolean
         default: true
       dependency:
@@ -25,7 +25,7 @@ name: GOLD168 native qualification
         type: boolean
         default: true
       linux:
-        description: Build Linux x64 portable control
+        description: Build Linux x64 candidate portable archive and DEB
         type: boolean
         default: true
       sdk:
@@ -42,7 +42,7 @@ env:
   PIP_DISABLE_PIP_VERSION_CHECK: '1'
 jobs:
   windows:
-    if: ${{ inputs.windows }}
+    if: ${{ github.event_name == 'push' || inputs.windows }}
     runs-on: windows-2025
     timeout-minutes: 30
     steps:
@@ -53,14 +53,24 @@ jobs:
       with:
         python-version: '3.12'
         architecture: x64
-    - name: Extract pinned source and install control toolchain
+    - name: Extract pinned source and install candidate toolchain
       shell: pwsh
       run: |
         $ErrorActionPreference = 'Stop'
         python -B desktop/scripts/verify_package.py
         if ($LASTEXITCODE -ne 0) { throw 'Source integrity failed' }
-        python -m pip install --only-binary=:all: cryptography==46.0.4 PyInstaller==6.16.0
-        if ($LASTEXITCODE -ne 0) { throw 'Control dependency installation failed' }
+        $wheelDir = "$env:RUNNER_TEMP/g168-rc-wheel"
+        New-Item -ItemType Directory -Path $wheelDir | Out-Null
+        python -m pip download --only-binary=:all: --no-deps --dest $wheelDir cryptography==51.0.1
+        if ($LASTEXITCODE -ne 0) { throw 'Backend download failed' }
+        $wheel = (Get-ChildItem -LiteralPath $wheelDir -Filter '*.whl' -File).FullName
+        python -B tools/dependency-migration/pilot.py verify-wheel $wheel
+        if ($LASTEXITCODE -ne 0) { throw 'Backend wheel pin mismatch' }
+        python -m pip install --only-binary=:all: $wheel PyInstaller==6.16.0
+        if ($LASTEXITCODE -ne 0) { throw 'Candidate dependency installation failed' }
+        $hash = (Get-FileHash -Algorithm SHA256 -LiteralPath $wheel).Hash.ToLowerInvariant()
+        python -B desktop/scripts/wheel_provenance.py "$env:RUNNER_TEMP/windows-wheel-provenance.json" --wheel $wheel --sha256 $hash
+        if ($LASTEXITCODE -ne 0) { throw 'Installed backend differs from pinned wheel' }
         python -m pip check
         if ($LASTEXITCODE -ne 0) { throw 'Dependency check failed' }
         $python = python -B -c 'import sys; print(sys.executable)'
@@ -104,10 +114,11 @@ jobs:
     - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
       if: ${{ always() }}
       with:
-        name: windows-control-not-release
+        name: windows-51-candidate-evidence
         retention-days: 7
         if-no-files-found: warn
         path: |
+          ${{ runner.temp }}/windows-wheel-provenance.json
           ${{ runner.temp }}/windows-toolchain.txt
           ${{ runner.temp }}/inno-version.json
           ${{ runner.temp }}/g168-windows/*.json
@@ -116,7 +127,7 @@ jobs:
     - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
       if: ${{ success() }}
       with:
-        name: windows-control-binaries-not-release
+        name: windows-51-candidate-binaries
         retention-days: 7
         if-no-files-found: error
         path: |
@@ -134,35 +145,45 @@ jobs:
       with:
         python-version: '3.12'
         architecture: arm64
-    - name: Extract and build native control
+    - name: Extract and build native candidate
       shell: bash
       run: |
         set -euo pipefail
         python -B desktop/scripts/verify_package.py
-        python -m pip install --only-binary=:all: cryptography==46.0.4 PyInstaller==6.16.0
+        mkdir "$RUNNER_TEMP/g168-rc-wheel"
+        python -m pip download --only-binary=:all: --no-deps --dest "$RUNNER_TEMP/g168-rc-wheel" cryptography==51.0.1
+        wheel=$(find "$RUNNER_TEMP/g168-rc-wheel" -name '*.whl' -type f)
+        python -B tools/dependency-migration/pilot.py verify-wheel "$wheel"
+        python -m pip install --only-binary=:all: "$wheel" PyInstaller==6.16.0
+        hash=$(python -c 'import hashlib,sys; print(hashlib.sha256(open(sys.argv[1],"rb").read()).hexdigest())' "$wheel")
+        python -B desktop/scripts/wheel_provenance.py "$RUNNER_TEMP/macos-wheel-provenance.json" --wheel "$wheel" --sha256 "$hash"
         python -m pip check
         python -m pip freeze > "$RUNNER_TEMP/macos-toolchain.txt"
         export GOLD168_PYTHON="$(python -B -c 'import sys; print(sys.executable)')"
         bash "$GITHUB_WORKSPACE/desktop/packaging/unix/BUILD-PORTABLE.sh" "$RUNNER_TEMP/g168-macos"
+        python -B desktop/packaging/unix/PACK-INSTALLER.py "$RUNNER_TEMP/g168-macos"
     - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
       if: ${{ always() }}
       with:
-        name: macos-arm64-control-not-release
+        name: macos-arm64-51-candidate-evidence
         retention-days: 7
         if-no-files-found: warn
         path: |
+          ${{ runner.temp }}/macos-wheel-provenance.json
           ${{ runner.temp }}/macos-toolchain.txt
           ${{ runner.temp }}/g168-macos/*.json
           ${{ runner.temp }}/g168-macos/source-suites/
     - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
       if: ${{ success() }}
       with:
-        name: macos-arm64-control-binary-not-release
+        name: macos-arm64-51-candidate-binaries
         retention-days: 7
         if-no-files-found: error
-        path: ${{ runner.temp }}/g168-macos/GOLD168-1.0-Portable.tar.gz
+        path: |
+          ${{ runner.temp }}/g168-macos/GOLD168-1.0-Portable.tar.gz
+          ${{ runner.temp }}/g168-macos/installer/*.dmg
   dependency:
-    if: ${{ github.event_name == 'push' || inputs.dependency }}
+    if: ${{ inputs.dependency }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -226,7 +247,7 @@ jobs:
     - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
       with:
         lake-package-directory: lean-stage/lean
-        auto-config: 'false'
+        auto-config: 'true'
         build: 'false'
         test: 'false'
         lint: 'false'
@@ -260,35 +281,55 @@ jobs:
       with:
         python-version: '3.12'
         architecture: x64
-    - name: Extract and build native control
+    - name: Extract and build native candidate
       shell: bash
       run: |
         set -euo pipefail
         python -B desktop/scripts/verify_package.py
-        python -m pip install --only-binary=:all: cryptography==46.0.4 PyInstaller==6.16.0
+        mkdir "$RUNNER_TEMP/g168-rc-wheel"
+        python -m pip download --only-binary=:all: --no-deps --dest "$RUNNER_TEMP/g168-rc-wheel" cryptography==51.0.1
+        wheel=$(find "$RUNNER_TEMP/g168-rc-wheel" -name '*.whl' -type f)
+        python -B tools/dependency-migration/pilot.py verify-wheel "$wheel"
+        python -m pip install --only-binary=:all: "$wheel" PyInstaller==6.16.0
+        hash=$(python -c 'import hashlib,sys; print(hashlib.sha256(open(sys.argv[1],"rb").read()).hexdigest())' "$wheel")
+        python -B desktop/scripts/wheel_provenance.py "$RUNNER_TEMP/linux-wheel-provenance.json" --wheel "$wheel" --sha256 "$hash"
         python -m pip check
         python -m pip freeze > "$RUNNER_TEMP/linux-toolchain.txt"
         export GOLD168_PYTHON="$(python -B -c 'import sys; print(sys.executable)')"
         sudo apt-get update
         sudo apt-get install -y xvfb xauth
         xvfb-run -a bash "$GITHUB_WORKSPACE/desktop/packaging/unix/BUILD-PORTABLE.sh" "$RUNNER_TEMP/g168-linux"
+        xvfb-run -a python -B desktop/packaging/unix/PACK-INSTALLER.py "$RUNNER_TEMP/g168-linux"
     - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
       if: ${{ always() }}
       with:
-        name: linux-x64-control-not-release
+        name: linux-x64-51-candidate-evidence
         retention-days: 7
         if-no-files-found: warn
         path: |
+          ${{ runner.temp }}/linux-wheel-provenance.json
           ${{ runner.temp }}/linux-toolchain.txt
           ${{ runner.temp }}/g168-linux/*.json
           ${{ runner.temp }}/g168-linux/source-suites/
     - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
       if: ${{ success() }}
       with:
-        name: linux-x64-control-binary-not-release
+        name: linux-x64-51-candidate-binaries
         retention-days: 7
         if-no-files-found: error
-        path: ${{ runner.temp }}/g168-linux/GOLD168-1.0-Portable.tar.gz
+        path: |
+          ${{ runner.temp }}/g168-linux/GOLD168-1.0-Portable.tar.gz
+          ${{ runner.temp }}/g168-linux/installer/*.deb
+    - name: Physical 32 GiB generated file qualification
+      shell: bash
+      run: python -B desktop/scripts/qualify_capacity.py "$RUNNER_TEMP/capacity-32gib.json" --gib 32
+    - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      if: ${{ always() }}
+      with:
+        name: physical-32gib-candidate-evidence
+        retention-days: 7
+        if-no-files-found: warn
+        path: ${{ runner.temp }}/capacity-32gib.json
   sdk:
     if: ${{ github.event_name == 'push' || inputs.sdk }}
     runs-on: ubuntu-24.04
@@ -301,11 +342,17 @@ jobs:
       with:
         python-version: '3.12'
         architecture: x64
-    - name: Install control and SDK build tools
+    - name: Install candidate and SDK build tools
       shell: bash
       run: |
         set -euo pipefail
-        python -m pip install --only-binary=:all: cryptography==46.0.4 build
+        mkdir "$RUNNER_TEMP/g168-rc-wheel"
+        python -m pip download --only-binary=:all: --no-deps --dest "$RUNNER_TEMP/g168-rc-wheel" cryptography==51.0.1
+        wheel=$(find "$RUNNER_TEMP/g168-rc-wheel" -name '*.whl' -type f)
+        python -B tools/dependency-migration/pilot.py verify-wheel "$wheel"
+        python -m pip install --only-binary=:all: "$wheel" build
+        hash=$(python -c 'import hashlib,sys; print(hashlib.sha256(open(sys.argv[1],"rb").read()).hexdigest())' "$wheel")
+        python -B desktop/scripts/wheel_provenance.py "$RUNNER_TEMP/sdk-wheel-provenance.json" --wheel "$wheel" --sha256 "$hash"
         python -m pip check
         sudo apt-get update
         sudo apt-get install -y libssl-dev cmake
@@ -318,10 +365,11 @@ jobs:
     - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
       if: ${{ always() }}
       with:
-        name: sdk-qualification-evidence
+        name: sdk-51-candidate-evidence
         retention-days: 7
         if-no-files-found: warn
         path: |
+          ${{ runner.temp }}/sdk-wheel-provenance.json
           ${{ runner.temp }}/g168-sdk/*.log
           ${{ runner.temp }}/g168-sdk/*.txt
           ${{ runner.temp }}/g168-sdk-distribution.tar.gz

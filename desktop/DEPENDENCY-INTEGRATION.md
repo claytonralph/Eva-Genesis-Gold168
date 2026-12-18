@@ -1,6 +1,6 @@
 # Native dependency integration candidate
 
-The frozen mathematical reference, app source, file format and SDK APIs are unchanged. This source candidate adds wheel provenance, a wheel-based Linux runtime builder, and explicit interpreter selection in native packaging. It retains the existing dependency range (`cryptography>=43,<47`). No newer backend or security clearance is implied.
+The frozen mathematical reference, app source, file format and SDK APIs are unchanged. This release candidate pins `cryptography==51.0.1` after a successful interoperability pilot. The previous 46.0.4 build is retained as functional control evidence, not for public redistribution. Upgrading the backend does not certify the cipher or replace runtime advisory and licensing review.
 
 ## Linux wheel runtime (local build)
 Use a native Linux x64 CPython 3.11+ environment with Tk, cryptography, cffi and pycparser installed from reviewed wheels. The builder requires wheel metadata, validates hashed installed RECORD entries, checks for unrecorded package files and copies the corresponding licence files. It does not accept a Debian package without wheel metadata. Outputs must be outside this verified source tree.
