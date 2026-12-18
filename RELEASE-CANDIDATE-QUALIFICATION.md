@@ -4,7 +4,7 @@ Dr. Ralph Clayton · VTM Labs · Apache-2.0 · 18 December 2026
 
 **Functional candidate passed native packaging, public binary publication remains pending.** The original cipher, file format and mathematical reference are unchanged. The previous 46.0.4 backend is a historical control, not the distribution backend. The candidate pins cryptography 51.0.1 and verifies the selected upstream wheel digest and installed payload match.
 
-## Frozen candidate
+## Historical frozen CPython 3.12 candidate
 
 - Native candidate commit: `f34f2398ae26c9f8ef9f316629e17a6e493bec77`
 - Native candidate tree: `645c81322034781b9405d268680f93042d9f5be9`
@@ -40,3 +40,29 @@ Windows and macOS native CPython 3.12.10, Linux CPython 3.12.16; corresponding h
 4. Physical 32 GiB generated data qualification passed on Linux with a sparse generated input and fully written ciphertext/restored output. Input and restored sizes were 34,359,738,368 bytes; input, restored and post-operation input SHA-256 matched. Encryption 84.812 s and decryption 166.639 s. [Verified generated capacity receipt](docs/qualification/capacity-32gib-candidate.json) ([GitHub artifact](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50331785647/artifacts/17241928620)). This is not a dense-random-input performance benchmark.
 5. Lean 4.15.0 toolchain provision succeeded. A targeted diagnostic run [50333100591](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50333100591) captured a stack overflow while elaborating `Gold168.Basic` (Lean exit 134). No formal proof compilation or axiom-audit success is claimed.
 6. GitHub Releases, PyPI and Go versions have not been published. CI artifacts are not a release. Do not use confidential data for qualification.
+
+
+## Runtime modernisation | 18 December 2026
+
+The frozen desktop source and cryptography 51.0.1 wheel pins are unchanged. A separate qualification branch uses CPython 3.14.11 and PyInstaller 6.22.3; the original CPython 3.12 artifacts above are historical controls. [Native run 50335235733](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733), commit `44bcdfb7ebd533a384a255eda85f7efb79a4e1a4`.
+
+| Platform | Native and packaged tests | Independently checked archive | Standard-library OpenSSL | Tcl patch level |
+| --- | --- | --- | --- | --- |
+| Windows x64 | Unit + 9 GUI suites; 900/900 vectors, 25/25 checks; graphical installer compiled | 184 files, every SHA-256 matched | 3.5.10 | 9.0.5 |
+| Linux x64 | Unit + 9 GUI suites; 900/900 vectors, 25/25 checks original/relocated/extracted DEB | 495 files, 573 typed entries | 3.0.13 (Ubuntu revision 3.0.13-0ubuntu3.16 in bundled libcrypto compiler string) | 8.6.14 |
+| macOS ARM64 | Unit + 9 GUI suites; 900/900 vectors, 25/25 checks original/relocated/mounted DMG | 370 files, 457 typed entries | 3.5.10 | 9.0.5 |
+
+All six downloaded native binary and evidence archives matched their GitHub artifact SHA-256. Portable file manifests, fixture membership and report-to-reference binding were independently verified; each runtime inventory records cryptography OpenSSL 4.1.1. Ubuntu lists [3.0.13-0ubuntu3.16 as its Noble security package](https://packages.ubuntu.com/noble/openssl); this is specific patch provenance, not a comprehensive vulnerability or licence clearance. The Tcl/Tk and linked native component notice reconciliation remains open.
+
+Current installer SHA-256:
+- Windows: `21e1899f0a44d8a666535e0391b0face83d20690f3e0ff5e1783c1854cf22c9a`.
+- Linux: `0efd59858f4222638ff9193c4bc02ca410944097bf37a1963b7aabdfea940d2b`.
+- macOS: `b3729abbbf2151233e9ed6c23e4f815b2ced7d0d76315239ccd2c941fd6f4eef`.
+
+[Graphical Windows acceptance kit](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50336254971/artifacts/17244652347): assembled without recompilation from the exact verified installer and 184-file manifest; the artifact SHA-256, installer SHA-256 and inner manifest SHA-256 were checked. Run on a clean Windows x64 standard-user machine. Do not disable security controls. Ordinary-user acceptance remains **NOT TESTED** until a genuine receipt is returned.
+
+The physical 32 GiB test for this modernised runtime was still running when the package evidence was verified. The previous runtime's physical result remains PASS independently.
+
+Lean: [128 MiB stack build](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733), [1 GiB stack attempt](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335540106), [verbatim prefix diagnostic](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335947090), [stricter recursion limit diagnostic](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50336415633). No proof qualification claimed: the full build still exits 134 in Gold168.Basic, and the prefix diagnostic captured kernel deep recursion on the first bounded-check definition. No proof statements, tactics, original cipher or frozen source were changed.
+
+Public binary publication remains HOLD: ordinary-user acceptance, redistribution notice reconciliation, independent cryptographic/security review, signing/authenticity, formalisation and final distribution decisions remain open. The native package artifacts are temporary acceptance candidates; no release tag or package-registry publication is implied.

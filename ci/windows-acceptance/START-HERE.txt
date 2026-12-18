@@ -1,0 +1,15 @@
+GOLD168 1.0 Prototype / Windows x64 release-candidate acceptance
+Dr. Ralph Clayton, VTM Labs
+
+Use a clean Windows x64 test PC or disposable VM with a standard non-administrator user and no installed Python. Do not use confidential files. This is an unsigned candidate pending acceptance, not a public release.
+
+1. Extract the whole ZIP to a writable directory. Do not run the EXE from inside ZIP preview.
+2. Ensure there is no existing GOLD168 installation at the default destination. Do not remove an existing installation with user files; use a fresh account or VM instead.
+3. Double-click RUN-WINDOWS-ACCEPTANCE.cmd. It validates the setup SHA-256, opens the graphical installer, and validates all installed payload files against the exact build manifest. Keep the default destination. After the installation, a GUI fixture qualification runs automatically (900 vectors and 25 packaged checks); the report is written under results.
+4. Open GOLD168 from the Start menu, not by launching from the archive. In the file workspace use the generated sample.txt in results, test each G12/G20/G24 profile, decrypt to fresh outputs, compare SHA-256, and check wrong password rejection, existing destination preservation and cancellation. Test the Settings and About pages, change font scaling and relaunch. Do not use real passwords or files. The sample password may be any generated non-secret string.
+5. Uninstall GOLD168 from Windows Installed Apps or Start menu and verify its EXE and shortcut are removed. Keep all source and restored generated files in results, not the installation directory.
+6. Fill in MANUAL-ACCEPTANCE.txt with actual outcomes (PASS/FAIL/NOT TESTED). Return it together with the results directory. Check for private paths before sharing. These receipts distinguish functional acceptance from independent security certification.
+
+Do not disable SmartScreen, antivirus, or other security controls. If a security policy prevents unsigned setup from launching, record the blocker and stop. Do not use sensitive data.
+
+Candidate identity: CPython 3.14.11, PyInstaller 6.22.3, cryptography 51.0.1. Native runner 50335235733. This kit supersedes the earlier CPython 3.12 candidate acceptance kit.
