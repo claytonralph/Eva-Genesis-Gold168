@@ -3,7 +3,9 @@ import hashlib, json, pathlib, subprocess, sys, shutil
 inputs, out = map(pathlib.Path, sys.argv[1:])
 repo = pathlib.Path.cwd()
 source = '1f65d5575e87f80b70cf9243bc2a682229fa13c9'
-assert subprocess.check_output(['git','rev-parse','HEAD^'],text=True).strip() == source
+subprocess.run(['git','merge-base','--is-ancestor',source,'HEAD'],check=True)
+changes=subprocess.check_output(['git','diff','--name-only',source,'HEAD'],text=True).splitlines()
+assert set(changes)=={'.github/workflows/gold168-candidate-handoff.yml','ci/assemble-handoff.py'},changes
 files = {
  'windows/GOLD168-1.0-Windows-Portable.zip':'1d357ae29c6150be826f5f2cda99828c386e2fd04ae66534c237cee26140d1b3',
  'windows/installer/GOLD168-1.0-Prototype-Setup.exe':'21e1899f0a44d8a666535e0391b0face83d20690f3e0ff5e1783c1854cf22c9a',
