@@ -1,3 +1,3 @@
-module gold168.local/sdk
+module github.com/claytonralph/Eva-Genesis-Gold168/sdk/go
 
 go 1.22

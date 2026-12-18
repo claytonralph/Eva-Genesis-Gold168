@@ -2,7 +2,7 @@ name: GOLD168 native qualification
 'on':
   push:
     branches:
-      - ci/windows-native-qualification
+      - ci/remaining-native-qualification
     paths:
       - .github/workflows/native-qualification.yml
       - desktop/**
@@ -42,7 +42,7 @@ env:
   PIP_DISABLE_PIP_VERSION_CHECK: '1'
 jobs:
   windows:
-    if: ${{ github.event_name == 'push' || inputs.windows }}
+    if: ${{ inputs.windows }}
     runs-on: windows-2025
     timeout-minutes: 30
     steps:
@@ -123,7 +123,7 @@ jobs:
           ${{ runner.temp }}/g168-windows/GOLD168-1.0-Windows-Portable.zip
           ${{ runner.temp }}/g168-windows/installer/*.exe
   macos:
-    if: ${{ inputs.macos }}
+    if: ${{ github.event_name == 'push' || inputs.macos }}
     runs-on: macos-15
     timeout-minutes: 30
     steps:
@@ -162,7 +162,7 @@ jobs:
         if-no-files-found: error
         path: ${{ runner.temp }}/g168-macos/GOLD168-1.0-Portable.tar.gz
   dependency:
-    if: ${{ inputs.dependency }}
+    if: ${{ github.event_name == 'push' || inputs.dependency }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -206,7 +206,7 @@ jobs:
         if-no-files-found: warn
         path: ${{ runner.temp }}/g168-pilot-evidence/
   lean:
-    if: ${{ inputs.lean }}
+    if: ${{ github.event_name == 'push' || inputs.lean }}
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -249,7 +249,7 @@ jobs:
         if-no-files-found: warn
         path: ${{ runner.temp }}/g168-lean/
   linux:
-    if: ${{ inputs.linux }}
+    if: ${{ github.event_name == 'push' || inputs.linux }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -290,7 +290,7 @@ jobs:
         if-no-files-found: error
         path: ${{ runner.temp }}/g168-linux/GOLD168-1.0-Portable.tar.gz
   sdk:
-    if: ${{ inputs.sdk }}
+    if: ${{ github.event_name == 'push' || inputs.sdk }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -312,6 +312,9 @@ jobs:
     - name: Build and qualify SDKs
       shell: bash
       run: bash ci/qualify-sdks.sh "$RUNNER_TEMP/g168-sdk"
+    - name: Archive qualified SDK outputs
+      shell: bash
+      run: tar -C "$RUNNER_TEMP/g168-sdk" -czf "$RUNNER_TEMP/g168-sdk-distribution.tar.gz" packages relocated-static relocated-shared vector-stage
     - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
       if: ${{ always() }}
       with:
@@ -321,3 +324,4 @@ jobs:
         path: |
           ${{ runner.temp }}/g168-sdk/*.log
           ${{ runner.temp }}/g168-sdk/*.txt
+          ${{ runner.temp }}/g168-sdk-distribution.tar.gz
