@@ -255,7 +255,8 @@ jobs:
       run: |
         set -euo pipefail
         mkdir -p "$RUNNER_TEMP/g168-lean"
-        bash verify.sh | tee "$RUNNER_TEMP/g168-lean/build.log"
+        lean --version | tee "$RUNNER_TEMP/g168-lean/toolchain.log"
+        lake build 2>&1 | tee "$RUNNER_TEMP/g168-lean/build.log"
         lake env lean Gold168/Audit.lean | tee "$RUNNER_TEMP/g168-lean/axioms.log"
         if grep -q 'sorryAx' "$RUNNER_TEMP/g168-lean/axioms.log"; then exit 1; fi
     - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
