@@ -1,0 +1,201 @@
+name: GOLD168 remaining release qualification
+'on':
+  push:
+    branches: [ci/final-gates]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: gold168-final-gates-${{ github.ref }}
+  cancel-in-progress: false
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  lean-modern:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Verify source and stage unchanged proofs with modern Lean
+        run: |
+          set -euo pipefail
+          python -B desktop/scripts/verify_package.py
+          mkdir -p "$RUNNER_TEMP/lean-results" lean-stage
+          cp -a desktop/docs/lean lean-stage/lean
+          printf '%s\n' 'leanprover/lean4:v4.37.0' > lean-stage/lean/lean-toolchain
+          diff -r desktop/docs/lean/Gold168 lean-stage/lean/Gold168
+          cmp desktop/docs/lean/Gold168.lean lean-stage/lean/Gold168.lean
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: lean-stage/lean
+          auto-config: 'true'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+      - name: Run pinned modern compiler and axiom audit
+        working-directory: lean-stage/lean
+        run: |
+          set -euo pipefail
+          lean --version | tee "$RUNNER_TEMP/lean-results/toolchain.log"
+          lake build 2>&1 | tee "$RUNNER_TEMP/lean-results/build.log"
+          lake env lean Gold168/Audit.lean 2>&1 | tee "$RUNNER_TEMP/lean-results/axioms.log"
+          if grep -q 'sorryAx' "$RUNNER_TEMP/lean-results/axioms.log"; then exit 1; fi
+          diff -r "$GITHUB_WORKSPACE/desktop/docs/lean/Gold168" Gold168
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: ${{ always() }}
+        with:
+          name: lean-437-unchanged-proof-evidence
+          path: ${{ runner.temp }}/lean-results/
+          if-no-files-found: warn
+          retention-days: 14
+
+  linux-installed:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Download exact qualified candidate, not rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/install-results"
+          gh run download 50335235733 -n linux-x64-runtime314-candidate-binaries -D "$RUNNER_TEMP/native"
+          gh run download 50335235733 -n linux-x64-runtime314-candidate-evidence -D "$RUNNER_TEMP/evidence"
+          cd "$RUNNER_TEMP"
+          printf '%s  %s\n' \
+            0efd59858f4222638ff9193c4bc02ca410944097bf37a1963b7aabdfea940d2b native/installer/GOLD168-1.0-Linux-amd64.deb \
+            6f8198d363193bcc2adf4c42e0954f75e44e7597fb45b787bfa009cc2068e398 native/GOLD168-1.0-Portable.tar.gz \
+            f538c498a35f44338fd96a70e2796bf1eac555e67524d9cb324744e6b69152a2 evidence/g168-linux/POSIX-PORTABLE-MANIFEST.json | sha256sum -c - | tee install-results/download-hashes.log
+      - name: Install on clean native runner, verify installed payload and uninstall
+        run: |
+          set -euo pipefail
+          result="$RUNNER_TEMP/install-results"
+          test "$(id -u)" -ne 0
+          ! dpkg-query -W -f='${Status}' gold168 2>/dev/null | grep -q 'install ok installed'
+          test ! -e /opt/gold168
+          sudo apt-get update
+          sudo apt-get install -y xvfb xauth
+          cleanup() { sudo dpkg -r gold168 || true; }
+          trap cleanup EXIT
+          sudo dpkg -i "$RUNNER_TEMP/native/installer/GOLD168-1.0-Linux-amd64.deb"
+          dpkg-query -W -f='${Package} ${Version} ${Status}\n' gold168 | tee "$result/dpkg-installed.log"
+          test -f /usr/share/applications/gold168.desktop
+          test -f /usr/share/pixmaps/gold168.png
+          grep -Fx 'Exec=/opt/gold168/GOLD168' /usr/share/applications/gold168.desktop
+          python -B ci/final-gates/linux_native_notices.py /opt/gold168 "$result/notice-evidence"
+          xvfb-run -a /opt/gold168/GOLD168 --qualification-report "$result/installed-qualification.json"
+          python -B desktop/scripts/posix_bundle.py verify /opt/gold168 "$RUNNER_TEMP/evidence/g168-linux/POSIX-PORTABLE-MANIFEST.json" "$result/installed-qualification.json" "$RUNNER_TEMP/native/GOLD168-1.0-Portable.tar.gz" | tee "$result/installed-payload.json"
+          sudo dpkg -r gold168
+          trap - EXIT
+          test ! -e /opt/gold168/GOLD168
+          test ! -e /usr/share/applications/gold168.desktop
+          test ! -e /usr/share/pixmaps/gold168.png
+          ! dpkg-query -W -f='${Status}' gold168 2>/dev/null | grep -q 'install ok installed'
+          printf '%s\n' 'PASS: native DEB installation, non-root GUI qualification, exact payload, launcher and icon, uninstall' | tee "$result/acceptance.txt"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: ${{ always() }}
+        with:
+          name: linux-installed-acceptance-and-notices
+          path: ${{ runner.temp }}/install-results/
+          if-no-files-found: error
+          retention-days: 14
+
+  macos-installed:
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+          architecture: arm64
+      - name: Download exact qualified candidate, not rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/install-results"
+          gh run download 50335235733 -n macos-arm64-runtime314-candidate-binaries -D "$RUNNER_TEMP/native"
+          gh run download 50335235733 -n macos-arm64-runtime314-candidate-evidence -D "$RUNNER_TEMP/evidence"
+          cd "$RUNNER_TEMP"
+          printf '%s  %s\n' \
+            b3729abbbf2151233e9ed6c23e4f815b2ced7d0d76315239ccd2c941fd6f4eef native/installer/GOLD168-1.0-macOS-arm64.dmg \
+            5d52f3c47dae28101ecf83137392c779997eece0dabf6deb0a34fbf53ba4edca native/GOLD168-1.0-Portable.tar.gz \
+            b1d33fc8956f2f5f4ef6645d419ead1d497dcd8a7ce0aef4b2b26856f4aa8622 evidence/g168-macos/POSIX-PORTABLE-MANIFEST.json | shasum -a 256 -c - | tee install-results/download-hashes.log
+      - name: Install into user Applications, test normal app launch and record signing assessment
+        run: |
+          set -euo pipefail
+          test "$(id -u)" -ne 0
+          result="$RUNNER_TEMP/install-results"
+          mount="$RUNNER_TEMP/mounted"
+          app="$HOME/Applications/GOLD168.app"
+          test ! -e "$app"
+          mkdir -p "$mount" "$HOME/Applications"
+          hdiutil verify "$RUNNER_TEMP/native/installer/GOLD168-1.0-macOS-arm64.dmg"
+          hdiutil attach -readonly -nobrowse -mountpoint "$mount" "$RUNNER_TEMP/native/installer/GOLD168-1.0-macOS-arm64.dmg"
+          trap 'hdiutil detach "$mount" || true' EXIT
+          ditto "$mount/GOLD168.app" "$app"
+          hdiutil detach "$mount"
+          trap - EXIT
+          set +e
+          codesign --verify --deep --strict --verbose=2 "$app" > "$result/codesign.log" 2>&1
+          echo "$?" > "$result/codesign-exit.txt"
+          spctl --assess --type execute --verbose=4 "$app" > "$result/gatekeeper.log" 2>&1
+          echo "$?" > "$result/gatekeeper-exit.txt"
+          set -e
+          # Normal LaunchServices invocation. No quarantine removal or security setting changes.
+          python -B -c 'import subprocess,sys; subprocess.run(["open","-W","-n",sys.argv[1],"--args","--qualification-report",sys.argv[2]],check=True,timeout=220)' "$app" "$result/installed-qualification.json"
+          python -B desktop/scripts/posix_bundle.py verify "$app/Contents/Resources/GOLD168" "$RUNNER_TEMP/evidence/g168-macos/POSIX-PORTABLE-MANIFEST.json" "$result/installed-qualification.json" "$RUNNER_TEMP/native/GOLD168-1.0-Portable.tar.gz" | tee "$result/installed-payload.json"
+          rm -r "$app"
+          test ! -e "$app"
+          printf '%s\n' 'PASS: copied app, LaunchServices invocation, installed payload, removal; signing assessment separate' | tee "$result/acceptance.txt"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: ${{ always() }}
+        with:
+          name: macos-installed-acceptance
+          path: ${{ runner.temp }}/install-results/
+          if-no-files-found: error
+          retention-days: 14
+
+  advisory-scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Acquire recorded versions from existing candidate evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for os in windows linux-x64 macos-arm64; do
+            gh run download 50335235733 -n "$os-runtime314-candidate-evidence" -D "$RUNNER_TEMP/versions/$os"
+          done
+      - name: Query exact releases against PyPI and OSV
+        run: python -B ci/final-gates/advisory_scan.py "$RUNNER_TEMP/versions" "$RUNNER_TEMP/advisory-results"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: ${{ always() }}
+        with:
+          name: exact-python-release-advisories
+          path: ${{ runner.temp }}/advisory-results/
+          if-no-files-found: error
+          retention-days: 14
