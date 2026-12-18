@@ -34,11 +34,11 @@ def collect(destination, source=None):
         got=[]
         for entry in dist.files or []:
             path=Path(str(entry)); parts=path.parts
-            if not parts or not any(part.endswith('.dist-info') for part in parts): continue
+            if not parts or '..' in parts or path.is_absolute() or not any(part.endswith('.dist-info') for part in parts): continue
             if not ('licenses' in parts or path.name.lower().startswith(('license','licence','notice','copying','copyright','authors'))): continue
             if not Path(dist.locate_file(entry)).is_file(): continue
-            index=next(i for i,x in enumerate(parts) if x.endswith('.dist-info'))
-            relative=Path(*parts[index+1:]); copy(name,dist.locate_file(entry),relative); got.append(relative.as_posix())
+            # Preserve full metadata path: vendored packages can share notice filenames.
+            relative=path; copy(name,dist.locate_file(entry),relative); got.append(relative.as_posix())
         report['distributions'][name]={'version':dist.version,'licence':dist.metadata.get('License-Expression') or dist.metadata.get('License'),'notices':sorted(got)}
         if not got: report['missing'].append(name+' distribution notice')
     tcl=Path(tkinter.Tcl().eval('info library'))

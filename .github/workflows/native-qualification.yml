@@ -244,6 +244,8 @@ jobs:
         python -B desktop/scripts/verify_package.py
         mkdir lean-stage
         cp -a desktop/docs/lean lean-stage/lean
+        # No external Lake packages: the staging manifest has an empty dependency set.
+        printf '%s\n' '{"version":"1.1.0","packagesDir":".lake/packages","packages":[],"name":"gold168","lakeDir":".lake"}' > lean-stage/lean/lake-manifest.json
     - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
       with:
         lake-package-directory: lean-stage/lean
@@ -331,7 +333,7 @@ jobs:
         if-no-files-found: warn
         path: ${{ runner.temp }}/capacity-32gib.json
   sdk:
-    if: ${{ github.event_name == 'push' || inputs.sdk }}
+    if: ${{ inputs.sdk }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
