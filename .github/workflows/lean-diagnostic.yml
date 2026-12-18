@@ -57,13 +57,25 @@ jobs:
         set -euo pipefail
         mkdir -p "$RUNNER_TEMP/g168-lean"
         lean --version | tee "$RUNNER_TEMP/g168-lean/toolchain.log"
-        ulimit -s unlimited
-        python -B "$GITHUB_WORKSPACE/ci/lean-prefix-diagnostic.py" Gold168/Basic.lean "$RUNNER_TEMP/g168-lean"
-        # Diagnostic outputs only; this step does not establish full proof qualification.
+        ulimit -s 131072
+        # Test a stricter recursion limit in staging only; proof bodies and statements unchanged.
+        sed -i 's/set_option maxRecDepth 200000/set_option maxRecDepth 4096/' Gold168/*.lean
+        sed -i 's/1048576/131072/' lakefile.lean
+        diff -u "$GITHUB_WORKSPACE/desktop/docs/lean/Gold168/Basic.lean" Gold168/Basic.lean > "$RUNNER_TEMP/g168-lean/option-change.diff" || test "$?" = 1
+        set +e
+        lake build 2>&1 | tee "$RUNNER_TEMP/g168-lean/build.log"
+        rc=${PIPESTATUS[0]}
+        set -e
+        if [ "$rc" -ne 0 ]; then
+          python -B "$GITHUB_WORKSPACE/ci/lean-prefix-diagnostic.py" Gold168/Basic.lean "$RUNNER_TEMP/g168-lean"
+          exit "$rc"
+        fi
+        lake env lean -s=131072 Gold168/Audit.lean | tee "$RUNNER_TEMP/g168-lean/axioms.log"
+        if grep -q 'sorryAx' "$RUNNER_TEMP/g168-lean/axioms.log"; then exit 1; fi
     - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
       if: ${{ always() }}
       with:
-        name: lean-prefix-diagnostic-evidence
+        name: lean-recursion-limit-diagnostic
         retention-days: 7
         if-no-files-found: warn
         path: ${{ runner.temp }}/g168-lean/
