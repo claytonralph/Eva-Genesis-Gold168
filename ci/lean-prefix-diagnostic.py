@@ -12,12 +12,13 @@ def test(i):
     p.write_text("".join(lines[:n])+"\nend Gold168\n",encoding="utf-8")
     with (out/f"prefix-{n}.log").open("w") as log:
         try:
-            ret=subprocess.run(["lean","-s=131072",str(p.name)],cwd=out,stdout=log,stderr=subprocess.STDOUT,timeout=90).returncode
+            ret=subprocess.run([lean,"-s=131072",str(p.name)],cwd=out,stdout=log,stderr=subprocess.STDOUT,timeout=90).returncode
         except subprocess.TimeoutExpired:
             ret=124
     results.append({"line":n,"declaration":name,"exit_code":ret})
     print(results[-1],flush=True)
     return ret == 0
+lean = subprocess.check_output(["elan","which","lean"],text=True).strip()
 results=[]
 # Binary search for first failing cumulative prefix; earlier prefixes must succeed.
 lo,hi=0,len(ends)-1
