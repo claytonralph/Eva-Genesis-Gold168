@@ -1,0 +1,60 @@
+name: GOLD168 all 61 theorem axiom audit
+'on':
+  push:
+    branches: [ci/lean-full-audit]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: gold168-final-gates-${{ github.ref }}
+  cancel-in-progress: false
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  lean-modern:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Verify source and stage unchanged proofs with modern Lean
+        run: |
+          set -euo pipefail
+          python -B desktop/scripts/verify_package.py
+          mkdir -p "$RUNNER_TEMP/lean-results" lean-stage
+          cp -a desktop/docs/lean lean-stage/lean
+          printf '%s\n' 'leanprover/lean4:v4.37.0' > lean-stage/lean/lean-toolchain
+          diff -r desktop/docs/lean/Gold168 lean-stage/lean/Gold168
+          cmp desktop/docs/lean/Gold168.lean lean-stage/lean/Gold168.lean
+          printf '%s\n' '{"version":"1.1.0","packagesDir":".lake/packages","packages":[],"name":"gold168","lakeDir":".lake"}' > lean-stage/lean/lake-manifest.json
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: lean-stage/lean
+          auto-config: 'true'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+      - name: Run pinned modern compiler and axiom audit
+        working-directory: lean-stage/lean
+        run: |
+          set -euo pipefail
+          lean --version | tee "$RUNNER_TEMP/lean-results/toolchain.log"
+          lake build 2>&1 | tee "$RUNNER_TEMP/lean-results/build.log"
+          python -B "$GITHUB_WORKSPACE/ci/lean-all/audit_all.py" generate .
+          lake env lean AllAxioms.lean 2>&1 | tee "$RUNNER_TEMP/lean-results/axioms-all.log"
+          python -B "$GITHUB_WORKSPACE/ci/lean-all/audit_all.py" verify . "$RUNNER_TEMP/lean-results/axioms-all.log" "$RUNNER_TEMP/lean-results/axioms-all.json"
+          diff -r "$GITHUB_WORKSPACE/desktop/docs/lean/Gold168" Gold168
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: ${{ always() }}
+        with:
+          name: lean-all-61-evidence
+          path: ${{ runner.temp }}/lean-results/
+          if-no-files-found: warn
+          retention-days: 14
+
