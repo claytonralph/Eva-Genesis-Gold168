@@ -44,7 +44,16 @@ Original architecture, invention and development: **Dr. Ralph Clayton | [VTM Lab
 
 ### Availability
 
-This is the public **source repository**. The 46.0.4 functional control successfully built a Windows x64 standalone installer and portable bundle, and Linux x64 and macOS ARM64 portable applications. Its native test evidence is recorded below. Those temporary control artifacts are not the final distribution; 51.0.1 is the selected backend for the release candidate. Public binaries await the remaining acceptance and distribution gates.
+This is the public **source repository** for GOLD168 1.0 Prototype. Native release-candidate applications were built with the hash-pinned cryptography 51.0.1 backend. The Windows graphical installer and portable bundle, Linux DEB and portable bundle, and macOS ARM64 DMG and portable bundle passed automated functional qualification. The artifacts below are genuine, temporary GitHub Actions outputs for acceptance testing, **not a published release**.
+
+| Platform | Candidate artifact | Qualification |
+| --- | --- | --- |
+| Windows x64 | [Graphical installer + portable ZIP](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50331785647/artifacts/17242657622) | Native source suites, packaged GUI, 900 vectors and 1,107 portable file hashes |
+| Linux x64 | [DEB + portable tar.gz](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50331785647/artifacts/17241802681) | Native, relocated and extracted DEB payload qualification |
+| macOS ARM64 | [DMG + portable tar.gz](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50331785647/artifacts/17241842692) | Native, relocated and mounted DMG payload qualification |
+| SDKs | [Python wheel/sdist and Linux C distribution evidence](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50331440522/artifacts/17241029630) | Python desktop interoperability, Go adapter tests and C static/shared consumer tests |
+
+[Exact candidate qualification record](RELEASE-CANDIDATE-QUALIFICATION.md). GitHub Actions artifacts expire and may require a signed-in GitHub account. Manual clean-machine installation, runtime security and redistribution review remain release gates.
 
 <p align="center">
   <a href="#run-from-source"><img src="https://img.shields.io/badge/Run-from%20source-c8a65a?style=for-the-badge" alt="Run from source"></a>
@@ -141,10 +150,10 @@ Dr. Ralph Clayton · VTM Labs · 2026
 ## Engineering evidence
 
 <p align="center">
-  <img src="docs/media/gold168-evidence.svg" alt="Recorded local qualification: 80 unit tests, 900 vectors, 1800 C comparisons and 2 Go integration tests" width="100%">
+  <img src="docs/media/gold168-evidence.svg" alt="Native candidate qualification: three platforms, 900 vectors per packaged build, 25 named checks, 1800 C comparisons" width="100%">
 </p>
 
-The earlier local qualification is shown above. Hosted control builds also passed: [Windows native run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/49627517687) (nine GUI suites, 900 vectors, 25 packaged checks, 1,069 portable files); [Linux/macOS native and SDK run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50330221901) (both native builds, Python SDK interoperability, two Go tests, four CMake tests and 1,800 C comparisons). The latter run also successfully tested the candidate cryptography 51.0.1 backend on original source. Lean setup failed before compilation. These are functional, not security, results. See the [repository validation record](REPOSITORY-VALIDATION.md), [desktop qualification report](desktop/QUALIFICATION_REPORT.md) and [GUI qualification](desktop/GUI_FINAL_QUALIFICATION.md) for scope and historical evidence.
+The current hosted candidate qualification is shown above. Hosted control builds also passed: [Windows native run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/49627517687) (nine GUI suites, 900 vectors, 25 packaged checks, 1,069 portable files); [Linux/macOS native and SDK run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50330221901) (both native builds, Python SDK interoperability, two Go tests, four CMake tests and 1,800 C comparisons). The latter run also successfully tested the candidate cryptography 51.0.1 backend on original source. Lean setup failed before compilation. The upgraded 51.0.1 candidate then passed the native application build and packaging jobs for all three target platforms, and the updated SDK qualification. These are functional, not security, results. See the [repository validation record](REPOSITORY-VALIDATION.md), [desktop qualification report](desktop/QUALIFICATION_REPORT.md) and [GUI qualification](desktop/GUI_FINAL_QUALIFICATION.md) for scope and historical evidence.
 
 ### Security and research scope
 
@@ -179,7 +188,7 @@ Open [GitHub Actions](https://github.com/claytonralph/Eva-Genesis-Gold168/action
 | Dependency | Updated backend migration pilot |
 | Lean | Mathematical formalisation compilation |
 
-All outputs are temporary CI artifacts, not published GitHub Releases. The release-candidate jobs pin and verify cryptography 51.0.1. The historical dependency pilot replays against the earlier source. Automatic runs are restricted to a dedicated qualification branch; main is not configured to rebuild on push. GUI availability, runner storage and toolchain installation can affect results.
+All outputs are temporary CI artifacts, not published GitHub Releases. The release-candidate jobs pin and verify cryptography 51.0.1. The historical dependency pilot replays against the earlier source. Main is manually dispatched only; choose needed jobs explicitly. GUI availability, runner storage and toolchain installation can affect results.
 
 ### Repository structure
 

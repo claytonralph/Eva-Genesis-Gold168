@@ -1,37 +1,31 @@
 name: GOLD168 native qualification
 'on':
-  push:
-    branches:
-      - ci/release-candidate-51
-    paths:
-      - .github/workflows/native-qualification.yml
-      - desktop/**
   workflow_dispatch:
     inputs:
       windows:
         description: Build Windows x64 candidate application and installer
         type: boolean
-        default: true
+        default: false
       macos:
         description: Build macOS ARM64 candidate application and DMG
         type: boolean
-        default: true
+        default: false
       dependency:
         description: Test pinned cryptography 51.0.1 candidate on Linux
         type: boolean
-        default: true
+        default: false
       lean:
         description: Compile the existing Lean formalisation
         type: boolean
-        default: true
+        default: false
       linux:
         description: Build Linux x64 candidate portable archive and DEB
         type: boolean
-        default: true
+        default: false
       sdk:
         description: Qualify SDKs and C developer kit on Linux
         type: boolean
-        default: true
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -42,7 +36,7 @@ env:
   PIP_DISABLE_PIP_VERSION_CHECK: '1'
 jobs:
   windows:
-    if: ${{ github.event_name == 'push' || inputs.windows }}
+    if: ${{ inputs.windows }}
     runs-on: windows-2025
     timeout-minutes: 30
     steps:
@@ -134,7 +128,7 @@ jobs:
           ${{ runner.temp }}/g168-windows/GOLD168-1.0-Windows-Portable.zip
           ${{ runner.temp }}/g168-windows/installer/*.exe
   macos:
-    if: ${{ github.event_name == 'push' || inputs.macos }}
+    if: ${{ inputs.macos }}
     runs-on: macos-15
     timeout-minutes: 30
     steps:
@@ -227,7 +221,7 @@ jobs:
         if-no-files-found: warn
         path: ${{ runner.temp }}/g168-pilot-evidence/
   lean:
-    if: ${{ github.event_name == 'push' || inputs.lean }}
+    if: ${{ inputs.lean }}
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -272,7 +266,7 @@ jobs:
         if-no-files-found: warn
         path: ${{ runner.temp }}/g168-lean/
   linux:
-    if: ${{ github.event_name == 'push' || inputs.linux }}
+    if: ${{ inputs.linux }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
