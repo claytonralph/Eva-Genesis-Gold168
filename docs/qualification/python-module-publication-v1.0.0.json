@@ -1,0 +1,32 @@
+{
+  "schema": "gold168.python-module-publication.v1",
+  "status": "PASS",
+  "published": "2026-12-19",
+  "project": "gold168",
+  "version": "1.0.0",
+  "registry": "https://pypi.org/project/gold168/1.0.0/",
+  "publication_method": "PyPI Trusted Publishing (GitHub Actions OIDC)",
+  "run_id": 50496674318,
+  "run_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50496674318",
+  "commit": "f8befd2bd964194aaf88927b0fc37b3f6b45b053",
+  "verified_files": {
+    "gold168-1.0.0-py3-none-any.whl": "a86d6aef3bbf7e29be42550990e06af4618f0736e77a5572d1cc4ca5afe1ae78",
+    "gold168-1.0.0.tar.gz": "8187d4b7e74e59197f8ca4b7d0a6d42ca280d1005b94be23c4ad1ead0d25b021"
+  },
+  "fresh_install": "PASS",
+  "pip_check": "PASS",
+  "installed_cryptography": "51.0.1",
+  "vectors": {
+    "completed": 900,
+    "passed": 900,
+    "failed": 0,
+    "corpus_sha256": "539defc27e519358eed91df45a1fb51cb9ed29e87e1dff675150cb8de9cb1eee",
+    "reference_sha256": "d451390b14394b2f734b43450f8be6ca7e9e9d48c4b717aa34f50583f49a7faf",
+    "counts": {
+      "G12": 300,
+      "G20": 300,
+      "G24": 300
+    }
+  },
+  "scope": "Exact qualified 1.0 Prototype distributions; registry identity, installation and fixture correctness verified. No independent cipher security or native application signing clearance asserted."
+}

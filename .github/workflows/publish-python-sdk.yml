@@ -1,8 +1,5 @@
 name: Publish GOLD168 Python SDK v1.0.0
 on:
-  push:
-    branches: [main]
-    paths: ['ci/publication/python-v1.0.0-request.json']
   workflow_dispatch:
 permissions:
   contents: read

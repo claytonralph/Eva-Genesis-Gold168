@@ -114,19 +114,21 @@ The desktop file container uses GOLD168 as part of the authenticated seed-wrappi
 
 | Module | Purpose | Documentation |
 | --- | --- | --- |
-| Python | File-encryption SDK, command-line interface and package source | [Python SDK](sdk/python/README.md) |
+| Python | File-encryption SDK, command-line interface and package source | [PyPI v1.0.0](https://pypi.org/project/gold168/1.0.0/) · [Python SDK](sdk/python/README.md) |
 | Go | CLI-backed integration adapter | [Go SDK](sdk/go/README.md) |
 | C | Raw-block reference library, static/shared CMake package | [C SDK](sdk/c/README.md) |
 | Developer kit | Integration guide and generated known-answer vectors | [Developer guide](developer/README.md) |
 
 ### Python
 
-From the repository root, with CPython 3.11 or later:
+Install the [public GOLD168 Python package on PyPI](https://pypi.org/project/gold168/1.0.0/) with CPython 3.11 or later:
 
 ```sh
-python -m pip install ./sdk/python
-python -m gold168 --help
+python -m pip install gold168==1.0.0
+python -m gold168 verify
 ```
+
+For development from the repository root, use `python -m pip install ./sdk/python`.
 
 The qualified [Python wheel](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-1.0.0-py3-none-any.whl) and [source distribution](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-1.0.0.tar.gz) are downloadable from GitHub Releases. After downloading the wheel, install it with:
 
@@ -135,7 +137,7 @@ python -m pip install ./gold168-1.0.0-py3-none-any.whl
 python -m gold168 --help
 ```
 
-PyPI publication is pending maintainer Trusted Publisher registration. The [publication workflow](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/workflows/publish-python-sdk.yml) is prepared to upload only the two SHA-256-verified distributions already published with the prototype release.
+**Published and verified:** PyPI Trusted Publishing accepted both exact qualified distributions, with SHA-256 digests matching the GitHub release assets. A fresh install from PyPI passed `pip check` and all 900 fixture vectors (300 per profile, zero failures). [Publication runner](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50496674318) · [Verification receipt](docs/qualification/python-module-publication-v1.0.0.json).
 
 ### Go
 
