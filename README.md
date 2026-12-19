@@ -135,7 +135,7 @@ python -m pip install ./gold168-1.0.0-py3-none-any.whl
 python -m gold168 --help
 ```
 
-PyPI publication has not been performed.
+PyPI publication is pending maintainer Trusted Publisher registration. The [publication workflow](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/workflows/publish-python-sdk.yml) is prepared to upload only the two SHA-256-verified distributions already published with the prototype release.
 
 ### Go
 
@@ -145,7 +145,13 @@ Install the Python SDK and set `GOLD168_PYTHON` to that interpreter. From `sdk/g
 go test -v ./...
 ```
 
-The Go adapter uses the Python CLI, not an independent cipher implementation. The repository module namespace is `github.com/claytonralph/Eva-Genesis-Gold168/sdk/go`. [Download the Go source package](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-go-v1.0.0-source.zip) or use the repository directory with a local replace directive. A versioned Go module requires a separate verified `sdk/go/v1.0.0` tag; Go module registry availability is not yet claimed.
+The Go adapter uses the Python CLI, not an independent cipher implementation. The public versioned module is available at `github.com/claytonralph/Eva-Genesis-Gold168/sdk/go`:
+
+```bash
+go get github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0
+```
+
+The immutable `sdk/go/v1.0.0` tag points to the exact qualified prototype release commit. Public Go proxy download, checksum verification and a clean consumer build all passed in the [publication runner](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50496449767). [Verification receipt](docs/qualification/go-module-publication-v1.0.0.json) · [Download the Go source package](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-go-v1.0.0-source.zip).
 
 ### C / CMake
 

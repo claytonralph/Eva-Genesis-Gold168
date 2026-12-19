@@ -1,0 +1,18 @@
+{
+  "schema": "gold168.go-module-publication.v1",
+  "status": "PASS",
+  "published": "2026-12-19",
+  "module": "github.com/claytonralph/Eva-Genesis-Gold168/sdk/go",
+  "version": "v1.0.0",
+  "tag": "sdk/go/v1.0.0",
+  "tag_commit": "1f65d5575e87f80b70cf9243bc2a682229fa13c9",
+  "run_id": 50496449767,
+  "run_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50496449767",
+  "proxy": "https://proxy.golang.org",
+  "checksum_database": "sum.golang.org",
+  "sum": "h1:8tpWpvLudFgtS8wmhBhElfxQUcytMKPYvQHpkvFBf5w=",
+  "go_mod_sum": "h1:p5RqFK59mWsN4R26H+oG5QgBgZXWEVqQUFizR95SJjg=",
+  "verified_source_files": 5,
+  "consumer_build": "PASS",
+  "scope": "Go adapter for the installed Python SDK. Source matches the qualified prototype module; no independent cryptographic implementation or additional security assurance."
+}
