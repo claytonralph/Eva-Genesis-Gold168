@@ -8,6 +8,8 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-c8a65a?style=flat-square" alt="Apache 2.0"></a>
   <a href="https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0%20Prototype-c8a65a?style=flat-square" alt="Public v1.0.0 prototype prerelease"></a>
   <a href="#developer-sdk"><img src="https://img.shields.io/badge/SDK-Python%20%7C%20Go%20%7C%20C-263c55?style=flat-square" alt="Python, Go, C SDKs"></a>
+  <a href="https://pypi.org/project/gold168/1.0.0/"><img src="https://img.shields.io/badge/PyPI-1.0.0-263c55?style=flat-square" alt="GOLD168 Python 1.0.0 on PyPI"></a>
+  <a href="https://pkg.go.dev/github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0"><img src="https://img.shields.io/badge/Go-v1.0.0-263c55?style=flat-square" alt="GOLD168 Go v1.0.0 on pkg.go.dev"></a>
   <a href="desktop/docs/GOLD168-WHITE-PAPER.pdf"><img src="https://img.shields.io/badge/White%20paper-PDF-c8a65a?style=flat-square" alt="White paper"></a>
   <a href="https://github.com/claytonralph/Eva-Genesis-Gold168/actions"><img src="https://github.com/claytonralph/Eva-Genesis-Gold168/actions/workflows/native-qualification.yml/badge.svg?branch=main" alt="Native qualification workflow status"></a>
 </p>
@@ -22,7 +24,9 @@ Original architecture, invention and development: **Dr. Ralph Clayton | [VTM Lab
 
 ## Downloads
 
-**[GOLD168 1.0 Prototype (v1.0.0)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0) is publicly available on GitHub**, released on 19 December 2026 as a prototype prerelease. All 18 uploaded release assets match the prepared distribution byte-for-byte according to GitHub's SHA-256 digests and the locally calculated hashes.
+**[GOLD168 1.0 Prototype (v1.0.0)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0) is publicly available on GitHub**, released on 19 December 2026 as a prototype prerelease. All 18 uploaded release assets match the prepared distribution byte-for-byte according to GitHub's SHA-256 digests and the locally calculated hashes. The Python and Go SDKs are also publicly available from their respective package registries.
+
+**Install SDKs:** [PyPI / Python 1.0.0](https://pypi.org/project/gold168/1.0.0/) · [Go package documentation / v1.0.0](https://pkg.go.dev/github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0)
 
 | Platform | Installer | Portable application |
 | --- | --- | --- |
@@ -115,7 +119,7 @@ The desktop file container uses GOLD168 as part of the authenticated seed-wrappi
 | Module | Purpose | Documentation |
 | --- | --- | --- |
 | Python | File-encryption SDK, command-line interface and package source | [PyPI v1.0.0](https://pypi.org/project/gold168/1.0.0/) · [Python SDK](sdk/python/README.md) |
-| Go | CLI-backed integration adapter | [Go SDK](sdk/go/README.md) |
+| Go | CLI-backed integration adapter | [pkg.go.dev v1.0.0](https://pkg.go.dev/github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0) · [Go SDK](sdk/go/README.md) |
 | C | Raw-block reference library, static/shared CMake package | [C SDK](sdk/c/README.md) |
 | Developer kit | Integration guide and generated known-answer vectors | [Developer guide](developer/README.md) |
 
@@ -147,13 +151,13 @@ Install the Python SDK and set `GOLD168_PYTHON` to that interpreter. From `sdk/g
 go test -v ./...
 ```
 
-The Go adapter uses the Python CLI, not an independent cipher implementation. The public versioned module is available at `github.com/claytonralph/Eva-Genesis-Gold168/sdk/go`:
+The Go adapter uses the Python CLI, not an independent cipher implementation. [Public Go documentation](https://pkg.go.dev/github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0) is now indexed and the versioned module is available at `github.com/claytonralph/Eva-Genesis-Gold168/sdk/go`:
 
 ```bash
 go get github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0
 ```
 
-The immutable `sdk/go/v1.0.0` tag points to the exact qualified prototype release commit. Public Go proxy download, checksum verification and a clean consumer build all passed in the [publication runner](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50496449767). [Verification receipt](docs/qualification/go-module-publication-v1.0.0.json) · [Download the Go source package](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-go-v1.0.0-source.zip).
+The immutable `sdk/go/v1.0.0` tag points to the exact qualified prototype release commit. Public Go proxy download, checksum verification and a clean consumer build all passed in the [publication runner](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50496449767). [Verification receipt](docs/qualification/go-module-publication-v1.0.0.json) · [Go documentation](https://pkg.go.dev/github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0) · [Download the Go source package](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-go-v1.0.0-source.zip).
 
 ### C / CMake
 

@@ -1,5 +1,7 @@
 # Source repository assembly validation
 
+This document records the historical assembly baseline; see [current public release and registry qualification](RELEASE-CANDIDATE-QUALIFICATION.md) for subsequent native builds, the published prototype and the verified Python/Go modules.
+
 This source-only repository was assembled from the 200-file POSIX Native source baseline and the 58-file Developer Distribution kit. The desktop source is unchanged. The graphical Windows test installer source and installed-app acceptance scripts are retained, without their compiled executables. The dependency pilot source pin was updated after comparing all desktop application modules byte-for-byte with its prior baseline.
 
 Fresh local results: desktop integrity 200/200; 80 unit tests passed; six dependency pilot unit tests passed; 12 cross-backend pilot checks passed using 46.0.4 against generated 43.0.0 and 46.0.4 fixtures; installed Python SDK 900 vectors and six desktop interoperation directions passed; Go integration 2/2; C shared-library CTest and 1,800 comparisons passed. Windows test setup source cross-compiled successfully to PE32+ x64 GUI format. No new native Windows execution was performed. The source GUI suite run passed six complete GUI suites after unit tests, then hit the local command time limit during gui_regression; the remaining suites are not counted as passed in this batch. Earlier source qualification remains historical evidence.

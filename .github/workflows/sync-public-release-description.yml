@@ -1,0 +1,55 @@
+name: Synchronise GOLD168 v1.0.0 release description
+on:
+  push:
+    branches: [main]
+    paths: ['docs/release/v1.0.0.md']
+permissions:
+  contents: read
+jobs:
+  sync-description:
+    if: github.repository == 'claytonralph/Eva-Genesis-Gold168' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Update only release description and verify all immutable assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import base64, hashlib, json, os, subprocess
+          repo = os.environ["GITHUB_REPOSITORY"]
+          sha = os.environ["GITHUB_SHA"]
+          def api(path, payload=None):
+              cmd = ["gh", "api", f"repos/{repo}/{path}"]
+              if payload is not None:
+                  cmd += ["--method", "PATCH", "--input", "-"]
+              return json.loads(subprocess.check_output(cmd, input=json.dumps(payload).encode() if payload is not None else None))
+          def contents(path):
+              return base64.b64decode(api(f"contents/{path}?ref={sha}")["content"])
+          def digest(body):
+              return hashlib.sha256(body.encode()).hexdigest()
+          manifest = json.loads(contents("docs/qualification/public-release-v1.0.0.json"))
+          new_body = contents("docs/release/v1.0.0.md").decode()
+          assert digest(new_body) == "6f713eaef609497e04d0018c191bf9893fb7e383371035bfd4dde98f04960c08"
+          release_id = 489115015
+          def verify_release():
+              release = api(f"releases/{release_id}")
+              assert release["tag_name"] == "v1.0.0" and not release["draft"] and release["prerelease"]
+              tag = api("git/ref/tags/v1.0.0")
+              assert tag["object"]["sha"] == manifest["source_tag_commit"]
+              actual = {a["name"]: (a["id"], a["size"], a["digest"], a["state"]) for a in release["assets"]}
+              expected = {a["name"]: (a["asset_id"], a["bytes"], "sha256:"+a["sha256"], "uploaded") for a in manifest["assets"]}
+              assert len(actual) == len(expected) == 18 and actual == expected
+              return release
+          current = verify_release()
+          if current["body"] != new_body:
+              assert digest(current["body"]) == "dacd3378fdfe8958841cd145c8a51675b5cc144e8a451a77b708b2c33ad69a46", "Release description changed concurrently; refusing overwrite"
+              api(f"releases/{release_id}", {"body": new_body})
+          updated = verify_release()
+          assert updated["body"] == new_body
+          print("PASS: public release description synchronized; all 18 asset IDs, sizes, digests and release tag unchanged.")
+          PY

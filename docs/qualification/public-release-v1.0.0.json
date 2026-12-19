@@ -170,6 +170,24 @@
     "Independent cryptographic security review"
   ],
   "registry_publication": {
+    "pypi": "published and verified",
+    "pypi_url": "https://pypi.org/project/gold168/1.0.0/",
+    "pypi_receipt": "python-module-publication-v1.0.0.json",
+    "pypi_run": 50496674318,
+    "go_module_subdirectory_tag": "sdk/go/v1.0.0",
+    "go_module_commit": "1f65d5575e87f80b70cf9243bc2a682229fa13c9",
+    "go_documentation_url": "https://pkg.go.dev/github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0",
+    "go_receipt": "go-module-publication-v1.0.0.json",
+    "go_run": 50496449767,
+    "public_endpoints_http_status": {
+      "pypi_version_json": 200,
+      "go_documentation": 200,
+      "go_proxy_version_info": 200
+    },
+    "verification_date": "2026-12-19",
+    "release_assets_unchanged": 18
+  },
+  "registry_publication_at_initial_release": {
     "pypi": "not performed",
     "go_module_subdirectory_tag": "not published"
   }

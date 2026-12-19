@@ -4,12 +4,20 @@
 
 **The owner published [GOLD168 v1.0.0 Prototype](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0) as a public GitHub prerelease** at 2026-12-19T13:36:07Z. The `v1.0.0` Git tag resolves to the exact source archive baseline `1f65d5575e87f80b70cf9243bc2a682229fa13c9`. All 18 release assets are uploaded; their names and all 18 GitHub-reported SHA-256 digests match the locally recalculated hashes of the prepared flat release kit, with no missing or mismatched assets. [Machine-readable publication receipt](docs/qualification/public-release-v1.0.0.json).
 
-The publication decision supersedes earlier HOLD statements **only as a record of what was published**, not as evidence that any gate was resolved. Signing/notarisation, third-party redistribution compliance, independent cryptographic security review and ordinary consumer installation scope remain open. The prerelease assets are unchanged qualified prototype bytes; the in-package checklist and older reports retain their original historical snapshots. Python registry publication and the Go submodule version tag have not been performed.
+The publication decision supersedes earlier HOLD statements **only as a record of what was published**, not as evidence that any gate was resolved. Signing/notarisation, third-party redistribution compliance, independent cryptographic security review and ordinary consumer installation scope remain open. The prerelease assets are unchanged qualified prototype bytes; the in-package checklist and older reports retain their original historical snapshots. Subsequent registry publication passed on 19 December 2026:
+
+| Public package / gate | Verified result |
+| --- | --- |
+| [Python SDK 1.0.0 (PyPI)](https://pypi.org/project/gold168/1.0.0/) | Both original qualified distribution hashes match; Trusted Publishing, fresh install, `pip check`, 900/900 vectors (300/profile). [Runner](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50496674318) · [Receipt](docs/qualification/python-module-publication-v1.0.0.json) |
+| [Go SDK v1.0.0 (pkg.go.dev)](https://pkg.go.dev/github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0) | Exact qualified source tag, public proxy and checksum database verification, clean consumer build. [Runner](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50496449767) · [Receipt](docs/qualification/go-module-publication-v1.0.0.json) |
+| Main-branch formalisation | Lean 4.37.0: 17 build jobs; 61/61 named theorems audited (46 standard-kernel-only or no axioms; 15 compiler-native assumptions). [Runner](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50494895437) · [Receipt](docs/qualification/main-lean-audit.json) |
+
+The Go module uses the installed Python CLI. Registry publication and testing do not change the remaining gates.
 
 
 Dr. Ralph Clayton · VTM Labs · Apache-2.0 · 18 December 2026
 
-**Functional candidate passed native packaging, public binary publication remains pending.** The original cipher, file format and mathematical reference are unchanged. The previous 46.0.4 backend is a historical control, not the distribution backend. The candidate pins cryptography 51.0.1 and verifies the selected upstream wheel digest and installed payload match.
+**Historical checkpoint: functional candidate passed native packaging; public binary publication was pending at that time.** The original cipher, file format and mathematical reference are unchanged. The previous 46.0.4 backend is a historical control, not the distribution backend. The candidate pins cryptography 51.0.1 and verifies the selected upstream wheel digest and installed payload match.
 
 ## Historical frozen CPython 3.12 candidate
 
@@ -30,7 +38,7 @@ Windows and macOS native CPython 3.12.10, Linux CPython 3.12.16; corresponding h
 ## SDK
 
 - Python wheel and sdist with Apache-2.0 metadata and cryptography 51.0.1 requirement. Installed vector replay 900/900, three profiles cross-compatible with desktop in both directions, immutable reference rejection, G20 repeat 300/300.
-- Go CLI adapter: `github.com/claytonralph/Eva-Genesis-Gold168/sdk/go`; two integration tests passed. Versioned Go tag and PyPI publication remain pending.
+- Go CLI adapter: `github.com/claytonralph/Eva-Genesis-Gold168/sdk/go`; two integration tests passed. Versioned Go tag and PyPI publication were pending at this historical checkpoint; both have since been verified above.
 - C SDK: Linux x64 static/shared and relocated CMake consumer tests passed; 1,800 C comparisons. Raw block only, not a file container.
 
 ## Artifact hashes
@@ -46,7 +54,7 @@ Windows and macOS native CPython 3.12.10, Linux CPython 3.12.16; corresponding h
 3. Ordinary-user acceptance, signing/authenticity decision, independent full-cipher and hybrid file-engine review remain open. Reference is not constant-time; known structural/reduced-round limitations remain. No certificate of security is claimed.
 4. Physical 32 GiB generated data qualification passed on Linux with a sparse generated input and fully written ciphertext/restored output. Input and restored sizes were 34,359,738,368 bytes; input, restored and post-operation input SHA-256 matched. Encryption 84.812 s and decryption 166.639 s. [Verified generated capacity receipt](docs/qualification/capacity-32gib-candidate.json) ([GitHub artifact](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50331785647/artifacts/17241928620)). This is not a dense-random-input performance benchmark.
 5. Lean 4.15.0 toolchain provision succeeded. A targeted diagnostic run [50333100591](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50333100591) captured a stack overflow while elaborating `Gold168.Basic` (Lean exit 134). This historical Lean 4.15.0 run did not compile. See the successful Lean 4.37.0 successor below.
-6. GitHub Releases, PyPI and Go versions have not been published. CI artifacts are not a release. Do not use confidential data for qualification.
+6. At this historical checkpoint, GitHub Releases, PyPI and Go versions were not yet published (see the current publication status above). CI artifacts alone do not constitute a release. Do not use confidential data for qualification.
 
 
 ## Runtime modernisation | 18 December 2026

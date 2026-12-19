@@ -14,5 +14,17 @@
   "go_mod_sum": "h1:p5RqFK59mWsN4R26H+oG5QgBgZXWEVqQUFizR95SJjg=",
   "verified_source_files": 5,
   "consumer_build": "PASS",
-  "scope": "Go adapter for the installed Python SDK. Source matches the qualified prototype module; no independent cryptographic implementation or additional security assurance."
+  "scope": "Go adapter for the installed Python SDK. Source matches the qualified prototype module; no independent cryptographic implementation or additional security assurance.",
+  "documentation_index": {
+    "url": "https://pkg.go.dev/github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0",
+    "status": "PASS",
+    "http_status": 200,
+    "checked": "2026-12-19"
+  },
+  "proxy_info_origin": {
+    "version": "v1.0.0",
+    "ref": "refs/tags/sdk/go/v1.0.0",
+    "subdir": "sdk/go",
+    "hash": "1f65d5575e87f80b70cf9243bc2a682229fa13c9"
+  }
 }
