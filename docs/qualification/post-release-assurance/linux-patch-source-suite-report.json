@@ -1,0 +1,78 @@
+{
+  "schema": "gold168.native-source-qualification.v1",
+  "status": "PASS",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "python": "3.14.11 (main, Dec  9 2026, 00:29:14) [GCC 13.3.0]",
+  "suites": [
+    {
+      "name": "unit",
+      "status": "PASS",
+      "log": "unit.log",
+      "exit_code": 0,
+      "seconds": 4.577
+    },
+    {
+      "name": "gui_file_workspace",
+      "status": "PASS",
+      "log": "gui_file_workspace.log",
+      "exit_code": 0,
+      "seconds": 1.368
+    },
+    {
+      "name": "gui_full_debug",
+      "status": "PASS",
+      "log": "gui_full_debug.log",
+      "exit_code": 0,
+      "seconds": 0.465
+    },
+    {
+      "name": "gui_modern",
+      "status": "PASS",
+      "log": "gui_modern.log",
+      "exit_code": 0,
+      "seconds": 0.615
+    },
+    {
+      "name": "gui_polaris",
+      "status": "PASS",
+      "log": "gui_polaris.log",
+      "exit_code": 0,
+      "seconds": 0.465
+    },
+    {
+      "name": "gui_polish",
+      "status": "PASS",
+      "log": "gui_polish.log",
+      "exit_code": 0,
+      "seconds": 0.615
+    },
+    {
+      "name": "gui_prototype",
+      "status": "PASS",
+      "log": "gui_prototype.log",
+      "exit_code": 0,
+      "seconds": 0.415
+    },
+    {
+      "name": "gui_regression",
+      "status": "PASS",
+      "log": "gui_regression.log",
+      "exit_code": 0,
+      "seconds": 0.715
+    },
+    {
+      "name": "gui_review_followup",
+      "status": "PASS",
+      "log": "gui_review_followup.log",
+      "exit_code": 0,
+      "seconds": 0.816
+    },
+    {
+      "name": "gui_smoke",
+      "status": "PASS",
+      "log": "gui_smoke.log",
+      "exit_code": 0,
+      "seconds": 1.067
+    }
+  ]
+}

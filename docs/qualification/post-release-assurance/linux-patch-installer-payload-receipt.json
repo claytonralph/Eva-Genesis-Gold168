@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "platform": "Linux",
+  "machine": "x86_64",
+  "package": "GOLD168-1.0-Linux-amd64.deb",
+  "sha256": "8de845dee67a1cbd5fb022b036c4b2efb20cbaba05b5d441aaeb0cbd67a3eaf3",
+  "scope": "native package creation, extracted payload integrity and functional GUI; manual install, signing and redistribution gate remain"
+}

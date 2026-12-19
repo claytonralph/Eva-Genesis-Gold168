@@ -1,0 +1,11 @@
+{
+  "archive_sha256": "f34acef75444d4fbfa7647ceb8cd0413e87c02106acc8e135bdb440d83388683",
+  "entries": 573,
+  "files": 495,
+  "manifest_sha256": "7c531a494daff1cd702a782990779bee24d4e7bc6a2bc65c3aa812e1eec2c3db",
+  "report_sha256": "dd4053199f5077714210273201c7dd9ee113e3437ccde7db5a513103a791b16a",
+  "schema": "gold168.posix-bundle-receipt.v1",
+  "scope": "functional bundle integrity only",
+  "status": "PASS",
+  "symlinks": 0
+}

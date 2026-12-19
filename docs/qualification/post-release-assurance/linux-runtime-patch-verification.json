@@ -1,0 +1,43 @@
+{
+  "schema": "gold168.linux-runtime-patch-verification.v1",
+  "run_id": 50522468532,
+  "status": "PASS_FUNCTIONAL_REMEDIATION_CANDIDATE_ONLY",
+  "publication": "UNPUBLISHED",
+  "evidence_artifact": {
+    "id": 17323398028,
+    "sha256": "6ec932c3bf2f9259628b29d66879263367e042de9f6070e8ca879bb388f14e2e",
+    "verified": true
+  },
+  "binary_artifact": {
+    "id": 17323383264,
+    "sha256": "2bb57a72fd6e7996d70e6aecb92b3c93bf4b9eace21e4eae5cba3f85ad8d82e4",
+    "verified": true
+  },
+  "portable_archive_sha256": "f34acef75444d4fbfa7647ceb8cd0413e87c02106acc8e135bdb440d83388683",
+  "deb_sha256": "8de845dee67a1cbd5fb022b036c4b2efb20cbaba05b5d441aaeb0cbd67a3eaf3",
+  "independent_manifest_verification": {
+    "hashed_files": 495,
+    "typed_entries": 573,
+    "changed_native_files": 5,
+    "all_passed": true
+  },
+  "runner_results": {
+    "unit_suite": "PASS",
+    "gui_suites": 9,
+    "packaged": {
+      "checks": 25,
+      "vectors": 900
+    },
+    "relocated": {
+      "checks": 25,
+      "vectors": 900
+    },
+    "extracted_deb_payload": {
+      "checks": 25,
+      "vectors": 900
+    }
+  },
+  "remaining_osv_matches": 10,
+  "published_v1_0_0_changed": false,
+  "scope": "Not independent security/redistribution certification; consumer acceptance pending."
+}

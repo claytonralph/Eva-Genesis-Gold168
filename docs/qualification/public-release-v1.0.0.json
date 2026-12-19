@@ -217,6 +217,18 @@
     "c_sanitizer_comparisons": 3600,
     "c_api_rejection_checks": 8,
     "go_race_tests": 2,
-    "scope": "Additional evidence; no independent cryptographic security or legal certification."
+    "scope": "Additional evidence; no independent cryptographic security or legal certification.",
+    "linux_runtime_patch_candidate": {
+      "status": "PASS_UNPUBLISHED_REMAINING_ADVISORY_REVIEW",
+      "run_id": 50522468532,
+      "patched_binary_packages": 4,
+      "changed_library_files_verified": 5,
+      "remaining_osv_ids": 10,
+      "portable_manifest_files": 495,
+      "typed_entries": 573,
+      "source_gui_suites": 9,
+      "packaged_vectors": 900,
+      "packaged_checks": 25
+    }
   }
 }

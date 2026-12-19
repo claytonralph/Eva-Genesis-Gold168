@@ -1,0 +1,107 @@
+{
+  "schema": "gold168.linux-runtime-patch-candidate.v1",
+  "status": "PATCHED_PACKAGE_BYTES_VERIFIED",
+  "scope": "Unpublished candidate using four exact newer Ubuntu binary versions; no production clearance, no replacement of the v1.0.0 tagged release, remaining OSV entries require review.",
+  "packages": [
+    {
+      "binary": "libexpat1",
+      "binary_version": "2.6.1-2ubuntu0.9",
+      "source_package": "expat",
+      "source_version": "2.6.1-2ubuntu0.9",
+      "exact_candidate_file_matches": [
+        {
+          "file": "_internal/libexpat.so.1",
+          "old_sha256": "072ae554df205fdea5da6491ad04d431253b6c311610a039a9293e8c3c50f717",
+          "candidate_sha256": "6bdc76c89ac6c39e0592f6597bc47413449ebedf9b66d05398b1e0855ab6f0ee",
+          "matches_package_paths": [
+            "/usr/lib/x86_64-linux-gnu/libexpat.so.1",
+            "/usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1"
+          ],
+          "changed": true
+        }
+      ],
+      "remaining_osv_matches": [
+        "UBUNTU-CVE-2025-66382",
+        "UBUNTU-CVE-2026-154165"
+      ]
+    },
+    {
+      "binary": "libgcc-s1",
+      "binary_version": "14.2.0-4ubuntu2~24.04.2",
+      "source_package": "gcc-14",
+      "source_version": "14.2.0-4ubuntu2~24.04.2",
+      "exact_candidate_file_matches": [
+        {
+          "file": "_internal/libgcc_s.so.1",
+          "old_sha256": "d93224d2b0dab4247598be683adca02f5cf00586f99c187579cd7e92058fb7cb",
+          "candidate_sha256": "96c052980c61f341ed58c5286b8c4f14d798ddfd83bd72a2e80a4a8262b0a76f",
+          "matches_package_paths": [
+            "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1"
+          ],
+          "changed": true
+        }
+      ],
+      "remaining_osv_matches": [
+        "UBUNTU-CVE-2026-114690",
+        "UBUNTU-CVE-2026-114691",
+        "UBUNTU-CVE-2026-115455",
+        "UBUNTU-CVE-2026-115456",
+        "UBUNTU-CVE-2026-125709"
+      ]
+    },
+    {
+      "binary": "libzstd1",
+      "binary_version": "1.5.5+dfsg2-2ubuntu0.1",
+      "source_package": "libzstd",
+      "source_version": "1.5.5+dfsg2-2ubuntu0.1",
+      "exact_candidate_file_matches": [
+        {
+          "file": "_internal/libzstd.so.1",
+          "old_sha256": "0a2128bc10841fb29e76d08d945864dfb0b6a66da5df6df5d8299197439e54bb",
+          "candidate_sha256": "05321a36c964ac042689b635bb13a90d4cc550c4d4cef8d099f8f3a413333114",
+          "matches_package_paths": [
+            "/usr/lib/x86_64-linux-gnu/libzstd.so.1",
+            "/usr/lib/x86_64-linux-gnu/libzstd.so.1.5.5"
+          ],
+          "changed": true
+        }
+      ],
+      "remaining_osv_matches": []
+    },
+    {
+      "binary": "libssl3t64",
+      "binary_version": "3.0.13-0ubuntu3.18",
+      "source_package": "openssl",
+      "source_version": "3.0.13-0ubuntu3.18",
+      "exact_candidate_file_matches": [
+        {
+          "file": "_internal/libcrypto.so.3",
+          "old_sha256": "6866ed711dab8927e1bf82bf1cd30e828bdfc34f3cc1e83b1c9eb01ce6c37d9a",
+          "candidate_sha256": "2785b623b3867b92d9c996b65b475a2e7ea048fd62155b80db5fbc1ead88b05e",
+          "matches_package_paths": [
+            "/usr/lib/x86_64-linux-gnu/libcrypto.so.3"
+          ],
+          "changed": true
+        },
+        {
+          "file": "_internal/libssl.so.3",
+          "old_sha256": "a40e7b67489bbd257e432c700ff8f6a1ad796425b5eccecdc2930127fdd86624",
+          "candidate_sha256": "4d1e02ad7927d724df5b3d59d6ec4f5a04e871fb74daf01c18d0714e2fafed2f",
+          "matches_package_paths": [
+            "/usr/lib/x86_64-linux-gnu/libssl.so.3"
+          ],
+          "changed": true
+        }
+      ],
+      "remaining_osv_matches": [
+        "UBUNTU-CVE-2026-120666",
+        "UBUNTU-CVE-2026-121481",
+        "UBUNTU-CVE-2026-95690"
+      ]
+    }
+  ],
+  "candidate_assets": {
+    "GOLD168-1.0-Portable.tar.gz": "f34acef75444d4fbfa7647ceb8cd0413e87c02106acc8e135bdb440d83388683",
+    "GOLD168-1.0-Linux-amd64.deb": "8de845dee67a1cbd5fb022b036c4b2efb20cbaba05b5d441aaeb0cbd67a3eaf3"
+  }
+}
