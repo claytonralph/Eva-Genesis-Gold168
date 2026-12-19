@@ -14,33 +14,35 @@ try {
     Copy-Item ci/post-release/windows-standard-user.ps1 (Join-Path $work 'test.ps1')
     $localUser=New-LocalUser -Name $user -Password $secure -Description 'Disposable GOLD168 runner test account'
     $created=$true
-    Add-Type -TypeDefinition @'
-using System.Runtime.InteropServices;
-using System.Text;
-public static class G168Profile {
-    [DllImport("userenv.dll", CharSet=CharSet.Unicode)]
-    public static extern int CreateProfile(string sid, string name, StringBuilder path, uint pathLength);
-}
-'@
-    $profilePath=New-Object System.Text.StringBuilder 512
-    $hr=[G168Profile]::CreateProfile($localUser.SID.Value,$user,$profilePath,[uint32]$profilePath.Capacity)
-    if($hr -ne 0){throw "CreateProfile HRESULT $hr"}
-    Write-Host "Created disposable user profile: $profilePath"
     $usersGroup=Get-LocalGroup -SID 'S-1-5-32-545'
     if(-not @(Get-LocalGroupMember -Group $usersGroup.Name|Where-Object {$_.SID -eq $localUser.SID}).Count){
         Add-LocalGroupMember -Group $usersGroup.Name -Member $account
     }
     & icacls $work /grant "$($account):(OI)(CI)M" /T /Q | Out-Null
     if($LASTEXITCODE -ne 0){throw 'Test directory ACL failed'}
-    $credential=New-Object System.Management.Automation.PSCredential($account,$secure)
     $exe="$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe"
     $args="-NoLogo -NoProfile -NonInteractive -ExecutionPolicy Bypass -File $work\test.ps1 -Work $work -ExpectedSid $($localUser.SID.Value)"
-    $p=Start-Process -FilePath $exe -ArgumentList $args -Credential $credential -LoadUserProfile -WorkingDirectory $work -RedirectStandardOutput (Join-Path $work 'results\stdout.log') -RedirectStandardError (Join-Path $work 'results\stderr.log') -PassThru
-    if(-not $p.WaitForExit(720000)){Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue;throw 'Standard user acceptance process timed out'}
+    $taskName="GOLD168-QA-$env:GITHUB_RUN_ID"
+    $action=New-ScheduledTaskAction -Execute $exe -Argument $args -WorkingDirectory $work
+    $settings=New-ScheduledTaskSettingsSet -ExecutionTimeLimit (New-TimeSpan -Minutes 12)
+    Register-ScheduledTask -TaskName $taskName -Action $action -Settings $settings -User $account -Password $password -RunLevel Limited -Force | Out-Null
+    Start-ScheduledTask -TaskName $taskName
+    $deadline=(Get-Date).AddMinutes(13)
+    do{
+        Start-Sleep -Seconds 3
+        $task=Get-ScheduledTask -TaskName $taskName
+        $info=Get-ScheduledTaskInfo -TaskName $taskName
+    }while((Get-Date) -lt $deadline -and ($task.State -eq 'Running' -or ($info.LastRunTime -lt (Get-Date).AddMinutes(-14))))
+    if($task.State -eq 'Running'){Stop-ScheduledTask -TaskName $taskName;throw 'Scheduled standard user acceptance timed out'}
+    $info|Select-Object LastRunTime,LastTaskResult|ConvertTo-Json|Set-Content (Join-Path $work 'results\task-result.json')
     $report=Get-Content (Join-Path $work 'results\summary.json') -Raw|ConvertFrom-Json
     $report|ConvertTo-Json -Depth 8|Write-Host
-    if($p.ExitCode -ne 0 -or $report.status -ne 'PASS'){throw 'Standard user acceptance did not pass'}
+    if($info.LastTaskResult -ne 0 -or $report.status -ne 'PASS'){throw 'Standard user acceptance did not pass'}
+}catch{
+    $_.Exception.Message|Set-Content (Join-Path $work 'results\parent-error.txt')
+    throw
 }finally{
+    if($taskName){Unregister-ScheduledTask -TaskName $taskName -Confirm:$false -ErrorAction SilentlyContinue}
     Copy-Item (Join-Path $work 'results\*') -Destination $art -Recurse -Force -ErrorAction SilentlyContinue
     if($created){Remove-LocalUser -Name $user -ErrorAction SilentlyContinue}
     $password=$null

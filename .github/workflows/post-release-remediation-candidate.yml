@@ -1,0 +1,87 @@
+name: GOLD168 focused remediation candidate
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/post-release-remediation-candidate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: gold168-remediation-candidate
+  cancel-in-progress: false
+jobs:
+  windows-standard-user:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Alternate hosted Windows image plus scheduled limited standard-user acceptance
+        shell: pwsh
+        run: ./ci/post-release/run-windows-standard-user.ps1
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: windows-standard-user-evidence
+          path: ${{ runner.temp }}/gold168-standard-user-evidence/
+          if-no-files-found: warn
+          retention-days: 30
+
+  linux-runtime-patch-candidate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+    - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      with:
+        persist-credentials: false
+    - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+      with:
+        python-version: '3.14.11'
+        architecture: x64
+    - name: Extract and build native candidate
+      shell: bash
+      run: |
+        set -euo pipefail
+        python -B desktop/scripts/verify_package.py
+        mkdir "$RUNNER_TEMP/g168-rc-wheel"
+        python -m pip download --only-binary=:all: --no-deps --dest "$RUNNER_TEMP/g168-rc-wheel" cryptography==51.0.1
+        wheel=$(find "$RUNNER_TEMP/g168-rc-wheel" -name '*.whl' -type f)
+        python -B tools/dependency-migration/pilot.py verify-wheel "$wheel"
+        python -m pip install --only-binary=:all: "$wheel" PyInstaller==6.22.3
+        hash=$(python -c 'import hashlib,sys; print(hashlib.sha256(open(sys.argv[1],"rb").read()).hexdigest())' "$wheel")
+        python -B desktop/scripts/wheel_provenance.py "$RUNNER_TEMP/linux-wheel-provenance.json" --wheel "$wheel" --sha256 "$hash"
+        python -m pip check
+        python -m pip freeze > "$RUNNER_TEMP/linux-toolchain.txt"
+        python -c 'import sys, ssl, tkinter, PyInstaller; print(sys.version); print(ssl.OPENSSL_VERSION); print(tkinter.Tcl().eval("info patchlevel")); print(PyInstaller.__version__)' > "$RUNNER_TEMP/linux-runtime.txt"
+        export GOLD168_PYTHON="$(python -B -c 'import sys; print(sys.executable)')"
+        sudo apt-get update
+        sudo apt-get install -y xvfb xauth libexpat1=2.6.1-2ubuntu0.9 libgcc-s1=14.2.0-4ubuntu2~24.04.2 libzstd1=1.5.5+dfsg2-2ubuntu0.1 libssl3t64=3.0.13-0ubuntu3.18
+        xvfb-run -a bash "$GITHUB_WORKSPACE/desktop/packaging/unix/BUILD-PORTABLE.sh" "$RUNNER_TEMP/g168-linux"
+        xvfb-run -a python -B desktop/packaging/unix/PACK-INSTALLER.py "$RUNNER_TEMP/g168-linux"
+        python -B ci/post-release/linux-patch-receipt.py "$RUNNER_TEMP/g168-linux"
+    - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      if: ${{ always() }}
+      with:
+        name: unpublished-linux-runtime-patch-evidence
+        retention-days: 7
+        if-no-files-found: warn
+        path: |
+          ${{ runner.temp }}/linux-wheel-provenance.json
+          ${{ runner.temp }}/linux-toolchain.txt
+          ${{ runner.temp }}/linux-runtime.txt
+          ${{ runner.temp }}/g168-linux/*.json
+          ${{ runner.temp }}/g168-linux/source-suites/
+    - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      if: ${{ success() }}
+      with:
+        name: UNPUBLISHED-linux-runtime-patch-candidate-binaries
+        retention-days: 7
+        if-no-files-found: error
+        path: |
+          ${{ runner.temp }}/g168-linux/GOLD168-1.0-Portable.tar.gz
+          ${{ runner.temp }}/g168-linux/installer/*.deb
+
