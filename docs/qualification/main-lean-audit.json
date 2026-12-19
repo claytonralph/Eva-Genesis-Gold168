@@ -1,0 +1,287 @@
+{
+  "schema": "gold168.main-ci-lean-audit.v1",
+  "run_id": 50494895437,
+  "url": "https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50494895437",
+  "commit": "e18119e29c62e5b3617c73623b56f2cc0d90ba21",
+  "branch": "main",
+  "conclusion": "success",
+  "completed_at": "2026-12-19T13:51:17Z",
+  "job_id": 155805402151,
+  "lean_version": "4.37.0",
+  "build_jobs": 17,
+  "named_theorems": 61,
+  "kernel_standard_axioms_only": 46,
+  "compiler_native_axiom_theorems": [
+    "Gold168.mul_assoc_chk",
+    "Gold168.mul_distrib_chk",
+    "Gold168.mds_00",
+    "Gold168.minor_count_00",
+    "Gold168.mds_01",
+    "Gold168.minor_count_01",
+    "Gold168.mds_10",
+    "Gold168.minor_count_10",
+    "Gold168.mds_11",
+    "Gold168.minor_count_11",
+    "Gold168.basis_roundtrip_chk",
+    "Gold168.cycles_cube_chk",
+    "Gold168.cycles_11_chk",
+    "Gold168.cycles_126_chk",
+    "Gold168.degrees_chk"
+  ],
+  "axioms": {
+    "Gold168.allBelow_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Gold168.anyBelow_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Gold168.no_small_factor": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.mul_closed_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.mul_comm_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.mul_comm'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gold168.mul_one_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.no_zero_divisors_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.no_zero_divisors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gold168.inverse_exists_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.order_127_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.frobenius_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.mul_assoc_chk": [
+      "propext",
+      "Classical.choice",
+      "Gold168.mul_assoc_chk._native.native_decide.ax_1_1"
+    ],
+    "Gold168.mul_distrib_chk": [
+      "propext",
+      "Classical.choice",
+      "Gold168.mul_distrib_chk._native.native_decide.ax_1_1"
+    ],
+    "Gold168.dec_enc_rounds": [
+      "propext"
+    ],
+    "Gold168.decrypt_encrypt": [
+      "propext"
+    ],
+    "Gold168.xorKey_involution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gold168.domain_key_injective": [
+      "propext"
+    ],
+    "Gold168.frozen_domains_distinct": [],
+    "Gold168.cauchy_00": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.points_00": [],
+    "Gold168.inverse_00": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.mds_00": [
+      "propext",
+      "Classical.choice",
+      "Gold168.mds_00._native.native_decide.ax_1_1"
+    ],
+    "Gold168.minor_count_00": [
+      "propext",
+      "Classical.choice",
+      "Gold168.minor_count_00._native.native_decide.ax_1_1"
+    ],
+    "Gold168.cauchy_01": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.points_01": [],
+    "Gold168.inverse_01": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.mds_01": [
+      "propext",
+      "Classical.choice",
+      "Gold168.mds_01._native.native_decide.ax_1_1"
+    ],
+    "Gold168.minor_count_01": [
+      "propext",
+      "Classical.choice",
+      "Gold168.minor_count_01._native.native_decide.ax_1_1"
+    ],
+    "Gold168.cauchy_10": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.points_10": [],
+    "Gold168.inverse_10": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.mds_10": [
+      "propext",
+      "Classical.choice",
+      "Gold168.mds_10._native.native_decide.ax_1_1"
+    ],
+    "Gold168.minor_count_10": [
+      "propext",
+      "Classical.choice",
+      "Gold168.minor_count_10._native.native_decide.ax_1_1"
+    ],
+    "Gold168.cauchy_11": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.points_11": [],
+    "Gold168.inverse_11": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.mds_11": [
+      "propext",
+      "Classical.choice",
+      "Gold168.mds_11._native.native_decide.ax_1_1"
+    ],
+    "Gold168.minor_count_11": [
+      "propext",
+      "Classical.choice",
+      "Gold168.minor_count_11._native.native_decide.ax_1_1"
+    ],
+    "Gold168.basis_roundtrip_chk": [
+      "propext",
+      "Classical.choice",
+      "Gold168.basis_roundtrip_chk._native.native_decide.ax_1_1"
+    ],
+    "Gold168.cube_inv_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.inv_cube_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.pair_11_104_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.pair_23_116_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.pair_126_126_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.cube_left_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gold168.cube_right_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gold168.gold_identity_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.cube_fixed_points_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.cycles_cube_chk": [
+      "propext",
+      "Classical.choice",
+      "Gold168.cycles_cube_chk._native.native_decide.ax_1_1"
+    ],
+    "Gold168.cycles_11_chk": [
+      "propext",
+      "Classical.choice",
+      "Gold168.cycles_11_chk._native.native_decide.ax_1_1"
+    ],
+    "Gold168.cycles_126_chk": [
+      "propext",
+      "Classical.choice",
+      "Gold168.cycles_126_chk._native.native_decide.ax_1_1"
+    ],
+    "Gold168.degrees_chk": [
+      "propext",
+      "Classical.choice",
+      "Gold168.degrees_chk._native.native_decide.ax_1_1"
+    ],
+    "Gold168.tau_involution_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.tau_involution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Gold168.tau_closed_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.tau_gf2_linear_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.tau_zero_nonzero_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.tau_fixed_set_chk": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.tau_fixed_count": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Gold168.tau_not_field_linear": [
+      "propext",
+      "Classical.choice"
+    ]
+  },
+  "artifact": {
+    "id": 17312576755,
+    "name": "lean-all-61-evidence",
+    "digest": "sha256:f073cb48fe267ba2f8db507440057aa60d8e3c10fbc58056a70f92bcf7761c53",
+    "expires_at": "2027-01-02T13:51:13Z"
+  },
+  "scope": "Focused main-branch formal proof gate; all other CI jobs intentionally skipped. Original proof sources unchanged; evidence parsed from completed GitHub job logs; artifact digest recorded from GitHub metadata. Not a cryptographic security or distribution clearance."
+}

@@ -9,7 +9,7 @@
   <a href="https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0%20Prototype-c8a65a?style=flat-square" alt="Public v1.0.0 prototype prerelease"></a>
   <a href="#developer-sdk"><img src="https://img.shields.io/badge/SDK-Python%20%7C%20Go%20%7C%20C-263c55?style=flat-square" alt="Python, Go, C SDKs"></a>
   <a href="desktop/docs/GOLD168-WHITE-PAPER.pdf"><img src="https://img.shields.io/badge/White%20paper-PDF-c8a65a?style=flat-square" alt="White paper"></a>
-  <a href="https://github.com/claytonralph/Eva-Genesis-Gold168/actions"><img src="https://github.com/claytonralph/Eva-Genesis-Gold168/actions/workflows/native-qualification.yml/badge.svg" alt="Native qualification workflow status"></a>
+  <a href="https://github.com/claytonralph/Eva-Genesis-Gold168/actions"><img src="https://github.com/claytonralph/Eva-Genesis-Gold168/actions/workflows/native-qualification.yml/badge.svg?branch=main" alt="Native qualification workflow status"></a>
 </p>
 
 <p align="center">
@@ -205,7 +205,7 @@ The first macOS Python/Go job passed its Python tests but lacked a Go executable
 
 ### Latest formalisation and runtime provenance
 
-- [Lean 4.37.0 full axiom audit](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50398004552): all 61 original named theorems compiled and passed audit; 46 use only standard kernel axioms, 15 use compiler-dependent native computation. No `sorryAx`. [Audit evidence](docs/qualification/lean-437/axioms-all.json).
+- [Lean 4.37.0 main-branch qualification](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50494895437): **PASS**; 17 Lean build jobs completed and all 61 original named theorems passed audit. Of these, 46 use only standard kernel axioms (or no axioms), and 15 use compiler-dependent native computation. No `sorryAx`. [Verified main CI receipt](docs/qualification/main-lean-audit.json) · [Original isolated audit](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50398004552).
 - [Runtime provenance](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50397780937) and [native follow-up](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50398448937): 68/68 scoped Linux native files match the pinned Python/wheel or Ubuntu provider bytes; 50/50 scoped macOS ARM64 native files match all file-backed Mach-O section contents (not whole-file identity); Windows 26/70 full-byte matches, with 44 Microsoft runtime files not yet matched to exact redistribution sources.
 - [Upstream notices](docs/qualification/runtime-provenance/): verified upstream OpenSSL 3.5.10, Tcl/Tk 9.0.5 and CPython 3.14.11 licence text provenance. Final bundled notice placement, corresponding-source obligations and Microsoft redistribution rights remain open. Signing, independent cryptographic review and complete third-party redistribution clearance remain open; the public prototype prerelease is not final production clearance.
 
