@@ -95,3 +95,17 @@ Independent security review, full platform redistribution notices, signing/authe
 ## Consolidated handoff
 
 [Verification run 50399391151](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50399391151) passed. [Source and SDK/developer kit artifact](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50399391151/artifacts/17272087895) has SHA-256 `6ba070473da6e892d6f791690d11f8d51b8edda3a5b1e17b3964157677877cfb`; downloaded artifact ZIP integrity and all 94 internal SHA-256 manifest entries independently checked. All six exact prior desktop packages and the qualified SDK archive were retrieved and rehashed, matching 7/7 expected hashes; [input receipt](docs/qualification/qualified-inputs-handoff.json). Source archive is pinned to `1f65d5575e87f80b70cf9243bc2a682229fa13c9`. Held application binaries were not duplicated. No final public release or SDK registry upload was performed.
+
+## Native SDK completion | 19 December 2026
+
+All three supported platforms now have native functional SDK qualification: Windows x64, Linux x64 and macOS ARM64. The existing immutable Python wheel was installed on the additional targets; all 900 fixture vectors per target and bidirectional interoperability for G12/G20/G24 passed. The two Go adapter integration tests passed on each platform. The C static and shared reference libraries were built, installed, relocated and consumed by independent CMake projects on all three platforms; 1,800 comparisons per platform passed (5,400 total). OpenSSL is an external dependency, not newly bundled in the C SDK.
+
+- [Windows and macOS C SDK qualification](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50489350259)
+- [Windows C SDK static/shared package](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50489350259/artifacts/17310532900)
+- [macOS ARM64 C SDK static/shared package](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50489350259/artifacts/17310481306)
+- [Windows Python and Go acceptance](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50489746685/artifacts/17310626421)
+- [macOS Python and Go acceptance](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50489909821/artifacts/17309723883)
+- [Machine-readable SDK completion receipt](docs/qualification/full-release-sdk-completion.json)
+
+The first macOS Python/Go job passed its Python tests but lacked a Go executable; a targeted retry provisioned pinned Go 1.26.12 and passed. Application binaries and the published candidate wheel bytes were unchanged. Signing/notarisation, final redistribution compliance and independent cryptographic security review remain open; the full release kit is prepared, not permanent public release publication.
+

@@ -1,0 +1,274 @@
+{
+  "schema": "gold168.final-release-sdk-completion.v1",
+  "status": "FUNCTIONAL PASS",
+  "release_status": "PREPARED; publication gates OPEN",
+  "baseline_source_commit": "1f65d5575e87f80b70cf9243bc2a682229fa13c9",
+  "native_sdk_runs": {
+    "windows-and-macos-C": {
+      "run_id": 50489350259,
+      "windows_artifact": 17310532900,
+      "windows_artifact_sha256": "47964ad4df5ef20a1fc46766041df751d7f9b0620c138cad3367c2c7719d4bcd",
+      "macos_artifact": 17310481306,
+      "macos_artifact_sha256": "0b6b442616e2308bc3e1e427a49b0389b2d74bd523f1cb4123608a4240f0ff5c"
+    },
+    "windows-Python-Go": {
+      "run_id": 50489746685,
+      "artifact": 17310626421,
+      "artifact_sha256": "177a827ff097b01a9a64c705ac2992af4e07c250751601525899f9372dd3e64b"
+    },
+    "macos-Python-Go": {
+      "run_id": 50489909821,
+      "artifact": 17309723883,
+      "artifact_sha256": "61050b99f063a2e44bebd1067955e2dbe0dc417a998ff60e2ecf57d86c9f011e",
+      "prior_run_note": "Python tests passed in prior macOS job; Go executable absent; retry with pinned Go 1.26.12 passed"
+    },
+    "linux-all-SDKs": {
+      "run_id": 50331440522,
+      "artifact": 17241029630,
+      "artifact_sha256": "a1963eb5320c243ec1c4eb02cbb6a0e338f1f78f62f946060a6818ceea16f042"
+    }
+  },
+  "platforms": {
+    "linux-x64": {
+      "C": {
+        "static/shared": "PASS",
+        "relocated_consumers": "PASS",
+        "vectors": 900,
+        "comparisons": 1800
+      },
+      "Python-Go": {
+        "python_vectors": 900,
+        "go_tests": 2,
+        "python_desktop_interoperability_profiles": [
+          12,
+          20,
+          24
+        ]
+      }
+    },
+    "windows-x64": {
+      "C": {
+        "status": "PASS",
+        "platform": "Windows-2025Server-10.0.26100-SP0",
+        "machine": "AMD64",
+        "source_commit": "95bc494d9232fabcc7b7023a3f138d965b785a2d",
+        "build_and_relocated_consumer": {
+          "static": "PASS",
+          "shared": "PASS"
+        },
+        "vectors": 900,
+        "comparisons": 1800,
+        "openssl": {
+          "openssl_root": "C:\\vcpkg\\installed\\x64-windows",
+          "openssl_executable_version": null,
+          "static_cmake_openssl": [
+            "OPENSSL_APPLINK_SOURCE:FILEPATH=C:/vcpkg/installed/x64-windows/include/openssl/applink.c",
+            "OPENSSL_INCLUDE_DIR:PATH=C:/vcpkg/installed/x64-windows/include",
+            "OPENSSL_ROOT_DIR:UNINITIALIZED=C:\\vcpkg\\installed\\x64-windows",
+            "OPENSSL_INCLUDE_DIR-ADVANCED:INTERNAL=1"
+          ],
+          "shared_cmake_openssl": [
+            "OPENSSL_APPLINK_SOURCE:FILEPATH=C:/vcpkg/installed/x64-windows/include/openssl/applink.c",
+            "OPENSSL_INCLUDE_DIR:PATH=C:/vcpkg/installed/x64-windows/include",
+            "OPENSSL_ROOT_DIR:UNINITIALIZED=C:\\vcpkg\\installed\\x64-windows",
+            "OPENSSL_INCLUDE_DIR-ADVANCED:INTERNAL=1"
+          ]
+        },
+        "sha256": {
+          "relocated-static/include/gold168.h": "51a13425cb4aed6c3744b0e90b276e9fbc79689bff027a9d7c93f3e2556afa9c",
+          "relocated-static/lib/cmake/GOLD168/GOLD168Config.cmake": "d96432875f52603d808d75cb29fceca4370b29cad671be066252afc3848fdd8b",
+          "relocated-static/lib/cmake/GOLD168/GOLD168ConfigVersion.cmake": "f34551b0aed77a7bc65c6da2240a6e4be95f6f64596fe9b7bc3945288df220b7",
+          "relocated-static/lib/cmake/GOLD168/GOLD168Targets-release.cmake": "050b4d64dfb7179c426f2cf93c28c8ff00a8ac0525e9f14d75099e6b9151ebc2",
+          "relocated-static/lib/cmake/GOLD168/GOLD168Targets.cmake": "29342321642112dd07e8de9428e63d668a38625ab34f6441b3bbc7845caf77bb",
+          "relocated-static/lib/gold168.lib": "3181a078710a89f9e2b5c616ad74d446bbc3438b668403d1c599dd997a317be9",
+          "relocated-static/share/licenses/GOLD168/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "relocated-shared/bin/gold168.dll": "d6af4fc87a2f9c8eb8a46c87d2985d9caaf067b9eed4aa1b332ca9874747c3c1",
+          "relocated-shared/include/gold168.h": "51a13425cb4aed6c3744b0e90b276e9fbc79689bff027a9d7c93f3e2556afa9c",
+          "relocated-shared/lib/cmake/GOLD168/GOLD168Config.cmake": "d96432875f52603d808d75cb29fceca4370b29cad671be066252afc3848fdd8b",
+          "relocated-shared/lib/cmake/GOLD168/GOLD168ConfigVersion.cmake": "f34551b0aed77a7bc65c6da2240a6e4be95f6f64596fe9b7bc3945288df220b7",
+          "relocated-shared/lib/cmake/GOLD168/GOLD168Targets-release.cmake": "a3df2193d9ee79740e9e24803a278ac6d3b60edeb2c35b27df0520a619e12713",
+          "relocated-shared/lib/cmake/GOLD168/GOLD168Targets.cmake": "2b3a5cd21dfe70a726070edc8c948bf98dbe2795f99d5f54a441b4bc0fbab7fa",
+          "relocated-shared/lib/gold168.lib": "ee4ea64004b1108f9dee23f8d4921fc52293303097901d6e6109822505fe39fb",
+          "relocated-shared/share/licenses/GOLD168/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "scope": "C reference only; external OpenSSL required, not bundled; not side-channel qualified"
+      },
+      "Python-Go": {
+        "status": "PASS",
+        "platform": "Windows-2025Server-10.0.26100-SP0",
+        "wheel_sha256": "a86d6aef3bbf7e29be42550990e06af4618f0736e77a5572d1cc4ca5afe1ae78",
+        "python": "3.14.11 (tags/v3.14.11:28de0e3, Dec  8 2026, 12:52:58) [MSC v.1944 64 bit (AMD64)]",
+        "go": "go version go1.26.12 windows/amd64",
+        "dependency_wheels": {
+          "cffi-2.1.1-cp314-cp314-win_amd64.whl": "3222ba5d678f80a030e6afbcc33dc1ae5cb45facabb61cee2c7016b8432fde48",
+          "cryptography-51.0.1-cp311-abi3-win_amd64.whl": "4cff43c6fde29acf0466adca952a9be5832e08fc4486d2e2bc500578b15c4854",
+          "pycparser-3.12-py3-none-any.whl": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+        },
+        "python_vectors": 900,
+        "python_desktop_interoperability_profiles": [
+          12,
+          20,
+          24
+        ],
+        "go_tests": 2,
+        "scope": "Original unchanged universal wheel and Go adapter; dependencies used for testing, not distributed"
+      }
+    },
+    "macos-arm64": {
+      "C": {
+        "status": "PASS",
+        "platform": "macOS-15.8.3-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "source_commit": "95bc494d9232fabcc7b7023a3f138d965b785a2d",
+        "build_and_relocated_consumer": {
+          "static": "PASS",
+          "shared": "PASS"
+        },
+        "vectors": 900,
+        "comparisons": 1800,
+        "openssl": {
+          "openssl_root": "/opt/homebrew/opt/openssl@3",
+          "openssl_executable_version": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)\nbuilt on: Tue Dec  1 14:25:11 2026 UTC\nplatform: darwin64-arm64-cc\noptions:  bn(64,64)\ncompiler: clang -fPIC -arch arm64 -O3 -Wall -DL_ENDIAN -DOPENSSL_PIC -D_REENTRANT -DOPENSSL_BUILDING_OPENSSL -DNDEBUG\nOPENSSLDIR: \"/opt/homebrew/etc/openssl@3\"\nENGINESDIR: \"/opt/homebrew/Cellar/openssl@3/3.5.10/lib/engines-3\"\nMODULESDIR: \"/opt/homebrew/Cellar/openssl@3/3.5.10/lib/ossl-modules\"\nSeeding source: os-specific\nCPUINFO: OPENSSL_armcap=0x987d",
+          "static_cmake_openssl": [
+            "OPENSSL_CRYPTO_LIBRARY:FILEPATH=/opt/homebrew/opt/openssl@3/lib/libcrypto.dylib",
+            "OPENSSL_INCLUDE_DIR:PATH=/opt/homebrew/opt/openssl@3/include",
+            "OPENSSL_ROOT_DIR:UNINITIALIZED=/opt/homebrew/opt/openssl@3",
+            "OPENSSL_SSL_LIBRARY:FILEPATH=/opt/homebrew/opt/openssl@3/lib/libssl.dylib",
+            "OPENSSL_CRYPTO_LIBRARY-ADVANCED:INTERNAL=1",
+            "OPENSSL_INCLUDE_DIR-ADVANCED:INTERNAL=1",
+            "OPENSSL_SSL_LIBRARY-ADVANCED:INTERNAL=1",
+            "_OPENSSL_CFLAGS:INTERNAL=-I/opt/homebrew/Cellar/openssl@4/4.1.1/include",
+            "_OPENSSL_CFLAGS_I:INTERNAL=",
+            "_OPENSSL_CFLAGS_OTHER:INTERNAL=",
+            "_OPENSSL_FOUND:INTERNAL=1",
+            "_OPENSSL_INCLUDEDIR:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1/include",
+            "_OPENSSL_INCLUDE_DIRS:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1/include",
+            "_OPENSSL_LDFLAGS:INTERNAL=-L/opt/homebrew/Cellar/openssl@4/4.1.1/lib;-lssl;-lcrypto",
+            "_OPENSSL_LDFLAGS_OTHER:INTERNAL=",
+            "_OPENSSL_LIBDIR:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1/lib",
+            "_OPENSSL_LIBRARIES:INTERNAL=ssl;crypto",
+            "_OPENSSL_LIBRARY_DIRS:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1/lib",
+            "_OPENSSL_LIBS:INTERNAL=",
+            "_OPENSSL_LIBS_L:INTERNAL=",
+            "_OPENSSL_LIBS_OTHER:INTERNAL=",
+            "_OPENSSL_LIBS_PATHS:INTERNAL=",
+            "_OPENSSL_MODULE_NAME:INTERNAL=openssl",
+            "_OPENSSL_PREFIX:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1",
+            "_OPENSSL_STATIC_CFLAGS:INTERNAL=-I/opt/homebrew/Cellar/openssl@4/4.1.1/include",
+            "_OPENSSL_STATIC_CFLAGS_I:INTERNAL=",
+            "_OPENSSL_STATIC_CFLAGS_OTHER:INTERNAL=",
+            "_OPENSSL_STATIC_INCLUDE_DIRS:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1/include",
+            "_OPENSSL_STATIC_LDFLAGS:INTERNAL=-L/opt/homebrew/Cellar/openssl@4/4.1.1/lib;-lssl;-lcrypto",
+            "_OPENSSL_STATIC_LDFLAGS_OTHER:INTERNAL=",
+            "_OPENSSL_STATIC_LIBDIR:INTERNAL=",
+            "_OPENSSL_STATIC_LIBRARIES:INTERNAL=ssl;crypto",
+            "_OPENSSL_STATIC_LIBRARY_DIRS:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1/lib",
+            "_OPENSSL_STATIC_LIBS:INTERNAL=",
+            "_OPENSSL_STATIC_LIBS_L:INTERNAL=",
+            "_OPENSSL_STATIC_LIBS_OTHER:INTERNAL=",
+            "_OPENSSL_STATIC_LIBS_PATHS:INTERNAL=",
+            "_OPENSSL_VERSION:INTERNAL=4.1.1",
+            "_OPENSSL_openssl_INCLUDEDIR:INTERNAL=",
+            "_OPENSSL_openssl_LIBDIR:INTERNAL=",
+            "_OPENSSL_openssl_PREFIX:INTERNAL=",
+            "_OPENSSL_openssl_VERSION:INTERNAL="
+          ],
+          "shared_cmake_openssl": [
+            "OPENSSL_CRYPTO_LIBRARY:FILEPATH=/opt/homebrew/opt/openssl@3/lib/libcrypto.dylib",
+            "OPENSSL_INCLUDE_DIR:PATH=/opt/homebrew/opt/openssl@3/include",
+            "OPENSSL_ROOT_DIR:UNINITIALIZED=/opt/homebrew/opt/openssl@3",
+            "OPENSSL_SSL_LIBRARY:FILEPATH=/opt/homebrew/opt/openssl@3/lib/libssl.dylib",
+            "OPENSSL_CRYPTO_LIBRARY-ADVANCED:INTERNAL=1",
+            "OPENSSL_INCLUDE_DIR-ADVANCED:INTERNAL=1",
+            "OPENSSL_SSL_LIBRARY-ADVANCED:INTERNAL=1",
+            "_OPENSSL_CFLAGS:INTERNAL=-I/opt/homebrew/Cellar/openssl@4/4.1.1/include",
+            "_OPENSSL_CFLAGS_I:INTERNAL=",
+            "_OPENSSL_CFLAGS_OTHER:INTERNAL=",
+            "_OPENSSL_FOUND:INTERNAL=1",
+            "_OPENSSL_INCLUDEDIR:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1/include",
+            "_OPENSSL_INCLUDE_DIRS:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1/include",
+            "_OPENSSL_LDFLAGS:INTERNAL=-L/opt/homebrew/Cellar/openssl@4/4.1.1/lib;-lssl;-lcrypto",
+            "_OPENSSL_LDFLAGS_OTHER:INTERNAL=",
+            "_OPENSSL_LIBDIR:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1/lib",
+            "_OPENSSL_LIBRARIES:INTERNAL=ssl;crypto",
+            "_OPENSSL_LIBRARY_DIRS:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1/lib",
+            "_OPENSSL_LIBS:INTERNAL=",
+            "_OPENSSL_LIBS_L:INTERNAL=",
+            "_OPENSSL_LIBS_OTHER:INTERNAL=",
+            "_OPENSSL_LIBS_PATHS:INTERNAL=",
+            "_OPENSSL_MODULE_NAME:INTERNAL=openssl",
+            "_OPENSSL_PREFIX:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1",
+            "_OPENSSL_STATIC_CFLAGS:INTERNAL=-I/opt/homebrew/Cellar/openssl@4/4.1.1/include",
+            "_OPENSSL_STATIC_CFLAGS_I:INTERNAL=",
+            "_OPENSSL_STATIC_CFLAGS_OTHER:INTERNAL=",
+            "_OPENSSL_STATIC_INCLUDE_DIRS:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1/include",
+            "_OPENSSL_STATIC_LDFLAGS:INTERNAL=-L/opt/homebrew/Cellar/openssl@4/4.1.1/lib;-lssl;-lcrypto",
+            "_OPENSSL_STATIC_LDFLAGS_OTHER:INTERNAL=",
+            "_OPENSSL_STATIC_LIBDIR:INTERNAL=",
+            "_OPENSSL_STATIC_LIBRARIES:INTERNAL=ssl;crypto",
+            "_OPENSSL_STATIC_LIBRARY_DIRS:INTERNAL=/opt/homebrew/Cellar/openssl@4/4.1.1/lib",
+            "_OPENSSL_STATIC_LIBS:INTERNAL=",
+            "_OPENSSL_STATIC_LIBS_L:INTERNAL=",
+            "_OPENSSL_STATIC_LIBS_OTHER:INTERNAL=",
+            "_OPENSSL_STATIC_LIBS_PATHS:INTERNAL=",
+            "_OPENSSL_VERSION:INTERNAL=4.1.1",
+            "_OPENSSL_openssl_INCLUDEDIR:INTERNAL=",
+            "_OPENSSL_openssl_LIBDIR:INTERNAL=",
+            "_OPENSSL_openssl_PREFIX:INTERNAL=",
+            "_OPENSSL_openssl_VERSION:INTERNAL="
+          ]
+        },
+        "sha256": {
+          "relocated-static/include/gold168.h": "51a13425cb4aed6c3744b0e90b276e9fbc79689bff027a9d7c93f3e2556afa9c",
+          "relocated-static/lib/cmake/GOLD168/GOLD168Config.cmake": "2b2793750b697e78e3c5d2d39bd2a5f5d4b64c03b1e16f1aedebb8391ef36817",
+          "relocated-static/lib/cmake/GOLD168/GOLD168ConfigVersion.cmake": "37422f8e516d1f3076644c4785d9c1121322f567acc2bf5f2dc35fee32107aa5",
+          "relocated-static/lib/cmake/GOLD168/GOLD168Targets-release.cmake": "6b90c3bff53e1a2edf694d2e712bedf066a1993e026d9732615cd4b92a18adbb",
+          "relocated-static/lib/cmake/GOLD168/GOLD168Targets.cmake": "cc7988c9f9ca3e29aa224132157529036224ae1b0ebb8ac92243d7fda0289717",
+          "relocated-static/lib/libgold168.a": "1e6cbcf712bb22fa38e92fc7497222e90578a68b2f3e2459484dc92040fb7592",
+          "relocated-static/share/licenses/GOLD168/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "relocated-shared/include/gold168.h": "51a13425cb4aed6c3744b0e90b276e9fbc79689bff027a9d7c93f3e2556afa9c",
+          "relocated-shared/lib/cmake/GOLD168/GOLD168Config.cmake": "2b2793750b697e78e3c5d2d39bd2a5f5d4b64c03b1e16f1aedebb8391ef36817",
+          "relocated-shared/lib/cmake/GOLD168/GOLD168ConfigVersion.cmake": "37422f8e516d1f3076644c4785d9c1121322f567acc2bf5f2dc35fee32107aa5",
+          "relocated-shared/lib/cmake/GOLD168/GOLD168Targets-release.cmake": "fee94148841ab6dfea9d03350771a398c66703b863e71db8c481599438f8dd67",
+          "relocated-shared/lib/cmake/GOLD168/GOLD168Targets.cmake": "5dad1829e1149ec710c333d951bb66182c6dac7f3998bc1038a014094a5668c0",
+          "relocated-shared/lib/libgold168.dylib": "d0600154a61d5604e56f2a69435ddd51e98f0b5854a7e9245bc12d9ea48d06aa",
+          "relocated-shared/share/licenses/GOLD168/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "scope": "C reference only; external OpenSSL required, not bundled; not side-channel qualified"
+      },
+      "Python-Go": {
+        "status": "PASS",
+        "platform": "macOS-15.8.3-arm64-arm-64bit-Mach-O",
+        "wheel_sha256": "a86d6aef3bbf7e29be42550990e06af4618f0736e77a5572d1cc4ca5afe1ae78",
+        "python": "3.14.11 (v3.14.11:28de0e370c6, Dec  8 2026, 09:29:26) [Clang 21.0.0 (clang-2100.1.1.101)]",
+        "go": "go version go1.26.12 darwin/arm64",
+        "dependency_wheels": {
+          "cryptography-51.0.1-cp311-abi3-macosx_11_0_arm64.whl": "bd30acaa76c9f3a0037cb2a9250558bf207b98b9fc97dc1322654986f8a789c2",
+          "pycparser-3.12-py3-none-any.whl": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+          "cffi-2.1.1-cp314-cp314-macosx_11_0_arm64.whl": "661c298b4821edebead0c91edd2b00374d67ad7c5a1f7a91d4442633b79d6a72"
+        },
+        "python_vectors": 900,
+        "python_desktop_interoperability_profiles": [
+          12,
+          20,
+          24
+        ],
+        "go_tests": 2,
+        "scope": "Original unchanged universal wheel and Go adapter; dependencies used for testing, not distributed"
+      }
+    }
+  },
+  "totals": {
+    "platforms": 3,
+    "C_reference_comparisons": 5400,
+    "Python_SDK_vectors": 2700,
+    "Go_integration_tests": 6
+  },
+  "python_wheel_sha256": "a86d6aef3bbf7e29be42550990e06af4618f0736e77a5572d1cc4ca5afe1ae78",
+  "python_sdist_sha256": "8187d4b7e74e59197f8ca4b7d0a6d42ca280d1005b94be23c4ad1ead0d25b021",
+  "publication_gates": [
+    "code signing and notarisation",
+    "third-party redistribution rights and associated-source/notice obligations",
+    "independent cryptographic security review"
+  ]
+}

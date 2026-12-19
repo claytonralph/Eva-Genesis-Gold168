@@ -15,7 +15,7 @@ cmake --build /external/consumer --config Release
 ctest --test-dir /external/consumer -C Release --output-on-failure
 ```
 
-In another CMake project, use `find_package(GOLD168 1.0.0 EXACT CONFIG REQUIRED)` and `target_link_libraries(your_target PRIVATE GOLD168::gold168)`. OpenSSL development libraries must be available. Static and shared installation and relocated consumer builds were verified on Linux x86-64; other native platforms remain unqualified. No licence grant is implied by the install workflow.
+In another CMake project, use `find_package(GOLD168 1.0.0 EXACT CONFIG REQUIRED)` and `target_link_libraries(your_target PRIVATE GOLD168::gold168)`. OpenSSL development libraries must be available. Static and shared installation and relocated consumer builds passed on Linux x86-64, Windows x64 and macOS ARM64, including 1,800 C reference comparisons per platform. See the [native SDK completion record](../../docs/qualification/full-release-sdk-completion.json). No licence grant is implied by the install workflow.
 
 ## Licence
 
