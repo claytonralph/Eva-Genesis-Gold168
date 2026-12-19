@@ -1,0 +1,514 @@
+{
+  "schema": "gold168.windows-ucrt-nuget-provenance.v1",
+  "status": "EXACT_SIGNED_PACKAGE_MATCHES_ALL",
+  "total_previous_unmatched": 44,
+  "raw_byte_matches": 44,
+  "signature_verified_matches": 44,
+  "packages": [
+    {
+      "name": "microsoft.windows.sdk.cpp.x64",
+      "version": "10.0.26100.1742",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp.x64/10.0.26100.1742/microsoft.windows.sdk.cpp.x64.10.0.26100.1742.nupkg",
+      "sha256": "5d6f15177ff6a8bf7d8ac67b4cf204376fa0d6a09c103bb9e7d6250c4ec8a4b1",
+      "bytes": 51613193,
+      "signature_verification_exit": 0,
+      "candidate_members": 0
+    },
+    {
+      "name": "microsoft.windows.sdk.cpp",
+      "version": "10.0.26100.1742",
+      "url": "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.26100.1742/microsoft.windows.sdk.cpp.10.0.26100.1742.nupkg",
+      "sha256": "cea18bcdb33096a94e441a8fdf2db138e356b020a1b5f27d6ddfea1bcec48eb2",
+      "bytes": 155711716,
+      "signature_verification_exit": 0,
+      "candidate_members": 89
+    }
+  ],
+  "files": {
+    "api-ms-win-core-console-l1-1-0.dll": {
+      "release_sha256": "88ace577a9c51061cb7d1a36babbbefa48212fadc838ffde98fdfff60de18386",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-console-l1-1-0.dll",
+          "sha256": "88ace577a9c51061cb7d1a36babbbefa48212fadc838ffde98fdfff60de18386",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-datetime-l1-1-0.dll": {
+      "release_sha256": "1bd81dfd19204b44662510d9054852fb77c9f25c1088d647881c9b976cc16818",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-datetime-l1-1-0.dll",
+          "sha256": "1bd81dfd19204b44662510d9054852fb77c9f25c1088d647881c9b976cc16818",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-debug-l1-1-0.dll": {
+      "release_sha256": "591358eb4d1531e9563ee0813e4301c552ce364c912ce684d16576eabf195dc3",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-debug-l1-1-0.dll",
+          "sha256": "591358eb4d1531e9563ee0813e4301c552ce364c912ce684d16576eabf195dc3",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-errorhandling-l1-1-0.dll": {
+      "release_sha256": "d56ce7b1cd76108ad6c137326ec694a14c99d48c3d7b0ace8c3ff4d9bcee3ce8",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-errorhandling-l1-1-0.dll",
+          "sha256": "d56ce7b1cd76108ad6c137326ec694a14c99d48c3d7b0ace8c3ff4d9bcee3ce8",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-fibers-l1-1-0.dll": {
+      "release_sha256": "91d249d7bc0e38ef6bcb17158b1fdc6dd8888dc086615c9b8b750b87e52a5fb3",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-fibers-l1-1-0.dll",
+          "sha256": "91d249d7bc0e38ef6bcb17158b1fdc6dd8888dc086615c9b8b750b87e52a5fb3",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-fibers-l1-1-1.dll": {
+      "release_sha256": "fc9d86cec621383eab636ebc87ddd3f5c19a3cb2a33d97be112c051d0b275429",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-fibers-l1-1-1.dll",
+          "sha256": "fc9d86cec621383eab636ebc87ddd3f5c19a3cb2a33d97be112c051d0b275429",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-file-l1-1-0.dll": {
+      "release_sha256": "1ca895aba4e7435563a6b43e85eba67a0f8c74aa6a6a94d0fc48fa35535e2585",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-file-l1-1-0.dll",
+          "sha256": "1ca895aba4e7435563a6b43e85eba67a0f8c74aa6a6a94d0fc48fa35535e2585",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-file-l1-2-0.dll": {
+      "release_sha256": "4cadbc0c39da7c6722206fdcebd670abe5b8d261e7b041dd94f9397a89d1990d",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-file-l1-2-0.dll",
+          "sha256": "4cadbc0c39da7c6722206fdcebd670abe5b8d261e7b041dd94f9397a89d1990d",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-file-l2-1-0.dll": {
+      "release_sha256": "93c624b366ba16c643fc8933070a26f03b073ad0cf7f80173266d67536c61989",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-file-l2-1-0.dll",
+          "sha256": "93c624b366ba16c643fc8933070a26f03b073ad0cf7f80173266d67536c61989",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-handle-l1-1-0.dll": {
+      "release_sha256": "39095f59c41d76ec81bb2723d646fde4c148e7cc3402f4980d2ade95cb9c84f9",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-handle-l1-1-0.dll",
+          "sha256": "39095f59c41d76ec81bb2723d646fde4c148e7cc3402f4980d2ade95cb9c84f9",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-heap-l1-1-0.dll": {
+      "release_sha256": "8f105771b236dbcb859de271f0a6822ce1cb79c36988dd42c9e3f6f55c5f7eb9",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-heap-l1-1-0.dll",
+          "sha256": "8f105771b236dbcb859de271f0a6822ce1cb79c36988dd42c9e3f6f55c5f7eb9",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-interlocked-l1-1-0.dll": {
+      "release_sha256": "53b25e753ca785bf8b695d89dde5818a318890211dc992a89146f16658f0b606",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-interlocked-l1-1-0.dll",
+          "sha256": "53b25e753ca785bf8b695d89dde5818a318890211dc992a89146f16658f0b606",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-kernel32-legacy-l1-1-1.dll": {
+      "release_sha256": "a9b13a1cd1b8c19b0c6b4afcd5bb0dd29c0e2288231ac9e6db8510094ce68ba6",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-kernel32-legacy-l1-1-1.dll",
+          "sha256": "a9b13a1cd1b8c19b0c6b4afcd5bb0dd29c0e2288231ac9e6db8510094ce68ba6",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-libraryloader-l1-1-0.dll": {
+      "release_sha256": "7f39ba298b41e4963047341288cab36b6a241835ee11ba4ad70f44dacd40906c",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-libraryloader-l1-1-0.dll",
+          "sha256": "7f39ba298b41e4963047341288cab36b6a241835ee11ba4ad70f44dacd40906c",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-localization-l1-2-0.dll": {
+      "release_sha256": "6ee44dd0d8510dc024c9f7c79b1b9fa88c987b26b6beb6653ddd11751c34e5dc",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-localization-l1-2-0.dll",
+          "sha256": "6ee44dd0d8510dc024c9f7c79b1b9fa88c987b26b6beb6653ddd11751c34e5dc",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-memory-l1-1-0.dll": {
+      "release_sha256": "0512a35316ec9180437f86696a84c5c06a7e4e82e050055a656e5bf9fca206f9",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-memory-l1-1-0.dll",
+          "sha256": "0512a35316ec9180437f86696a84c5c06a7e4e82e050055a656e5bf9fca206f9",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-namedpipe-l1-1-0.dll": {
+      "release_sha256": "c05f1fffe3b5a2738ea54ce9485cca026fb9635f982626fba1e1dcc531897273",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-namedpipe-l1-1-0.dll",
+          "sha256": "c05f1fffe3b5a2738ea54ce9485cca026fb9635f982626fba1e1dcc531897273",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-processenvironment-l1-1-0.dll": {
+      "release_sha256": "c4eca98c3c67b6395d5b005b00ac1eb0318b86b23aa71035a44c2b1602befba9",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-processenvironment-l1-1-0.dll",
+          "sha256": "c4eca98c3c67b6395d5b005b00ac1eb0318b86b23aa71035a44c2b1602befba9",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-processthreads-l1-1-0.dll": {
+      "release_sha256": "5ccb89e93d67bc3288d4e84649c5346e66e15e3d7cd65d989daf3f4cb584be9a",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-processthreads-l1-1-0.dll",
+          "sha256": "5ccb89e93d67bc3288d4e84649c5346e66e15e3d7cd65d989daf3f4cb584be9a",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-processthreads-l1-1-1.dll": {
+      "release_sha256": "4ad565a8ba3ef0ea8ab87221ad11f83ee0bc844ce236607958406663b407333e",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-processthreads-l1-1-1.dll",
+          "sha256": "4ad565a8ba3ef0ea8ab87221ad11f83ee0bc844ce236607958406663b407333e",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-profile-l1-1-0.dll": {
+      "release_sha256": "7809160932f44e59b021699f5bc68799eb7293ee1fa926d6fcca3c3445302e61",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-profile-l1-1-0.dll",
+          "sha256": "7809160932f44e59b021699f5bc68799eb7293ee1fa926d6fcca3c3445302e61",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-rtlsupport-l1-1-0.dll": {
+      "release_sha256": "9dc1e91e71c7c054854bd1487cb4e6946d82c9f463430f1c4e8d1471005172b1",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-rtlsupport-l1-1-0.dll",
+          "sha256": "9dc1e91e71c7c054854bd1487cb4e6946d82c9f463430f1c4e8d1471005172b1",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-string-l1-1-0.dll": {
+      "release_sha256": "60fc31d2a0c634412f529dba76af3b9bf991352877c6dae528186d3935704cfd",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-string-l1-1-0.dll",
+          "sha256": "60fc31d2a0c634412f529dba76af3b9bf991352877c6dae528186d3935704cfd",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-synch-l1-1-0.dll": {
+      "release_sha256": "3a72b4f29f39a265d32ad12f0ce15dbf60129c840e10d84d427829ede45e78ad",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-synch-l1-1-0.dll",
+          "sha256": "3a72b4f29f39a265d32ad12f0ce15dbf60129c840e10d84d427829ede45e78ad",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-synch-l1-2-0.dll": {
+      "release_sha256": "efc1e4460984a73cf47a3def033af1c8f3b1dbc1a56cd27781d3aacf3e3330cb",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-synch-l1-2-0.dll",
+          "sha256": "efc1e4460984a73cf47a3def033af1c8f3b1dbc1a56cd27781d3aacf3e3330cb",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-sysinfo-l1-1-0.dll": {
+      "release_sha256": "b203d862ddef1dd62bf623fc866c7f7a9c317c1c2ae30d1f52cb41f955b5698e",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-sysinfo-l1-1-0.dll",
+          "sha256": "b203d862ddef1dd62bf623fc866c7f7a9c317c1c2ae30d1f52cb41f955b5698e",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-sysinfo-l1-2-0.dll": {
+      "release_sha256": "2703635d835396afd0f138d7c73751afe7e33a24f4225d08c1690b0a371932c0",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-sysinfo-l1-2-0.dll",
+          "sha256": "2703635d835396afd0f138d7c73751afe7e33a24f4225d08c1690b0a371932c0",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-timezone-l1-1-0.dll": {
+      "release_sha256": "33f4fddc181066fce06b2227bded813f95e94ed1f3d785e982c6b6b56c510c57",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-timezone-l1-1-0.dll",
+          "sha256": "33f4fddc181066fce06b2227bded813f95e94ed1f3d785e982c6b6b56c510c57",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-core-util-l1-1-0.dll": {
+      "release_sha256": "6eda016742a6171205a387a14b3c0b331841567740376f56768f8c151724207d",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-core-util-l1-1-0.dll",
+          "sha256": "6eda016742a6171205a387a14b3c0b331841567740376f56768f8c151724207d",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-conio-l1-1-0.dll": {
+      "release_sha256": "b762061b688aae679afe788904d2c9970f74a7dac98f3b42463d08f25e483d3f",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-conio-l1-1-0.dll",
+          "sha256": "b762061b688aae679afe788904d2c9970f74a7dac98f3b42463d08f25e483d3f",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-convert-l1-1-0.dll": {
+      "release_sha256": "ebb2ae5535a64f65daeab8235585114fc9dd2cf1a49f5852d446250b998b6ae4",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-convert-l1-1-0.dll",
+          "sha256": "ebb2ae5535a64f65daeab8235585114fc9dd2cf1a49f5852d446250b998b6ae4",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-environment-l1-1-0.dll": {
+      "release_sha256": "17d63275d00bdd8670422b95bd264c532998e0a1b041079e54fce4b6b7a55819",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-environment-l1-1-0.dll",
+          "sha256": "17d63275d00bdd8670422b95bd264c532998e0a1b041079e54fce4b6b7a55819",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-filesystem-l1-1-0.dll": {
+      "release_sha256": "9a9e2a65a281644e368d0f272b95ba5f6b445d1c35910d06056c5ebeb77402db",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-filesystem-l1-1-0.dll",
+          "sha256": "9a9e2a65a281644e368d0f272b95ba5f6b445d1c35910d06056c5ebeb77402db",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-heap-l1-1-0.dll": {
+      "release_sha256": "bab9ac3ec83e380ae51e4295ef3bf2c738627812d3a49d1e713661abbc8dc57a",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-heap-l1-1-0.dll",
+          "sha256": "bab9ac3ec83e380ae51e4295ef3bf2c738627812d3a49d1e713661abbc8dc57a",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-locale-l1-1-0.dll": {
+      "release_sha256": "bd14c67ea28e21d6257ad780a37122c9b5773f69e693f5db6bffaee4d839526e",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-locale-l1-1-0.dll",
+          "sha256": "bd14c67ea28e21d6257ad780a37122c9b5773f69e693f5db6bffaee4d839526e",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-math-l1-1-0.dll": {
+      "release_sha256": "606d66d82db562ea7979179d06486a0f94d079941d26b80a1e2c49d29959df6f",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-math-l1-1-0.dll",
+          "sha256": "606d66d82db562ea7979179d06486a0f94d079941d26b80a1e2c49d29959df6f",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-private-l1-1-0.dll": {
+      "release_sha256": "1bc82bed6143d2bf1b6b08a7809f4a5e29317d6fddd338a7da3c0223522e4bbf",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-private-l1-1-0.dll",
+          "sha256": "1bc82bed6143d2bf1b6b08a7809f4a5e29317d6fddd338a7da3c0223522e4bbf",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-process-l1-1-0.dll": {
+      "release_sha256": "f6156b1020380ec4f0e48577ebedaaef5fb1ab1f337d8b4e72e6a33a7567a9cc",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-process-l1-1-0.dll",
+          "sha256": "f6156b1020380ec4f0e48577ebedaaef5fb1ab1f337d8b4e72e6a33a7567a9cc",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-runtime-l1-1-0.dll": {
+      "release_sha256": "c5902934d026d7e15fbe9917d474f3322846a41a25e66f4b2b1f758801879f4b",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-runtime-l1-1-0.dll",
+          "sha256": "c5902934d026d7e15fbe9917d474f3322846a41a25e66f4b2b1f758801879f4b",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-stdio-l1-1-0.dll": {
+      "release_sha256": "a9c5a153d8c0286f9b41a2b1c65854ad9e6471b8755b7de87bae4470e60bcab6",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-stdio-l1-1-0.dll",
+          "sha256": "a9c5a153d8c0286f9b41a2b1c65854ad9e6471b8755b7de87bae4470e60bcab6",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-string-l1-1-0.dll": {
+      "release_sha256": "25b8f83a7767211b11132775a0e27a45aa4ec8ab4e6572599f9c172ae3606b40",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-string-l1-1-0.dll",
+          "sha256": "25b8f83a7767211b11132775a0e27a45aa4ec8ab4e6572599f9c172ae3606b40",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-time-l1-1-0.dll": {
+      "release_sha256": "7c7f6393f06de11750adb09cc5698ae55cd9fb27b2e51e207286feb1b5b2b156",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-time-l1-1-0.dll",
+          "sha256": "7c7f6393f06de11750adb09cc5698ae55cd9fb27b2e51e207286feb1b5b2b156",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "api-ms-win-crt-utility-l1-1-0.dll": {
+      "release_sha256": "d8ba5f17b9ffcbf3aeaf3fa1da226832d2fa90f81acce0cd669464e76ce434ac",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/api-ms-win-crt-utility-l1-1-0.dll",
+          "sha256": "d8ba5f17b9ffcbf3aeaf3fa1da226832d2fa90f81acce0cd669464e76ce434ac",
+          "package_signature_verified": true
+        }
+      ]
+    },
+    "ucrtbase.dll": {
+      "release_sha256": "2e5fb14b7bf8540278f3614a12f0226e56a7cc9e64b81cbd976c6fcf2f71cbfb",
+      "exact_matches": [
+        {
+          "package": "microsoft.windows.sdk.cpp",
+          "member": "c/Redist/10.0.26100.0/ucrt/DLLs/x64/ucrtbase.dll",
+          "sha256": "2e5fb14b7bf8540278f3614a12f0226e56a7cc9e64b81cbd976c6fcf2f71cbfb",
+          "package_signature_verified": true
+        }
+      ]
+    }
+  },
+  "scope": "Exact file comparison against official archived Microsoft SDK NuGet packages only, not installation, redistribution permission or legal certification. No package binaries retained."
+}

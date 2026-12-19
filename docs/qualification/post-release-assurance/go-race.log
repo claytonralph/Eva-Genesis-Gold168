@@ -1,0 +1,6 @@
+=== RUN   TestRoundTrip
+--- PASS: TestRoundTrip (0.62s)
+=== RUN   TestOptionLikePaths
+--- PASS: TestOptionLikePaths (0.41s)
+PASS
+ok  	github.com/claytonralph/Eva-Genesis-Gold168/sdk/go	2.040s

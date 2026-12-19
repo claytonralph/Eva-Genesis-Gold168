@@ -1,0 +1,2323 @@
+{
+  "platforms": {
+    "linux-x64": {
+      "archive_sha256": "6f8198d363193bcc2adf4c42e0954f75e44e7597fb45b787bfa009cc2068e398",
+      "asset": "GOLD168-1.0-Linux-x64-Portable.tar.gz",
+      "bundled_notice_hashes": {
+        "CPython/LICENSE.txt": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231",
+        "PyInstaller/pyinstaller-6.22.3.dist-info/licenses/COPYING.txt": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64",
+        "altgraph/altgraph-0.17.5.dist-info/LICENSE": "6c194d6db0c64d45535d10c95142b9b0cda7b7dcc7f1ddee302b3d536f3dbe46",
+        "cffi/cffi-2.1.1.dist-info/licenses/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63",
+        "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb",
+        "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+        "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE.BSD": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb",
+        "packaging/packaging-26.4.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "packaging/packaging-26.4.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "packaging/packaging-26.4.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+        "pycparser/pycparser-3.12.dist-info/licenses/LICENSE": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90",
+        "pyinstaller-hooks-contrib/pyinstaller_hooks_contrib-2026.11.dist-info/licenses/LICENSE": "91d0baaff00773038e72c0a1fc9d5d2d38706b7a2b9c04f34296608f931b9cd0",
+        "setuptools/setuptools-84.2.1.dist-info/licenses/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+        "setuptools/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE": "ade78d04982d69972d444a8e14a94f87a2334dd3855cc80348ea8e240aa0df2d",
+        "setuptools/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+        "setuptools/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE": "458502e12d97bbf64438606a20044aa85eb05fb0a8a807bb35dbec253fd1fc04",
+        "setuptools/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+        "setuptools/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE": "9755a18519666e5f0f4cae3daad3d7012bcae48a600b31237d75e9fe134e6683",
+        "setuptools/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d",
+        "setuptools/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+        "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+        "setuptools/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6",
+        "setuptools/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+        "setuptools/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+        "setuptools/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d"
+      },
+      "known_missing_in_bundle": [
+        "Tcl host notice; inspect bundled runtime and upstream source",
+        "Tk host notice; inspect bundled runtime and upstream source",
+        "CPython-linked OpenSSL and other bundled native component notice reconciliation"
+      ],
+      "native_files": {
+        "GOLD168/_internal/_cffi_backend.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_cffi_backend.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "7d1eff7fbb874ee72228fd426103da2b9eef528979156077bdec736d5b4f61a2",
+              "source": "CFFI_PYPI_WHEEL"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "7d1eff7fbb874ee72228fd426103da2b9eef528979156077bdec736d5b4f61a2"
+        },
+        "GOLD168/_internal/cryptography/hazmat/bindings/_rust.abi3.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_rust.abi3.so",
+              "sha256": "a4293d463889c7d16c69908e36d32a3ee2c983cfe76eb24ff207bdf9a1a3d424",
+              "source": "CRYPTOGRAPHY_PYPI_WHEEL"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "a4293d463889c7d16c69908e36d32a3ee2c983cfe76eb24ff207bdf9a1a3d424"
+        },
+        "GOLD168/_internal/libX11.so.6": {
+          "notice_evidence": "libx11-6_amd64.copyright.txt",
+          "sha256": "edd2ddf6e00a81c40b8645f7dbb6d6603c6a0a78d583bdbe7491d8a84de6e3b6",
+          "ubuntu_package": "libx11-6:amd64",
+          "ubuntu_version": "2:1.8.7-1ubuntu0.1"
+        },
+        "GOLD168/_internal/libXau.so.6": {
+          "notice_evidence": "libxau6_amd64.copyright.txt",
+          "sha256": "8040da3f8516c1acfe39f04ff022480cdb273705ba5e7a4ca70bbdb1527cd67a",
+          "ubuntu_package": "libxau6:amd64",
+          "ubuntu_version": "1:1.0.9-1build6"
+        },
+        "GOLD168/_internal/libXdmcp.so.6": {
+          "notice_evidence": "libxdmcp6_amd64.copyright.txt",
+          "sha256": "667d97d6da16016400ab10de9f83ef4ab209ceb6adf68ff9650225ec13e723b0",
+          "ubuntu_package": "libxdmcp6:amd64",
+          "ubuntu_version": "1:1.1.3-0ubuntu6"
+        },
+        "GOLD168/_internal/libXext.so.6": {
+          "notice_evidence": "libxext6_amd64.copyright.txt",
+          "sha256": "2907e6a996465de5b32a0dd10534d4416b87f1dee5670aaa7b19301a1fc93f44",
+          "ubuntu_package": "libxext6:amd64",
+          "ubuntu_version": "2:1.3.4-1build2"
+        },
+        "GOLD168/_internal/libXft.so.2": {
+          "notice_evidence": "libxft2_amd64.copyright.txt",
+          "sha256": "368eee2879589cb6716f03ba23dee35b97faa0a4102c715776c7224bef8e3164",
+          "ubuntu_package": "libxft2:amd64",
+          "ubuntu_version": "2.3.6-1build1"
+        },
+        "GOLD168/_internal/libXrender.so.1": {
+          "notice_evidence": "libxrender1_amd64.copyright.txt",
+          "sha256": "5cabe611491af463891e31f1fe339aa9d596ab67a742ad43fcc9b4badb202af8",
+          "ubuntu_package": "libxrender1:amd64",
+          "ubuntu_version": "1:0.9.10-1.1ubuntu0.1"
+        },
+        "GOLD168/_internal/libXss.so.1": {
+          "notice_evidence": "libxss1_amd64.copyright.txt",
+          "sha256": "1e165bf4777952eb9bb34c93f12e4fbd5de082a7f88a3c39fcd05e87dd8ddb07",
+          "ubuntu_package": "libxss1:amd64",
+          "ubuntu_version": "1:1.2.3-1build3"
+        },
+        "GOLD168/_internal/libbrotlicommon.so.1": {
+          "notice_evidence": "libbrotli1_amd64.copyright.txt",
+          "sha256": "f8cd338ec62f719333abd5cba29a6e0bdb4597dfdffed000ffb868b47e02f2e9",
+          "ubuntu_package": "libbrotli1:amd64",
+          "ubuntu_version": "1.1.0-2ubuntu0.1"
+        },
+        "GOLD168/_internal/libbrotlidec.so.1": {
+          "notice_evidence": "libbrotli1_amd64.copyright.txt",
+          "sha256": "d5060475e7259904af3600d01e809710305b296441815bcaa540119a66530a70",
+          "ubuntu_package": "libbrotli1:amd64",
+          "ubuntu_version": "1.1.0-2ubuntu0.1"
+        },
+        "GOLD168/_internal/libbsd.so.0": {
+          "notice_evidence": "libbsd0_amd64.copyright.txt",
+          "sha256": "e86cd4f0019f42c2ba5e60602e0edc8694d2948377d98c3654d0f6bddb5254bb",
+          "ubuntu_package": "libbsd0:amd64",
+          "ubuntu_version": "0.12.1-1build1.1"
+        },
+        "GOLD168/_internal/libbz2.so.1.0": {
+          "notice_evidence": "libbz2-1.0_amd64.copyright.txt",
+          "sha256": "cc08c9f50a8009ffd6391e0116a100369b11ca9238fa52392c019e6645b122a1",
+          "ubuntu_package": "libbz2-1.0:amd64",
+          "ubuntu_version": "1.0.8-5.1ubuntu0.1"
+        },
+        "GOLD168/_internal/libcrypto.so.3": {
+          "notice_evidence": "libssl3t64_amd64.copyright.txt",
+          "sha256": "6866ed711dab8927e1bf82bf1cd30e828bdfc34f3cc1e83b1c9eb01ce6c37d9a",
+          "ubuntu_package": "libssl3t64:amd64",
+          "ubuntu_version": "3.0.13-0ubuntu3.16"
+        },
+        "GOLD168/_internal/libexpat.so.1": {
+          "notice_evidence": "libexpat1_amd64.copyright.txt",
+          "sha256": "072ae554df205fdea5da6491ad04d431253b6c311610a039a9293e8c3c50f717",
+          "ubuntu_package": "libexpat1:amd64",
+          "ubuntu_version": "2.6.1-2ubuntu0.7"
+        },
+        "GOLD168/_internal/libffi.so.8": {
+          "notice_evidence": "libffi8_amd64.copyright.txt",
+          "sha256": "00f593fe192f2851b8ce23b25cec2488d769beb5a8f63e8c9e563071e1075153",
+          "ubuntu_package": "libffi8:amd64",
+          "ubuntu_version": "3.4.6-1build1"
+        },
+        "GOLD168/_internal/libfontconfig.so.1": {
+          "notice_evidence": "libfontconfig1_amd64.copyright.txt",
+          "sha256": "a94b4059b27766f563894c8f7e61762b6f6b2e25c59ef36b730164d4b75c6c98",
+          "ubuntu_package": "libfontconfig1:amd64",
+          "ubuntu_version": "2.15.0-1.1ubuntu2"
+        },
+        "GOLD168/_internal/libfreetype.so.6": {
+          "notice_evidence": "libfreetype6_amd64.copyright.txt",
+          "sha256": "992dac80abe3a3854f3eb2668da4207c029664ceca5f122ddb46e2a8169e9499",
+          "ubuntu_package": "libfreetype6:amd64",
+          "ubuntu_version": "2.13.2+dfsg-1ubuntu0.2"
+        },
+        "GOLD168/_internal/libgcc_s.so.1": {
+          "notice_evidence": "libgcc-s1_amd64.copyright.txt",
+          "sha256": "d93224d2b0dab4247598be683adca02f5cf00586f99c187579cd7e92058fb7cb",
+          "ubuntu_package": "libgcc-s1:amd64",
+          "ubuntu_version": "14.2.0-4ubuntu2~24.04.1"
+        },
+        "GOLD168/_internal/liblzma.so.5": {
+          "notice_evidence": "liblzma5_amd64.copyright.txt",
+          "sha256": "26b37d25f7ca2a2d348de8ecabacda12e921cd933b21fa069a179760db77219d",
+          "ubuntu_package": "liblzma5:amd64",
+          "ubuntu_version": "5.6.1+really5.4.5-1ubuntu0.4"
+        },
+        "GOLD168/_internal/libmd.so.0": {
+          "notice_evidence": "libmd0_amd64.copyright.txt",
+          "sha256": "423e18586b6ea740f4465afd64f7a9a4cb7264ed979c8e7256f9085af5345fef",
+          "ubuntu_package": "libmd0:amd64",
+          "ubuntu_version": "1.1.0-2build1.1"
+        },
+        "GOLD168/_internal/libpng16.so.16": {
+          "notice_evidence": "libpng16-16t64_amd64.copyright.txt",
+          "sha256": "89c0c6569a8c00480d451401ad4c0a74942e62dc57f229a970592fdc5adb29e8",
+          "ubuntu_package": "libpng16-16t64:amd64",
+          "ubuntu_version": "1.6.43-5ubuntu0.7"
+        },
+        "GOLD168/_internal/libpython3.14.so.1.0": {
+          "prior_exact_source_matches": [
+            {
+              "name": "libpython3.14.so.1.0",
+              "sha256": "5031f41599dd6597e878d132aeaa5f6bbbe3fea993adf8eec1025a1d94174c86",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "5031f41599dd6597e878d132aeaa5f6bbbe3fea993adf8eec1025a1d94174c86"
+        },
+        "GOLD168/_internal/libssl.so.3": {
+          "notice_evidence": "libssl3t64_amd64.copyright.txt",
+          "sha256": "a40e7b67489bbd257e432c700ff8f6a1ad796425b5eccecdc2930127fdd86624",
+          "ubuntu_package": "libssl3t64:amd64",
+          "ubuntu_version": "3.0.13-0ubuntu3.16"
+        },
+        "GOLD168/_internal/libtcl8.6.so": {
+          "notice_evidence": "libtcl8.6_amd64.copyright.txt",
+          "sha256": "2d072235d4a518cb02fd8c6a2dd052119545a9a4406cb69e8cdeef156571dec2",
+          "ubuntu_package": "libtcl8.6:amd64",
+          "ubuntu_version": "8.6.14+dfsg-1build1"
+        },
+        "GOLD168/_internal/libtk8.6.so": {
+          "notice_evidence": "libtk8.6_amd64.copyright.txt",
+          "sha256": "1f2c8a80fc92fb02ead07853e397d247f3b9316b58f78782e4e5d9ac8e9fe728",
+          "ubuntu_package": "libtk8.6:amd64",
+          "ubuntu_version": "8.6.14-1build1"
+        },
+        "GOLD168/_internal/libz.so.1": {
+          "notice_evidence": "zlib1g_amd64.copyright.txt",
+          "sha256": "f61677c7bdb7c2aa2a243ea781bfd16afcb361cede7b4ef76127a9d8eb9a5242",
+          "ubuntu_package": "zlib1g:amd64",
+          "ubuntu_version": "1:1.3.dfsg-3.1ubuntu2.3"
+        },
+        "GOLD168/_internal/libzstd.so.1": {
+          "notice_evidence": "libzstd1_amd64.copyright.txt",
+          "sha256": "0a2128bc10841fb29e76d08d945864dfb0b6a66da5df6df5d8299197439e54bb",
+          "ubuntu_package": "libzstd1:amd64",
+          "ubuntu_version": "1.5.5+dfsg2-2build1.1"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_bisect.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_bisect.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "3ff8158aa036fd28320b12e14436c0e58fd783f0c8352a713eccdcea4a44f7ff",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "3ff8158aa036fd28320b12e14436c0e58fd783f0c8352a713eccdcea4a44f7ff"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_blake2.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_blake2.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "019457403de0c2773042f847c1068bc31ddd892554322d6368f4ce71d8ccce0c",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "019457403de0c2773042f847c1068bc31ddd892554322d6368f4ce71d8ccce0c"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_bz2.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_bz2.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "ea94c4fd7e252acc852dc8642a380c07f4bf1079cef406d76fd29d9d8912f663",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "ea94c4fd7e252acc852dc8642a380c07f4bf1079cef406d76fd29d9d8912f663"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_codecs_cn.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_codecs_cn.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "065075efff43852471f0b7066aa332d5c3cc2e0c169d047d4a1b87ba1856d8b0",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "065075efff43852471f0b7066aa332d5c3cc2e0c169d047d4a1b87ba1856d8b0"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_codecs_hk.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_codecs_hk.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "aa6c66fc980a837f9eda3f5be4cb098eadccedf67444e5975e75f3823964052d",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "aa6c66fc980a837f9eda3f5be4cb098eadccedf67444e5975e75f3823964052d"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_codecs_iso2022.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_codecs_iso2022.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "abbdbe000b9798889a6781c92e69f4e2375663c6cdf1d8f0ba65d3958a979076",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "abbdbe000b9798889a6781c92e69f4e2375663c6cdf1d8f0ba65d3958a979076"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_codecs_jp.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_codecs_jp.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "01259200c1b97d994d3bfebd69e63cea7fcf72a6977f8d551d54db029dedc40b",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "01259200c1b97d994d3bfebd69e63cea7fcf72a6977f8d551d54db029dedc40b"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_codecs_kr.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_codecs_kr.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "eed22e52f073c6bab0fd4cad0dfa0f38659d827f1e396bba98eb88c15f4dd863",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "eed22e52f073c6bab0fd4cad0dfa0f38659d827f1e396bba98eb88c15f4dd863"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_codecs_tw.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_codecs_tw.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "7a59350b375f19988746755f6e79a0b77c79f1f9ca73a5b6ceaa4b5a44f1bcf1",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "7a59350b375f19988746755f6e79a0b77c79f1f9ca73a5b6ceaa4b5a44f1bcf1"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_csv.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_csv.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "d493a3958393636544470dbfed1550077d8c13ce8ea134f35dd51bb7cc175c0d",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "d493a3958393636544470dbfed1550077d8c13ce8ea134f35dd51bb7cc175c0d"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_ctypes.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_ctypes.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "2173cb23e5dfe99d611480eb7bd284db9f563ed58da338d38cba2051744f28e0",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "2173cb23e5dfe99d611480eb7bd284db9f563ed58da338d38cba2051744f28e0"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_decimal.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_decimal.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "65f6a7bd6287706f81b75ff8a47dae2bfa1fb5ee7cd98f7f400f953309b2e325",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "65f6a7bd6287706f81b75ff8a47dae2bfa1fb5ee7cd98f7f400f953309b2e325"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_hashlib.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_hashlib.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "87232784b880f9a5da514cf76026bea9cf789e4cf12e36f3d541d2c828f69706",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "87232784b880f9a5da514cf76026bea9cf789e4cf12e36f3d541d2c828f69706"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_heapq.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_heapq.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "010cdcec4a7de3d26cd34408435117977749654fa2ff684bb3bd4b9d136cc215",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "010cdcec4a7de3d26cd34408435117977749654fa2ff684bb3bd4b9d136cc215"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_json.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_json.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "73a919ecd458dc6f4c8f109bd61c71720eeb5f517e9769daf9cf40a6e29b453c",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "73a919ecd458dc6f4c8f109bd61c71720eeb5f517e9769daf9cf40a6e29b453c"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_lzma.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_lzma.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "d446895d720b1b0ba7f2aea789c17ae6c2e9dbbe19d3d7900bf9e52bac0f4267",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "d446895d720b1b0ba7f2aea789c17ae6c2e9dbbe19d3d7900bf9e52bac0f4267"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_md5.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_md5.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "6d88dc8cd503371266c144f0e6dd822db9ba8347a5fc3ac56ff1f562c67ddaf2",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "6d88dc8cd503371266c144f0e6dd822db9ba8347a5fc3ac56ff1f562c67ddaf2"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_multibytecodec.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_multibytecodec.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "034bfe234cc0183f386d4a520cc8a08a09812f9f752cca3de674d34063a61573",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "034bfe234cc0183f386d4a520cc8a08a09812f9f752cca3de674d34063a61573"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_pickle.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_pickle.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "ee825be33fa6d33908e10d9b2bd93494119116c5784ae711b9ee281df019af33",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "ee825be33fa6d33908e10d9b2bd93494119116c5784ae711b9ee281df019af33"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_posixsubprocess.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_posixsubprocess.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "3f38bb710b91ecde077c46e36c5ff940b3f943dbb73c834ec04c9e7e2cbd8b20",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "3f38bb710b91ecde077c46e36c5ff940b3f943dbb73c834ec04c9e7e2cbd8b20"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_queue.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_queue.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "343b8d604bc12c8f67f2130a26f98ac79ce04f5f380a9ecf47925a21f6f9342d",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "343b8d604bc12c8f67f2130a26f98ac79ce04f5f380a9ecf47925a21f6f9342d"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_random.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_random.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "ba48a58e515d59454be60a2f1077c36e7d6f34ab5dea36777867e209fd6c988a",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "ba48a58e515d59454be60a2f1077c36e7d6f34ab5dea36777867e209fd6c988a"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_sha1.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_sha1.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "522c57ea01754191da1445e855c83ef24c0bf7bfff76f83d96b64dd5ab7f7ffa",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "522c57ea01754191da1445e855c83ef24c0bf7bfff76f83d96b64dd5ab7f7ffa"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_sha2.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_sha2.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "7b0a6a62d2a1762a784bd50635845c63ae72d5390634ea7f977c779967a98609",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "7b0a6a62d2a1762a784bd50635845c63ae72d5390634ea7f977c779967a98609"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_sha3.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_sha3.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "bd5249cc867985b174749ca1045d01b5af8502840225e082992c05959a41a382",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "bd5249cc867985b174749ca1045d01b5af8502840225e082992c05959a41a382"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_socket.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_socket.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "7a18af8894cb3aef61c2d0d4f9dee75c855b58a3ac47937320203da4603b80c9",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "7a18af8894cb3aef61c2d0d4f9dee75c855b58a3ac47937320203da4603b80c9"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_ssl.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "f315952997f489a12a6e75fe0eb4db565c9b0a845c97480b7b8d65b5c52b4eaa",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "f315952997f489a12a6e75fe0eb4db565c9b0a845c97480b7b8d65b5c52b4eaa"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_statistics.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_statistics.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "098cd38e4b14d4e2d0fae2fb755d3f8b9bb0b70f7778a5247ad771b2f74eee73",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "098cd38e4b14d4e2d0fae2fb755d3f8b9bb0b70f7778a5247ad771b2f74eee73"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_struct.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_struct.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "60b68fad91c2d0fba15057de06a3d268c9ebb3445eabfa038548d6351bdb6aef",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "60b68fad91c2d0fba15057de06a3d268c9ebb3445eabfa038548d6351bdb6aef"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_tkinter.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_tkinter.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "36100f2df776ac88d29ff8c21f46092544b12a7e1c210cace426388a5457d668",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "36100f2df776ac88d29ff8c21f46092544b12a7e1c210cace426388a5457d668"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_zstd.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_zstd.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "719278e3cc406f8a196911f704432ad5c9483e88862226335314b56ada94bdda",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "719278e3cc406f8a196911f704432ad5c9483e88862226335314b56ada94bdda"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/array.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "array.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "d8868767ba72b7fe9e3038e4ea7252e5f2c978e20b29e67c38b9726ec7d66957",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "d8868767ba72b7fe9e3038e4ea7252e5f2c978e20b29e67c38b9726ec7d66957"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/binascii.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "binascii.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "4e11c8250bc914eed0a28d442c9d99bd8b3770301fea57fefc7d32e1ce620c3c",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "4e11c8250bc914eed0a28d442c9d99bd8b3770301fea57fefc7d32e1ce620c3c"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/fcntl.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "fcntl.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "5efe004fb5795edef95961b6fbe70bdee8930a2db436dc59bb5a83ec829d6cb3",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "5efe004fb5795edef95961b6fbe70bdee8930a2db436dc59bb5a83ec829d6cb3"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/grp.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "grp.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "c3ed11a7b497122f4882d65fe7faf5aff68d788c790792bee9173f57002cead1",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "c3ed11a7b497122f4882d65fe7faf5aff68d788c790792bee9173f57002cead1"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/math.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "math.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "b3846794b25d451e885b7fc7406e8acee9020468fc61692b310c92a438c30212",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "b3846794b25d451e885b7fc7406e8acee9020468fc61692b310c92a438c30212"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/resource.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "resource.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "9c9b0efb9155c13880292c2a3f39ff9b637053f9d1d2c6eff144293bc8ec6a25",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "9c9b0efb9155c13880292c2a3f39ff9b637053f9d1d2c6eff144293bc8ec6a25"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/select.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "select.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "84129422705661f82a623ac2919295a29d0fe6ea99fa0b9a3c36e3e47e0f486a",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "84129422705661f82a623ac2919295a29d0fe6ea99fa0b9a3c36e3e47e0f486a"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/unicodedata.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "unicodedata.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "02417f8ba4152eb2c4d57763bbc3cc931fa5d863eae5ed50e269a8ab34a2bbf9",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "02417f8ba4152eb2c4d57763bbc3cc931fa5d863eae5ed50e269a8ab34a2bbf9"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/zlib.cpython-314-x86_64-linux-gnu.so": {
+          "prior_exact_source_matches": [
+            {
+              "name": "zlib.cpython-314-x86_64-linux-gnu.so",
+              "sha256": "5ca936ac55745df331900f4282df69b24856d7749a8c4bb2c0d23aeb131c2c8f",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "5ca936ac55745df331900f4282df69b24856d7749a8c4bb2c0d23aeb131c2c8f"
+        }
+      },
+      "native_files_verified": 68,
+      "notice_count": 27,
+      "notice_inventory_sha256": "bf24310f36c121bb0024600f241dfd04c927db9c5338a2ad5b55d519751120b4",
+      "recorded_python_distributions": {
+        "PyInstaller": {
+          "licence": "GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)",
+          "notices": [
+            "pyinstaller-6.22.3.dist-info/licenses/COPYING.txt"
+          ],
+          "version": "6.22.3"
+        },
+        "altgraph": {
+          "licence": "MIT",
+          "notices": [
+            "altgraph-0.17.5.dist-info/LICENSE"
+          ],
+          "version": "0.17.5"
+        },
+        "cffi": {
+          "licence": "MIT-0",
+          "notices": [
+            "cffi-2.1.1.dist-info/licenses/LICENSE"
+          ],
+          "version": "2.1.1"
+        },
+        "cryptography": {
+          "licence": "Apache-2.0 OR BSD-3-Clause",
+          "notices": [
+            "cryptography-51.0.1.dist-info/licenses/LICENSE",
+            "cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE",
+            "cryptography-51.0.1.dist-info/licenses/LICENSE.BSD"
+          ],
+          "version": "51.0.1"
+        },
+        "packaging": {
+          "licence": "Apache-2.0 OR BSD-2-Clause",
+          "notices": [
+            "packaging-26.4.dist-info/licenses/LICENSE",
+            "packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+            "packaging-26.4.dist-info/licenses/LICENSE.BSD"
+          ],
+          "version": "26.4"
+        },
+        "pycparser": {
+          "licence": "BSD-3-Clause",
+          "notices": [
+            "pycparser-3.12.dist-info/licenses/LICENSE"
+          ],
+          "version": "3.12"
+        },
+        "pyinstaller-hooks-contrib": {
+          "licence": null,
+          "notices": [
+            "pyinstaller_hooks_contrib-2026.11.dist-info/licenses/LICENSE"
+          ],
+          "version": "2026.11"
+        },
+        "setuptools": {
+          "licence": "MIT",
+          "notices": [
+            "setuptools-84.2.1.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+            "setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+            "setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE",
+            "setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+            "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD",
+            "setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
+            "setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE"
+          ],
+          "version": "84.2.1"
+        }
+      },
+      "runtime": {
+        "cryptography_openssl": "OpenSSL 4.1.1 1 Dec 2026",
+        "python": "3.14.11 (main, Dec  9 2026, 00:29:14) [GCC 13.3.0]",
+        "stdlib_openssl": "OpenSSL 3.0.13 30 Jan 2024",
+        "tk": "8.6"
+      },
+      "scope": "Actual archived hashes; historical source matches and supplemental notices cross-checked. Not legal approval, complete component identification or a change to the original archive.",
+      "supplemental_linux_notices": [
+        {
+          "file": "_internal/libX11.so.6",
+          "notice": "libx11-6_amd64.copyright.txt",
+          "notice_sha256": "0b380a7fd5b2228f26e9585e56f14812efd3350f3df307507d2bc055dfd8de3e",
+          "package": "libx11-6:amd64",
+          "source_package": "libx11",
+          "source_version": "2:1.8.7-1ubuntu0.1",
+          "version": "2:1.8.7-1ubuntu0.1"
+        },
+        {
+          "file": "_internal/libXau.so.6",
+          "notice": "libxau6_amd64.copyright.txt",
+          "notice_sha256": "118dd263a7b91c8f21c489f949bf13281dff9e766deea92b829dac4dce66601a",
+          "package": "libxau6:amd64",
+          "source_package": "libxau",
+          "source_version": "1:1.0.9-1build6",
+          "version": "1:1.0.9-1build6"
+        },
+        {
+          "file": "_internal/libXdmcp.so.6",
+          "notice": "libxdmcp6_amd64.copyright.txt",
+          "notice_sha256": "1bcbb50f8603fe8b86d330bfa460b772ea04fbd3c70e4499f0768b5340b9fd6e",
+          "package": "libxdmcp6:amd64",
+          "source_package": "libxdmcp",
+          "source_version": "1:1.1.3-0ubuntu6",
+          "version": "1:1.1.3-0ubuntu6"
+        },
+        {
+          "file": "_internal/libXext.so.6",
+          "notice": "libxext6_amd64.copyright.txt",
+          "notice_sha256": "bc57e445ca1d9fe082c8d54189dd411ff26caa8552c9c63d44ea06a982f32124",
+          "package": "libxext6:amd64",
+          "source_package": "libxext",
+          "source_version": "2:1.3.4-1build2",
+          "version": "2:1.3.4-1build2"
+        },
+        {
+          "file": "_internal/libXft.so.2",
+          "notice": "libxft2_amd64.copyright.txt",
+          "notice_sha256": "5960983c962c864d7d73eae6bb9b3b06c1940a23fc6d22ce10ef0f0cde8fd48d",
+          "package": "libxft2:amd64",
+          "source_package": "xft",
+          "source_version": "2.3.6-1build1",
+          "version": "2.3.6-1build1"
+        },
+        {
+          "file": "_internal/libXrender.so.1",
+          "notice": "libxrender1_amd64.copyright.txt",
+          "notice_sha256": "ed2a78123a5076b4f11da38cb1ffb85b5cb9fdc26b5746c517b1d7e7a9029704",
+          "package": "libxrender1:amd64",
+          "source_package": "libxrender",
+          "source_version": "1:0.9.10-1.1ubuntu0.1",
+          "version": "1:0.9.10-1.1ubuntu0.1"
+        },
+        {
+          "file": "_internal/libXss.so.1",
+          "notice": "libxss1_amd64.copyright.txt",
+          "notice_sha256": "3ebbe713ac6980aefc18dcf407c94f51bbf02852463294bbb6dc1ee1f9fad9c3",
+          "package": "libxss1:amd64",
+          "source_package": "libxss",
+          "source_version": "1:1.2.3-1build3",
+          "version": "1:1.2.3-1build3"
+        },
+        {
+          "file": "_internal/libbrotlicommon.so.1",
+          "notice": "libbrotli1_amd64.copyright.txt",
+          "notice_sha256": "24a64e5bb83d0960d1835696a1e23c0896ad6055b0ca47c66ab0eb9a766324b1",
+          "package": "libbrotli1:amd64",
+          "source_package": "brotli",
+          "source_version": "1.1.0-2ubuntu0.1",
+          "version": "1.1.0-2ubuntu0.1"
+        },
+        {
+          "file": "_internal/libbrotlidec.so.1",
+          "notice": "libbrotli1_amd64.copyright.txt",
+          "notice_sha256": "24a64e5bb83d0960d1835696a1e23c0896ad6055b0ca47c66ab0eb9a766324b1",
+          "package": "libbrotli1:amd64",
+          "source_package": "brotli",
+          "source_version": "1.1.0-2ubuntu0.1",
+          "version": "1.1.0-2ubuntu0.1"
+        },
+        {
+          "file": "_internal/libbsd.so.0",
+          "notice": "libbsd0_amd64.copyright.txt",
+          "notice_sha256": "978426553ab7b9cfb4503d98e578a77b8c3142c099100aa9791fd21be5a95f97",
+          "package": "libbsd0:amd64",
+          "source_package": "libbsd",
+          "source_version": "0.12.1-1build1.1",
+          "version": "0.12.1-1build1.1"
+        },
+        {
+          "file": "_internal/libbz2.so.1.0",
+          "notice": "libbz2-1.0_amd64.copyright.txt",
+          "notice_sha256": "832ed535ff3c3d025a8d2348eb1b697b89addcf2eaadbc17650262040b9145e2",
+          "package": "libbz2-1.0:amd64",
+          "source_package": "bzip2",
+          "source_version": "1.0.8-5.1ubuntu0.1",
+          "version": "1.0.8-5.1ubuntu0.1"
+        },
+        {
+          "file": "_internal/libcrypto.so.3",
+          "notice": "libssl3t64_amd64.copyright.txt",
+          "notice_sha256": "6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35",
+          "package": "libssl3t64:amd64",
+          "source_package": "openssl",
+          "source_version": "3.0.13-0ubuntu3.16",
+          "version": "3.0.13-0ubuntu3.16"
+        },
+        {
+          "file": "_internal/libexpat.so.1",
+          "notice": "libexpat1_amd64.copyright.txt",
+          "notice_sha256": "60919fe1a156395ff14511bb6ff79756c50ade2fff59ac60c9bae1d8a7fe6292",
+          "package": "libexpat1:amd64",
+          "source_package": "expat",
+          "source_version": "2.6.1-2ubuntu0.7",
+          "version": "2.6.1-2ubuntu0.7"
+        },
+        {
+          "file": "_internal/libffi.so.8",
+          "notice": "libffi8_amd64.copyright.txt",
+          "notice_sha256": "737ff68f0eb104d3b0d96b291c3a8f40a775a3ec2b53f9b2e4bcfe3188bde118",
+          "package": "libffi8:amd64",
+          "source_package": "libffi",
+          "source_version": "3.4.6-1build1",
+          "version": "3.4.6-1build1"
+        },
+        {
+          "file": "_internal/libfontconfig.so.1",
+          "notice": "libfontconfig1_amd64.copyright.txt",
+          "notice_sha256": "b215a61cdd3e62b5b17cc28b1852c78acb3dd38be0fb30706f7efc050dba91db",
+          "package": "libfontconfig1:amd64",
+          "source_package": "fontconfig",
+          "source_version": "2.15.0-1.1ubuntu2",
+          "version": "2.15.0-1.1ubuntu2"
+        },
+        {
+          "file": "_internal/libfreetype.so.6",
+          "notice": "libfreetype6_amd64.copyright.txt",
+          "notice_sha256": "ce6d766883ea111e7f47acc09e9d49be8827daa6a03f2c2707243a425d41f0e9",
+          "package": "libfreetype6:amd64",
+          "source_package": "freetype",
+          "source_version": "2.13.2+dfsg-1ubuntu0.2",
+          "version": "2.13.2+dfsg-1ubuntu0.2"
+        },
+        {
+          "file": "_internal/libgcc_s.so.1",
+          "notice": "libgcc-s1_amd64.copyright.txt",
+          "notice_sha256": "20390f8a6f3b1e4d7cb45dd8652dabb259bbef688cbad839bcdb0b9ba7252f79",
+          "package": "libgcc-s1:amd64",
+          "source_package": "gcc-14",
+          "source_version": "14.2.0-4ubuntu2~24.04.1",
+          "version": "14.2.0-4ubuntu2~24.04.1"
+        },
+        {
+          "file": "_internal/liblzma.so.5",
+          "notice": "liblzma5_amd64.copyright.txt",
+          "notice_sha256": "a2dc8fac0f496e1c58aff67018cf0c6b88336316afa5642f9335b71642e28aa8",
+          "package": "liblzma5:amd64",
+          "source_package": "xz-utils",
+          "source_version": "5.6.1+really5.4.5-1ubuntu0.4",
+          "version": "5.6.1+really5.4.5-1ubuntu0.4"
+        },
+        {
+          "file": "_internal/libmd.so.0",
+          "notice": "libmd0_amd64.copyright.txt",
+          "notice_sha256": "4365ef6255ad553fce69dd4bc0e093472c5d0e41b8ea493a545cc926ce171aa6",
+          "package": "libmd0:amd64",
+          "source_package": "libmd",
+          "source_version": "1.1.0-2build1.1",
+          "version": "1.1.0-2build1.1"
+        },
+        {
+          "file": "_internal/libpng16.so.16",
+          "notice": "libpng16-16t64_amd64.copyright.txt",
+          "notice_sha256": "4620d402b97601a910946acccbbe2e15bdffac11615bf9046520990d3b00f2b9",
+          "package": "libpng16-16t64:amd64",
+          "source_package": "libpng1.6",
+          "source_version": "1.6.43-5ubuntu0.7",
+          "version": "1.6.43-5ubuntu0.7"
+        },
+        {
+          "file": "_internal/libssl.so.3",
+          "notice": "libssl3t64_amd64.copyright.txt",
+          "notice_sha256": "6a7da622fe0637a334d2a8fc470852d2ffb77d9a2b2f930f854e32a41ad6ef35",
+          "package": "libssl3t64:amd64",
+          "source_package": "openssl",
+          "source_version": "3.0.13-0ubuntu3.16",
+          "version": "3.0.13-0ubuntu3.16"
+        },
+        {
+          "file": "_internal/libtcl8.6.so",
+          "notice": "libtcl8.6_amd64.copyright.txt",
+          "notice_sha256": "e925aa8863f0c9eda3625ce2cb16c0d5017fca248c5bd6af97006df5d9c6199c",
+          "package": "libtcl8.6:amd64",
+          "source_package": "tcl8.6",
+          "source_version": "8.6.14+dfsg-1build1",
+          "version": "8.6.14+dfsg-1build1"
+        },
+        {
+          "file": "_internal/libtk8.6.so",
+          "notice": "libtk8.6_amd64.copyright.txt",
+          "notice_sha256": "55756939bc322e1ddb187794a0deb8bdf72349ecba34b429446782cd04ea4cef",
+          "package": "libtk8.6:amd64",
+          "source_package": "tk8.6",
+          "source_version": "8.6.14-1build1",
+          "version": "8.6.14-1build1"
+        },
+        {
+          "file": "_internal/libz.so.1",
+          "notice": "zlib1g_amd64.copyright.txt",
+          "notice_sha256": "9e5b96d63773a5d177ba264254390f792be07e41748ebd94730981c6cac31cc6",
+          "package": "zlib1g:amd64",
+          "source_package": "zlib",
+          "source_version": "1:1.3.dfsg-3.1ubuntu2.3",
+          "version": "1:1.3.dfsg-3.1ubuntu2.3"
+        },
+        {
+          "file": "_internal/libzstd.so.1",
+          "notice": "libzstd1_amd64.copyright.txt",
+          "notice_sha256": "35e85e8e9bbb71492c5f5dddf39ed65b68775a02ad8d710c25d097b497f06c49",
+          "package": "libzstd1:amd64",
+          "source_package": "libzstd",
+          "source_version": "1.5.5+dfsg2-2build1.1",
+          "version": "1.5.5+dfsg2-2build1.1"
+        }
+      ]
+    },
+    "macos-arm64": {
+      "archive_sha256": "5d52f3c47dae28101ecf83137392c779997eece0dabf6deb0a34fbf53ba4edca",
+      "asset": "GOLD168-1.0-macOS-arm64-Portable.tar.gz",
+      "bundled_notice_hashes": {
+        "CPython/LICENSE.txt": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231",
+        "PyInstaller/pyinstaller-6.22.3.dist-info/licenses/COPYING.txt": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64",
+        "Tcl/license.terms": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
+        "altgraph/altgraph-0.17.5.dist-info/LICENSE": "6c194d6db0c64d45535d10c95142b9b0cda7b7dcc7f1ddee302b3d536f3dbe46",
+        "cffi/cffi-2.1.1.dist-info/licenses/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63",
+        "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb",
+        "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+        "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE.BSD": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb",
+        "packaging/packaging-26.4.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "packaging/packaging-26.4.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "packaging/packaging-26.4.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+        "pycparser/pycparser-3.12.dist-info/licenses/LICENSE": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90",
+        "pyinstaller-hooks-contrib/pyinstaller_hooks_contrib-2026.11.dist-info/licenses/LICENSE": "91d0baaff00773038e72c0a1fc9d5d2d38706b7a2b9c04f34296608f931b9cd0",
+        "setuptools/setuptools-84.2.1.dist-info/licenses/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+        "setuptools/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE": "ade78d04982d69972d444a8e14a94f87a2334dd3855cc80348ea8e240aa0df2d",
+        "setuptools/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+        "setuptools/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE": "458502e12d97bbf64438606a20044aa85eb05fb0a8a807bb35dbec253fd1fc04",
+        "setuptools/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+        "setuptools/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE": "9755a18519666e5f0f4cae3daad3d7012bcae48a600b31237d75e9fe134e6683",
+        "setuptools/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d",
+        "setuptools/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+        "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+        "setuptools/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6",
+        "setuptools/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+        "setuptools/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+        "setuptools/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d"
+      },
+      "known_missing_in_bundle": [
+        "Tk host notice; inspect bundled runtime and upstream source",
+        "CPython-linked OpenSSL and other bundled native component notice reconciliation"
+      ],
+      "native_files": {
+        "GOLD168/_internal/Python.framework/Versions/3.14/Python": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "Python",
+              "sha256": "06be2ba38952689233f9ff6f51918fa238f349d813830a2f89099bfe93573b19",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "d35a9bb494c0a3092cac01ceb6e58610b4a7b6c324d1e25fa7554f13f5038f71"
+        },
+        "GOLD168/_internal/Tcl": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "Tcl",
+              "sha256": "0d69b9a2a997302ae73e89150978dc08e2ef50ca91f2fffec8dabc7ef22a3588",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "a9f84179fafaec3715a479a64b39efa6a68639192f8264e56c694a34824af8c8"
+        },
+        "GOLD168/_internal/Tk": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "Tk",
+              "sha256": "9b8b486307d7fae2d0b547a1bbb1ff74abe274dd82e86026dd1977df88410f7d",
+              "source": "CPYTHON_TOOLCHAIN"
+            },
+            {
+              "name": "Tk",
+              "sha256": "eeeb65b1c2c4a5dc71ae74bfbb89760bfd6cb9a0ac2159b6777dd182f7c8aded",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "744f5ed3e39de615c6862a3ab1c55e21ee9b331f4fa315cf0d02734685fc4e02"
+        },
+        "GOLD168/_internal/_cffi_backend.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_cffi_backend.cpython-314-darwin.so",
+              "sha256": "7a3ea590a8ba470a09d11267ca583fe7c3a08b15b2699578ef5e048041127684",
+              "source": "CFFI_PYPI_WHEEL"
+            }
+          ],
+          "sha256": "3b2b7d5389e23a98e0309c545903d8ea41da15cf50555990d26cadaa3cb9bab3"
+        },
+        "GOLD168/_internal/cryptography/hazmat/bindings/_rust.abi3.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_rust.abi3.so",
+              "sha256": "6d46b9ff26015da65d7433cb30bd0fd886ca24babd6cec147402f6f5eca31793",
+              "source": "CRYPTOGRAPHY_PYPI_WHEEL"
+            }
+          ],
+          "sha256": "f50a1e85edc50f7c25e0bcac078540f7860ab0f1d1af9e43d4a5da1fa7967cde"
+        },
+        "GOLD168/_internal/libcrypto.3.dylib": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "libcrypto.3.dylib",
+              "sha256": "f6451ea8292817cdb8187c4255691652ecb2531e5050ac87cc737b6f7e79f5e4",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "ce6157b5e34d380c44f6b89d36f1ee547464db0d3f65c8c4c60110fb370fcc08"
+        },
+        "GOLD168/_internal/libssl.3.dylib": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "libssl.3.dylib",
+              "sha256": "f58bb14dcc9ed8e25bd3f2c1118dc54e795f41f5d3d2f891928f54a7084718ee",
+              "source": "CPYTHON_TOOLCHAIN"
+            },
+            {
+              "name": "libssl.3.dylib",
+              "sha256": "e9d753c6562135a738be80cd8291b0b66aa328912a5dd5c433f8fa3a02f09961",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "bc94c90fc19592f48bdbbe38117a2c0865f55c896f1c0baded743c64407d627f"
+        },
+        "GOLD168/_internal/libzstd.1.dylib": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "libzstd.1.dylib",
+              "sha256": "bb54ac86fb1d61352582cdf37de197714c5b12c99b7fda1ce6e2160a656cc1f6",
+              "source": "CPYTHON_TOOLCHAIN"
+            },
+            {
+              "name": "libzstd.1.dylib",
+              "sha256": "f0b073a1af1be10cbf45fc4f2603524162c2fa9c5f92bf575dbdb31759867f96",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "18b660450f154c2bd5047bbc3c288711d0bc605350f4b3e30647e115f88b1975"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_bisect.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_bisect.cpython-314-darwin.so",
+              "sha256": "fa9a5861f3f24bfb5e080e91963c93de2cd5f4a7012cfc7d60c68992659e6951",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "a61297ce40659384a8a042ff98d174abb341972760a326dd61dbfc746fa91e9d"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_blake2.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_blake2.cpython-314-darwin.so",
+              "sha256": "7d7bfb812b6e92195b014673f6b2a579a93f17a1b4b4fc55d221e4d9ae3bb8d4",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "dfccd292e8afc1f4947f3e066fba57beddb11ddd97eb1987a49f823fb41e62de"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_bz2.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_bz2.cpython-314-darwin.so",
+              "sha256": "651f5a3f7ca36f08ee73b57793e27b90d03eea750466d7c1151f1cf142055c46",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "258958f3c4f921968277b28a6ed621f574140c668ae36fca8705d614993b3c65"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_codecs_cn.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_codecs_cn.cpython-314-darwin.so",
+              "sha256": "c57610dede66d05cb323d48b44d4c4fa4d5bf8debc41db4babc47b822d5e5037",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "4ffef05c74fe4fd2bbc2ccb0ec4e56595c67e82643251542486c16dc2e8b8948"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_codecs_hk.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_codecs_hk.cpython-314-darwin.so",
+              "sha256": "5897ab8a93bb50e16be00c8f135451e2d38438f6fa91db835d373596e65e97db",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "874d7afae4e77617c0b6bc72ad6884b7b19fea4d29c00f0574783da505de9ad7"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_codecs_iso2022.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_codecs_iso2022.cpython-314-darwin.so",
+              "sha256": "71e1a5939892f87c431e8b3b0a457dfa723ac77feecd6bc082533dd7b0cdbce9",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "a76b8780b897d92dfeba0959d808d04e8b80d6f6716f95ae5f1de39c900a16bb"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_codecs_jp.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_codecs_jp.cpython-314-darwin.so",
+              "sha256": "ba281c47a39f40fbc3e3a600093614b5f4aa15868dfdb8abba6e2aefe118baba",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "2adc8ec2ce49f5fbfb2d081ad2e419a0d2dc264d929faf4a866f94795d9ae47b"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_codecs_kr.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_codecs_kr.cpython-314-darwin.so",
+              "sha256": "80805d5e8d9e85690eb42bcbacea6d7263d5ed72310db731fe55aa2d62c9993e",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "410e25d92eb2051795e3ea7c2b113d98e001fcb05a11aff5230d60be8e25e4de"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_codecs_tw.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_codecs_tw.cpython-314-darwin.so",
+              "sha256": "d4ee344e888ed9ebd6eb2d4881ba9822341c3925d18eef43781ca8999e753ed2",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "8554e6b6d276bae500730e38dca7b44586de3e7b00bb718af49f5f0df49956ec"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_csv.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_csv.cpython-314-darwin.so",
+              "sha256": "78c39a8aa60c74b510e09861530712f006dfb95dd06fc11ce0547f323bb10518",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "001d6adb180c3ceb353fff4d4b9fbbcd7f3c25f9773b547b33a119255914e90f"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_ctypes.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_ctypes.cpython-314-darwin.so",
+              "sha256": "9f3bfba4b84f80786d96fca79cda05dc1ce1cc0e48eb904f8167d02263484b45",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "e791a74a57d79bb46c7824dd5ab944e86099e9a3f271cbf526cd46b27c478fc7"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_decimal.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_decimal.cpython-314-darwin.so",
+              "sha256": "9b6963b1bc2f01a0a08198151beb5f373318c3e72ff4912055dde1e9bcbb146c",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "bae8100cb9e81b92acc4996cadc3bcf72553e4f6804625b1f130faf915b33b3f"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_hashlib.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_hashlib.cpython-314-darwin.so",
+              "sha256": "61fe098db1eb89ddf1b2e6a55af8edf3378d8af87956a268b5c1534540efe4b7",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "88be15b42bef8bb98b9c49533af3e8bd6dee6a3246e4f63f14184d3ea0b52110"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_heapq.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_heapq.cpython-314-darwin.so",
+              "sha256": "79fe850298ae6ad6a6c9ed0a3c6b1795b0497a65fa4fbc9865280eee8cebcf33",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "f30f174b3f176c95fec6990aa932c7a8242939d22cfec65b324a13568836dcf5"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_json.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_json.cpython-314-darwin.so",
+              "sha256": "2bfbd7fae5a15c44c8dd17f1d118d1549bd1a69b8e61748defde1cab25f7434e",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "2cf2456c6a8c7781015fcbbc7eb5fc9f6619747690534b003fb1e079f4e0e24d"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_lzma.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_lzma.cpython-314-darwin.so",
+              "sha256": "e79856510b08c5ea4ec839ecaab3861ed4c62f1825b91b067f3f05b293dff970",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "b6c610e5d1921ad37f868c1a44f96829b8476b846456b447d31601d1793ddf6d"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_md5.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_md5.cpython-314-darwin.so",
+              "sha256": "2cea8ba2cda571581d11c4fe2d6a8e59ffc278a51c3a07b27735fe066058ca83",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "bec5efab06b2aae7ef967c01ff46b67c1576fb0b8ca4ad605d23ea408c0094f3"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_multibytecodec.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_multibytecodec.cpython-314-darwin.so",
+              "sha256": "64da533c323a418a29dfc3e87c8828494b8b4f23d7ad1c49dea972200f2b764e",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "809dbde9beb503a1df25bd697a475cdf58d35130919b665cba4cbc150fe45186"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_pickle.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_pickle.cpython-314-darwin.so",
+              "sha256": "4cbcfc669b2a64fbfc7303043b045d56a072379ce46c5d504fe86e99a1b14a58",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "b0cb97034079e93236279b87fd41210c99d154c2c3eaa431de8b4afed121ce9b"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_posixsubprocess.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_posixsubprocess.cpython-314-darwin.so",
+              "sha256": "2a532fd99d0d7d45fb73dc8a1b211a518d077a985908878b9f0e16acd96dbf56",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "c702961425271adf926f3a697df63c5eee868270f68bbda5ffd0b93e16e85893"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_queue.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_queue.cpython-314-darwin.so",
+              "sha256": "b0c588845d17ddb9926c523e337c2435f61b4786d18c00bfc45d19992f664c6e",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "1e429f652374a1268450aab78210ea0cf1e43da889016af61d7714256cabe6ee"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_random.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_random.cpython-314-darwin.so",
+              "sha256": "3f4c8a538377cd3e2d0f43731f159257ef4de976a292c17f453a42cf7467bdcd",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "49eca37de8f3fa58e52cc710710e889673a8ae31b3e58c56cd83a2898d83bef8"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_scproxy.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_scproxy.cpython-314-darwin.so",
+              "sha256": "9a649bba8e6cd597a6c01d2d02ee2cb81822503d38e06dc0d1c97f7f2227b31b",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "1a03cd30c0152e9e12a537840f029793e95f4aca6a2241a39a39e3a4c8c2511f"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_sha1.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_sha1.cpython-314-darwin.so",
+              "sha256": "cb7245be38de76d400225fca86672123fc92317c29636d0c5e404eb0434b107b",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "c3150a3e9bfe5c14fce7a9a8a29eb7e928c88d304ef85d5dae26c84cf2c5c667"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_sha2.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_sha2.cpython-314-darwin.so",
+              "sha256": "6d2c78bedca47eb3dd3daa33401f7a65985ace7366f16bd333a2505b7d15710c",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "5a6645157901f020bd47d73079196a3600bf08bf29e698d112d09a8e9f9a5db7"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_sha3.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_sha3.cpython-314-darwin.so",
+              "sha256": "d1c9fe388c5eb53f42e09a07b46883665321bc95af7ece233bee8a2a6fe30a6d",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "fcf6cb220882c034666627fe98d126284bde80571b8b19077119489477be6610"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_socket.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_socket.cpython-314-darwin.so",
+              "sha256": "8e7da415fe30758f71241a2c5d242aa841cd89035c6f7a8a837ec0d1409de777",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "36f127ea749c68634847bc035d37b2d722e657c754ba8058f9394da32b49d0e0"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_ssl.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_ssl.cpython-314-darwin.so",
+              "sha256": "2527fbdff40d355de80e9267b8478c58faf3543d8a92c4f60a2d68b02b2b1710",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "a56bae5ded868592574d56e3177f2c77b65f8257826f9a2ee510017dac8c223b"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_statistics.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_statistics.cpython-314-darwin.so",
+              "sha256": "bb7f36e55d606ad39cf22a3eb65484062de96d000ee21e8c50e037528679c537",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "5fd6be54e3677e0d1bc5cbd11c86d0ce42daee52c9e2e2a7533b424826a5ac67"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_struct.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_struct.cpython-314-darwin.so",
+              "sha256": "13a219f523b4aa6741b593ea5cfd3ecaafcdf38bf0c388eb09d5f5e97c3cdec3",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "13a02f216f92deda2ba1c776721c35fe30f7c614285e494f1ed412038e9a14b0"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_tkinter.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_tkinter.cpython-314-darwin.so",
+              "sha256": "c5fd1aa44bdb6538084a968d6117c24c59f6f2e18fac48c5b3174c4b505f7694",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "bdca587c8848bc6ac74e28daff608d4a8172ec84b4d47282b5f8fcebc8164375"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/_zstd.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "_zstd.cpython-314-darwin.so",
+              "sha256": "97bc1356ecdda53aa12b6e97a871254c8368497c8a7db0e41fdee47d79b57db2",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "03ec748e95e3b4a89031dcd7726dfc295011fbd3700858d624a83bb7948fc9d4"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/array.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "array.cpython-314-darwin.so",
+              "sha256": "4f4e2b94ee9c99ace4bac121623cc8276118cdb24eebb24f0ffc66d3bbe80e59",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "aed68533e6f5ac43eb908692dda948ce8f4ef9faeb6a55d856e5cb6f755fc3a3"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/binascii.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "binascii.cpython-314-darwin.so",
+              "sha256": "ff589922c33d292106c5d5a4a5774f4b9add1fd8828b348fadad6410303ee38e",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "3453cea0586ca6ba9f66915acc6096dece22a16e57471841687420638b8d5fc5"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/fcntl.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "fcntl.cpython-314-darwin.so",
+              "sha256": "59c4aa46e4e01d6948df82e7fafdc1c4a9ccc39c23fc4b23321878fd7844481e",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "95e116cd21acc6e1bbad32fa72c38bbeb5979dc05adc9de5d7a9e9466bd29b29"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/grp.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "grp.cpython-314-darwin.so",
+              "sha256": "fad8d5e114136a575341818785b770aa98e0ca4f415e688aae3fe02ac7d3b906",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "57d82ca4daf93e2555ba6f53bc59dd741c4d93501d312ac4f8e8e3c87ec13660"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/math.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "math.cpython-314-darwin.so",
+              "sha256": "9b468be89cb8f348e10d6672639c573f7d96da924a61ce0c3665a46a7250e4f9",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "4b5abaf8b704f07bf2c9317b71fb9185c6ceea12051b859c9bce7c89f04eb56c"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/pyexpat.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "pyexpat.cpython-314-darwin.so",
+              "sha256": "1af68bdbd7474cd6c7c38c70eca52c116c04c84e6887578a9daaf97467ac59bd",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "019697d4832cf76fb6e871eedbd30a766595fb953c00c2c048914b58f748a691"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/resource.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "resource.cpython-314-darwin.so",
+              "sha256": "906a487926a5571a5655f42d0193da50c12124f909a37a6c1ddeead4e44874bc",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "cba631ee37b636d88bb35809b577e6c639c7d3e1e6ffd33daf1830f5cb45deb9"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/select.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "select.cpython-314-darwin.so",
+              "sha256": "bb4ead7173ee3c9d1057b44fee361fab74111e55a7afc9e75640eb62ed26b258",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "7d28a753721f0f3fcd8d28b4c9e3c49f5aba77f926372c5630cccb6a1c9f581d"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/unicodedata.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "unicodedata.cpython-314-darwin.so",
+              "sha256": "2446c1b7a5d6e7e68cfbdf224a02d03edd17d98fedc8ea2d55c6943c7009acc0",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "a3229a1918cc9e9de5c0c0c88ba525a522a13544bf4c42ada839b9fcbe2638b3"
+        },
+        "GOLD168/_internal/python3.14/lib-dynload/zlib.cpython-314-darwin.so": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [
+            {
+              "name": "zlib.cpython-314-darwin.so",
+              "sha256": "2f2af0895a85eb1ddc3c0b12f3ddd081db037fc9fe4af3b4fded64e5cfe9b86e",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "sha256": "f1e9ee8a2c927ffcfd0fd421b79a1b74348bfcb9d9010571b62f6811c63d2bc4"
+        }
+      },
+      "native_files_verified": 50,
+      "notice_count": 28,
+      "notice_inventory_sha256": "6620b437b4908dd4fc5f7d0e69bd6cdb385b92101f377736316d9ca0858f05c9",
+      "recorded_python_distributions": {
+        "PyInstaller": {
+          "licence": "GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)",
+          "notices": [
+            "pyinstaller-6.22.3.dist-info/licenses/COPYING.txt"
+          ],
+          "version": "6.22.3"
+        },
+        "altgraph": {
+          "licence": "MIT",
+          "notices": [
+            "altgraph-0.17.5.dist-info/LICENSE"
+          ],
+          "version": "0.17.5"
+        },
+        "cffi": {
+          "licence": "MIT-0",
+          "notices": [
+            "cffi-2.1.1.dist-info/licenses/LICENSE"
+          ],
+          "version": "2.1.1"
+        },
+        "cryptography": {
+          "licence": "Apache-2.0 OR BSD-3-Clause",
+          "notices": [
+            "cryptography-51.0.1.dist-info/licenses/LICENSE",
+            "cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE",
+            "cryptography-51.0.1.dist-info/licenses/LICENSE.BSD"
+          ],
+          "version": "51.0.1"
+        },
+        "packaging": {
+          "licence": "Apache-2.0 OR BSD-2-Clause",
+          "notices": [
+            "packaging-26.4.dist-info/licenses/LICENSE",
+            "packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+            "packaging-26.4.dist-info/licenses/LICENSE.BSD"
+          ],
+          "version": "26.4"
+        },
+        "pycparser": {
+          "licence": "BSD-3-Clause",
+          "notices": [
+            "pycparser-3.12.dist-info/licenses/LICENSE"
+          ],
+          "version": "3.12"
+        },
+        "pyinstaller-hooks-contrib": {
+          "licence": null,
+          "notices": [
+            "pyinstaller_hooks_contrib-2026.11.dist-info/licenses/LICENSE"
+          ],
+          "version": "2026.11"
+        },
+        "setuptools": {
+          "licence": "MIT",
+          "notices": [
+            "setuptools-84.2.1.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+            "setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+            "setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE",
+            "setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+            "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD",
+            "setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
+            "setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE"
+          ],
+          "version": "84.2.1"
+        }
+      },
+      "runtime": {
+        "cryptography_openssl": "OpenSSL 4.1.1 1 Dec 2026",
+        "python": "3.14.11 (v3.14.11:28de0e370c6, Dec  8 2026, 09:29:26) [Clang 21.0.0 (clang-2100.1.1.101)]",
+        "stdlib_openssl": "OpenSSL 3.5.10 1 Dec 2026",
+        "tk": "9.0"
+      },
+      "scope": "Actual archived hashes; historical source matches and supplemental notices cross-checked. Not legal approval, complete component identification or a change to the original archive.",
+      "supplemental_linux_notices": []
+    },
+    "windows": {
+      "archive_sha256": "1d357ae29c6150be826f5f2cda99828c386e2fd04ae66534c237cee26140d1b3",
+      "asset": "GOLD168-1.0-Windows-x64-Portable.zip",
+      "bundled_notice_hashes": {
+        "CPython/LICENSE.txt": "935cf13e19f8c31b497d20b05d73623431a226b230c3599bc30fa3348979bc68",
+        "PyInstaller/pyinstaller-6.22.3.dist-info/licenses/COPYING.txt": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64",
+        "altgraph/altgraph-0.17.5.dist-info/LICENSE": "6c194d6db0c64d45535d10c95142b9b0cda7b7dcc7f1ddee302b3d536f3dbe46",
+        "cffi/cffi-2.1.1.dist-info/licenses/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63",
+        "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb",
+        "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe",
+        "cryptography/cryptography-51.0.1.dist-info/licenses/LICENSE.BSD": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb",
+        "packaging/packaging-26.4.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "packaging/packaging-26.4.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "packaging/packaging-26.4.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+        "pefile/pefile-2024.8.26.dist-info/LICENSE": "b44409c067c6da52bfb54bb6624fb11a7b52157c3a13ae1400232f8196e86ad3",
+        "pycparser/pycparser-3.12.dist-info/licenses/LICENSE": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90",
+        "pyinstaller-hooks-contrib/pyinstaller_hooks_contrib-2026.11.dist-info/licenses/LICENSE": "91d0baaff00773038e72c0a1fc9d5d2d38706b7a2b9c04f34296608f931b9cd0",
+        "pywin32-ctypes/pywin32_ctypes-0.2.3.dist-info/LICENSE.txt": "dfa83b3e2709adfcdb838d9ad55823ca674abb780e60563d9dd9544ccbf785e9",
+        "setuptools/setuptools-84.2.1.dist-info/licenses/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+        "setuptools/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE": "ade78d04982d69972d444a8e14a94f87a2334dd3855cc80348ea8e240aa0df2d",
+        "setuptools/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+        "setuptools/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE": "458502e12d97bbf64438606a20044aa85eb05fb0a8a807bb35dbec253fd1fc04",
+        "setuptools/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+        "setuptools/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE": "9755a18519666e5f0f4cae3daad3d7012bcae48a600b31237d75e9fe134e6683",
+        "setuptools/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d",
+        "setuptools/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+        "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+        "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "setuptools/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+        "setuptools/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6",
+        "setuptools/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+        "setuptools/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+        "setuptools/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d"
+      },
+      "known_missing_in_bundle": [
+        "Tcl host notice; inspect bundled runtime and upstream source",
+        "Tk host notice; inspect bundled runtime and upstream source",
+        "CPython-linked OpenSSL and other bundled native component notice reconciliation"
+      ],
+      "native_files": {
+        "GOLD168/_internal/VCRUNTIME140.dll": {
+          "prior_exact_source_matches": [
+            {
+              "name": "vcruntime140.dll",
+              "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7"
+        },
+        "GOLD168/_internal/VCRUNTIME140_1.dll": {
+          "prior_exact_source_matches": [
+            {
+              "name": "vcruntime140_1.dll",
+              "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e"
+        },
+        "GOLD168/_internal/_bz2.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_bz2.pyd",
+              "sha256": "6a85fcb38e8085ea0d11c43b2507bdbb2b493ce869b6ce0cddb1c027790b8e62",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "6a85fcb38e8085ea0d11c43b2507bdbb2b493ce869b6ce0cddb1c027790b8e62"
+        },
+        "GOLD168/_internal/_cffi_backend.cp314-win_amd64.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_cffi_backend.cp314-win_amd64.pyd",
+              "sha256": "9e99b2184c60f21a88cafc374386ded3559e8694ed7cf111f2869e066d303334",
+              "source": "CFFI_PYPI_WHEEL"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "9e99b2184c60f21a88cafc374386ded3559e8694ed7cf111f2869e066d303334"
+        },
+        "GOLD168/_internal/_ctypes.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_ctypes.pyd",
+              "sha256": "3e934dd40386d47440609a03dc5c6562b237641a3b88ed14ea7fde38148f62e6",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "3e934dd40386d47440609a03dc5c6562b237641a3b88ed14ea7fde38148f62e6"
+        },
+        "GOLD168/_internal/_decimal.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_decimal.pyd",
+              "sha256": "f1afa71cd986fa8c2fa0baf9c06d9c2aa706c441c0b15bc7916d9be37d3646d3",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "f1afa71cd986fa8c2fa0baf9c06d9c2aa706c441c0b15bc7916d9be37d3646d3"
+        },
+        "GOLD168/_internal/_hashlib.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_hashlib.pyd",
+              "sha256": "d6c1a2850a0c82244213342c4a033428a2ce81c77c295635b6f244d95671e5b3",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "d6c1a2850a0c82244213342c4a033428a2ce81c77c295635b6f244d95671e5b3"
+        },
+        "GOLD168/_internal/_lzma.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_lzma.pyd",
+              "sha256": "805b2ed6207e859d848aa5e2e5cf555aefdbebef4a4b914738b2d881abbba078",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "805b2ed6207e859d848aa5e2e5cf555aefdbebef4a4b914738b2d881abbba078"
+        },
+        "GOLD168/_internal/_queue.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_queue.pyd",
+              "sha256": "e2771e7aaa765480b4be7cff81d96c8ce743c11006b89ade05f2f7036065db5c",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "e2771e7aaa765480b4be7cff81d96c8ce743c11006b89ade05f2f7036065db5c"
+        },
+        "GOLD168/_internal/_socket.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_socket.pyd",
+              "sha256": "6a0c05b2d54cf20ebe5acc0975cd485af88a681f88b83acaa8006b1e12794589",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "6a0c05b2d54cf20ebe5acc0975cd485af88a681f88b83acaa8006b1e12794589"
+        },
+        "GOLD168/_internal/_ssl.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_ssl.pyd",
+              "sha256": "0c60e5bed939f140a2e121cbb06fe4ee2e5cd02ae1e0ade26ea644059f9326ce",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "0c60e5bed939f140a2e121cbb06fe4ee2e5cd02ae1e0ade26ea644059f9326ce"
+        },
+        "GOLD168/_internal/_tkinter.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_tkinter.pyd",
+              "sha256": "cbd1ce19825917d3ddd956cf20f47c4a2b737e45831cbea69ffc983d373895fd",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "cbd1ce19825917d3ddd956cf20f47c4a2b737e45831cbea69ffc983d373895fd"
+        },
+        "GOLD168/_internal/_wmi.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_wmi.pyd",
+              "sha256": "6a9bd388eac7bca294c2f4518fd818e1c99977d2969f7a62e564a78b04525b2f",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "6a9bd388eac7bca294c2f4518fd818e1c99977d2969f7a62e564a78b04525b2f"
+        },
+        "GOLD168/_internal/_zstd.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_zstd.pyd",
+              "sha256": "4350b3d141131c0359e431a293f5b313ba7bad0374425d1a53e0bc34b2b22e31",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "4350b3d141131c0359e431a293f5b313ba7bad0374425d1a53e0bc34b2b22e31"
+        },
+        "GOLD168/_internal/api-ms-win-core-console-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "88ace577a9c51061cb7d1a36babbbefa48212fadc838ffde98fdfff60de18386"
+        },
+        "GOLD168/_internal/api-ms-win-core-datetime-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "1bd81dfd19204b44662510d9054852fb77c9f25c1088d647881c9b976cc16818"
+        },
+        "GOLD168/_internal/api-ms-win-core-debug-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "591358eb4d1531e9563ee0813e4301c552ce364c912ce684d16576eabf195dc3"
+        },
+        "GOLD168/_internal/api-ms-win-core-errorhandling-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "d56ce7b1cd76108ad6c137326ec694a14c99d48c3d7b0ace8c3ff4d9bcee3ce8"
+        },
+        "GOLD168/_internal/api-ms-win-core-fibers-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "91d249d7bc0e38ef6bcb17158b1fdc6dd8888dc086615c9b8b750b87e52a5fb3"
+        },
+        "GOLD168/_internal/api-ms-win-core-fibers-l1-1-1.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "fc9d86cec621383eab636ebc87ddd3f5c19a3cb2a33d97be112c051d0b275429"
+        },
+        "GOLD168/_internal/api-ms-win-core-file-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "1ca895aba4e7435563a6b43e85eba67a0f8c74aa6a6a94d0fc48fa35535e2585"
+        },
+        "GOLD168/_internal/api-ms-win-core-file-l1-2-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "4cadbc0c39da7c6722206fdcebd670abe5b8d261e7b041dd94f9397a89d1990d"
+        },
+        "GOLD168/_internal/api-ms-win-core-file-l2-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "93c624b366ba16c643fc8933070a26f03b073ad0cf7f80173266d67536c61989"
+        },
+        "GOLD168/_internal/api-ms-win-core-handle-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "39095f59c41d76ec81bb2723d646fde4c148e7cc3402f4980d2ade95cb9c84f9"
+        },
+        "GOLD168/_internal/api-ms-win-core-heap-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "8f105771b236dbcb859de271f0a6822ce1cb79c36988dd42c9e3f6f55c5f7eb9"
+        },
+        "GOLD168/_internal/api-ms-win-core-interlocked-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "53b25e753ca785bf8b695d89dde5818a318890211dc992a89146f16658f0b606"
+        },
+        "GOLD168/_internal/api-ms-win-core-kernel32-legacy-l1-1-1.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "a9b13a1cd1b8c19b0c6b4afcd5bb0dd29c0e2288231ac9e6db8510094ce68ba6"
+        },
+        "GOLD168/_internal/api-ms-win-core-libraryloader-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "7f39ba298b41e4963047341288cab36b6a241835ee11ba4ad70f44dacd40906c"
+        },
+        "GOLD168/_internal/api-ms-win-core-localization-l1-2-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "6ee44dd0d8510dc024c9f7c79b1b9fa88c987b26b6beb6653ddd11751c34e5dc"
+        },
+        "GOLD168/_internal/api-ms-win-core-memory-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "0512a35316ec9180437f86696a84c5c06a7e4e82e050055a656e5bf9fca206f9"
+        },
+        "GOLD168/_internal/api-ms-win-core-namedpipe-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "c05f1fffe3b5a2738ea54ce9485cca026fb9635f982626fba1e1dcc531897273"
+        },
+        "GOLD168/_internal/api-ms-win-core-processenvironment-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "c4eca98c3c67b6395d5b005b00ac1eb0318b86b23aa71035a44c2b1602befba9"
+        },
+        "GOLD168/_internal/api-ms-win-core-processthreads-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "5ccb89e93d67bc3288d4e84649c5346e66e15e3d7cd65d989daf3f4cb584be9a"
+        },
+        "GOLD168/_internal/api-ms-win-core-processthreads-l1-1-1.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "4ad565a8ba3ef0ea8ab87221ad11f83ee0bc844ce236607958406663b407333e"
+        },
+        "GOLD168/_internal/api-ms-win-core-profile-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "7809160932f44e59b021699f5bc68799eb7293ee1fa926d6fcca3c3445302e61"
+        },
+        "GOLD168/_internal/api-ms-win-core-rtlsupport-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "9dc1e91e71c7c054854bd1487cb4e6946d82c9f463430f1c4e8d1471005172b1"
+        },
+        "GOLD168/_internal/api-ms-win-core-string-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "60fc31d2a0c634412f529dba76af3b9bf991352877c6dae528186d3935704cfd"
+        },
+        "GOLD168/_internal/api-ms-win-core-synch-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "3a72b4f29f39a265d32ad12f0ce15dbf60129c840e10d84d427829ede45e78ad"
+        },
+        "GOLD168/_internal/api-ms-win-core-synch-l1-2-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "efc1e4460984a73cf47a3def033af1c8f3b1dbc1a56cd27781d3aacf3e3330cb"
+        },
+        "GOLD168/_internal/api-ms-win-core-sysinfo-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "b203d862ddef1dd62bf623fc866c7f7a9c317c1c2ae30d1f52cb41f955b5698e"
+        },
+        "GOLD168/_internal/api-ms-win-core-sysinfo-l1-2-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "2703635d835396afd0f138d7c73751afe7e33a24f4225d08c1690b0a371932c0"
+        },
+        "GOLD168/_internal/api-ms-win-core-timezone-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "33f4fddc181066fce06b2227bded813f95e94ed1f3d785e982c6b6b56c510c57"
+        },
+        "GOLD168/_internal/api-ms-win-core-util-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "6eda016742a6171205a387a14b3c0b331841567740376f56768f8c151724207d"
+        },
+        "GOLD168/_internal/api-ms-win-crt-conio-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "b762061b688aae679afe788904d2c9970f74a7dac98f3b42463d08f25e483d3f"
+        },
+        "GOLD168/_internal/api-ms-win-crt-convert-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "ebb2ae5535a64f65daeab8235585114fc9dd2cf1a49f5852d446250b998b6ae4"
+        },
+        "GOLD168/_internal/api-ms-win-crt-environment-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "17d63275d00bdd8670422b95bd264c532998e0a1b041079e54fce4b6b7a55819"
+        },
+        "GOLD168/_internal/api-ms-win-crt-filesystem-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "9a9e2a65a281644e368d0f272b95ba5f6b445d1c35910d06056c5ebeb77402db"
+        },
+        "GOLD168/_internal/api-ms-win-crt-heap-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "bab9ac3ec83e380ae51e4295ef3bf2c738627812d3a49d1e713661abbc8dc57a"
+        },
+        "GOLD168/_internal/api-ms-win-crt-locale-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "bd14c67ea28e21d6257ad780a37122c9b5773f69e693f5db6bffaee4d839526e"
+        },
+        "GOLD168/_internal/api-ms-win-crt-math-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "606d66d82db562ea7979179d06486a0f94d079941d26b80a1e2c49d29959df6f"
+        },
+        "GOLD168/_internal/api-ms-win-crt-private-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "1bc82bed6143d2bf1b6b08a7809f4a5e29317d6fddd338a7da3c0223522e4bbf"
+        },
+        "GOLD168/_internal/api-ms-win-crt-process-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "f6156b1020380ec4f0e48577ebedaaef5fb1ab1f337d8b4e72e6a33a7567a9cc"
+        },
+        "GOLD168/_internal/api-ms-win-crt-runtime-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "c5902934d026d7e15fbe9917d474f3322846a41a25e66f4b2b1f758801879f4b"
+        },
+        "GOLD168/_internal/api-ms-win-crt-stdio-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "a9c5a153d8c0286f9b41a2b1c65854ad9e6471b8755b7de87bae4470e60bcab6"
+        },
+        "GOLD168/_internal/api-ms-win-crt-string-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "25b8f83a7767211b11132775a0e27a45aa4ec8ab4e6572599f9c172ae3606b40"
+        },
+        "GOLD168/_internal/api-ms-win-crt-time-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "7c7f6393f06de11750adb09cc5698ae55cd9fb27b2e51e207286feb1b5b2b156"
+        },
+        "GOLD168/_internal/api-ms-win-crt-utility-l1-1-0.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "d8ba5f17b9ffcbf3aeaf3fa1da226832d2fa90f81acce0cd669464e76ce434ac"
+        },
+        "GOLD168/_internal/cryptography/hazmat/bindings/_rust.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "_rust.pyd",
+              "sha256": "2ae1a27cbab160132751b03aea62b83a397ba1c050e17e786204c1061dc3468b",
+              "source": "CRYPTOGRAPHY_PYPI_WHEEL"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "2ae1a27cbab160132751b03aea62b83a397ba1c050e17e786204c1061dc3468b"
+        },
+        "GOLD168/_internal/libcrypto-3.dll": {
+          "prior_exact_source_matches": [
+            {
+              "name": "libcrypto-3.dll",
+              "sha256": "2e9c9fc7863e9eeb8bc5a75b6e149425fe89e55bd6215928daeedba495baa01a",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "2e9c9fc7863e9eeb8bc5a75b6e149425fe89e55bd6215928daeedba495baa01a"
+        },
+        "GOLD168/_internal/libffi-8.dll": {
+          "prior_exact_source_matches": [
+            {
+              "name": "libffi-8.dll",
+              "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a"
+        },
+        "GOLD168/_internal/libssl-3.dll": {
+          "prior_exact_source_matches": [
+            {
+              "name": "libssl-3.dll",
+              "sha256": "bb341d208efc9bd568ee39200c7fe590057a4ffc08f1553978e11cd740e0caa9",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "bb341d208efc9bd568ee39200c7fe590057a4ffc08f1553978e11cd740e0caa9"
+        },
+        "GOLD168/_internal/libtommath.dll": {
+          "prior_exact_source_matches": [
+            {
+              "name": "libtommath.dll",
+              "sha256": "2d760fefb452665b6af8c8d9d29f3a8378f10fc0847cdd9938ea0cb5edf1d573",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "2d760fefb452665b6af8c8d9d29f3a8378f10fc0847cdd9938ea0cb5edf1d573"
+        },
+        "GOLD168/_internal/python3.dll": {
+          "prior_exact_source_matches": [
+            {
+              "name": "python3.dll",
+              "sha256": "8077ff03aeee45e0c74e27be7444d5daab05912072446cd6a574fc7b95d81243",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "8077ff03aeee45e0c74e27be7444d5daab05912072446cd6a574fc7b95d81243"
+        },
+        "GOLD168/_internal/python314.dll": {
+          "prior_exact_source_matches": [
+            {
+              "name": "python314.dll",
+              "sha256": "b197419fe856549a3615d2040de386aca089b8c4a76905079dd2fed2bad528b4",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "b197419fe856549a3615d2040de386aca089b8c4a76905079dd2fed2bad528b4"
+        },
+        "GOLD168/_internal/select.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "select.pyd",
+              "sha256": "aa93f8e8ba90cddf92d27e5462794f4ee36e0b30b112167267492c08cb49d9af",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "aa93f8e8ba90cddf92d27e5462794f4ee36e0b30b112167267492c08cb49d9af"
+        },
+        "GOLD168/_internal/tcl90.dll": {
+          "prior_exact_source_matches": [
+            {
+              "name": "tcl90.dll",
+              "sha256": "84d22b1922b899b8f1e9ad63aa8e7dde50dda0d218de721789e9d3c90cc0006c",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "84d22b1922b899b8f1e9ad63aa8e7dde50dda0d218de721789e9d3c90cc0006c"
+        },
+        "GOLD168/_internal/tcl9tk90.dll": {
+          "prior_exact_source_matches": [
+            {
+              "name": "tcl9tk90.dll",
+              "sha256": "fcb418d143703b9cee33ca0a246f388b47c2574cb37c210d2a19f34dbbd1a316",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "fcb418d143703b9cee33ca0a246f388b47c2574cb37c210d2a19f34dbbd1a316"
+        },
+        "GOLD168/_internal/ucrtbase.dll": {
+          "prior_exact_source_matches": [],
+          "prior_section_content_matches": [],
+          "sha256": "2e5fb14b7bf8540278f3614a12f0226e56a7cc9e64b81cbd976c6fcf2f71cbfb"
+        },
+        "GOLD168/_internal/unicodedata.pyd": {
+          "prior_exact_source_matches": [
+            {
+              "name": "unicodedata.pyd",
+              "sha256": "c7c354a1543d76580816ecac6b078b282ab3146c7370ea8d58b274098b33a761",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "c7c354a1543d76580816ecac6b078b282ab3146c7370ea8d58b274098b33a761"
+        },
+        "GOLD168/_internal/zlib1.dll": {
+          "prior_exact_source_matches": [
+            {
+              "name": "zlib1.dll",
+              "sha256": "4dd2da3ccd0a7a13c2a27aaefe487c52570c3bb44557afbdaa5ea49cfb90d4f8",
+              "source": "CPYTHON_TOOLCHAIN"
+            }
+          ],
+          "prior_section_content_matches": [],
+          "sha256": "4dd2da3ccd0a7a13c2a27aaefe487c52570c3bb44557afbdaa5ea49cfb90d4f8"
+        }
+      },
+      "native_files_verified": 70,
+      "notice_count": 29,
+      "notice_inventory_sha256": "f6e0c26ff9d1c740349a91d569d7a90b1d8d9b62e5cdc6ab348c9e9fd8c1f60d",
+      "recorded_python_distributions": {
+        "PyInstaller": {
+          "licence": "GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)",
+          "notices": [
+            "pyinstaller-6.22.3.dist-info/licenses/COPYING.txt"
+          ],
+          "version": "6.22.3"
+        },
+        "altgraph": {
+          "licence": "MIT",
+          "notices": [
+            "altgraph-0.17.5.dist-info/LICENSE"
+          ],
+          "version": "0.17.5"
+        },
+        "cffi": {
+          "licence": "MIT-0",
+          "notices": [
+            "cffi-2.1.1.dist-info/licenses/LICENSE"
+          ],
+          "version": "2.1.1"
+        },
+        "cryptography": {
+          "licence": "Apache-2.0 OR BSD-3-Clause",
+          "notices": [
+            "cryptography-51.0.1.dist-info/licenses/LICENSE",
+            "cryptography-51.0.1.dist-info/licenses/LICENSE.APACHE",
+            "cryptography-51.0.1.dist-info/licenses/LICENSE.BSD"
+          ],
+          "version": "51.0.1"
+        },
+        "packaging": {
+          "licence": "Apache-2.0 OR BSD-2-Clause",
+          "notices": [
+            "packaging-26.4.dist-info/licenses/LICENSE",
+            "packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+            "packaging-26.4.dist-info/licenses/LICENSE.BSD"
+          ],
+          "version": "26.4"
+        },
+        "pefile": {
+          "licence": "MIT",
+          "notices": [
+            "pefile-2024.8.26.dist-info/LICENSE"
+          ],
+          "version": "2024.8.26"
+        },
+        "pycparser": {
+          "licence": "BSD-3-Clause",
+          "notices": [
+            "pycparser-3.12.dist-info/licenses/LICENSE"
+          ],
+          "version": "3.12"
+        },
+        "pyinstaller-hooks-contrib": {
+          "licence": null,
+          "notices": [
+            "pyinstaller_hooks_contrib-2026.11.dist-info/licenses/LICENSE"
+          ],
+          "version": "2026.11"
+        },
+        "pywin32-ctypes": {
+          "licence": "BSD-3-Clause",
+          "notices": [
+            "pywin32_ctypes-0.2.3.dist-info/LICENSE.txt"
+          ],
+          "version": "0.2.3"
+        },
+        "setuptools": {
+          "licence": "MIT",
+          "notices": [
+            "setuptools-84.2.1.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+            "setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+            "setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE",
+            "setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+            "setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD",
+            "setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE",
+            "setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
+            "setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE"
+          ],
+          "version": "84.2.1"
+        }
+      },
+      "runtime": {
+        "cryptography_openssl": "OpenSSL 4.1.1 1 Dec 2026",
+        "python": "3.14.11 (tags/v3.14.11:28de0e3, Dec  8 2026, 12:52:58) [MSC v.1944 64 bit (AMD64)]",
+        "stdlib_openssl": "OpenSSL 3.5.10 1 Dec 2026",
+        "tk": "9.0"
+      },
+      "scope": "Actual archived hashes; historical source matches and supplemental notices cross-checked. Not legal approval, complete component identification or a change to the original archive.",
+      "supplemental_linux_notices": []
+    }
+  },
+  "schema": "gold168.release-component-inventory.v1",
+  "status": "PASS"
+}

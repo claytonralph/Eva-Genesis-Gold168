@@ -167,7 +167,9 @@
   "remaining_gates": [
     "Windows digital signing and macOS signing/notarisation",
     "Third-party redistribution/associated-source and notice clearance",
-    "Independent cryptographic security review"
+    "Independent cryptographic security review",
+    "Ubuntu native dependency advisory remediation and applicability triage for published Linux bytes",
+    "Ordinary consumer clean-machine installation (including Windows standard-user profile and uninstall)"
   ],
   "registry_publication": {
     "pypi": "published and verified",
@@ -200,5 +202,21 @@
     "prerelease_unchanged": true,
     "tag_unchanged": true,
     "notes": "Live release description synchronised to docs/release/v1.0.0.md. Immutable original release notes asset retained."
+  },
+  "post_release_assurance": {
+    "date": "2026-12-19",
+    "published_assets_changed": false,
+    "initial_run": 50521724871,
+    "retry_run": 50522074947,
+    "focused_remediation_run": 50522468532,
+    "notice_hashes": 84,
+    "scoped_native_files": 188,
+    "windows_exact_byte_provenance_matches": 70,
+    "ubuntu_source_versions_queried": 23,
+    "ubuntu_source_versions_with_advisory_matches": 4,
+    "c_sanitizer_comparisons": 3600,
+    "c_api_rejection_checks": 8,
+    "go_race_tests": 2,
+    "scope": "Additional evidence; no independent cryptographic security or legal certification."
   }
 }

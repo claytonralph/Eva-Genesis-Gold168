@@ -1,0 +1,14 @@
+
+Verifying Microsoft.Windows.SDK.CPP.x64.10.0.26100.1742
+Content hash: TKZTTskWNJX9IJQ+FyCauA0mIV7zwryZEAgbkktVEx8tlq6O48PGqZd9w8UiXxrkT/uRmuLQJml12OjGTnYLDg==
+
+Signature type: Author
+  Subject Name: CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+  SHA256 hash: 566A31882BE208BE4422F7CFD66ED09F5D4524A5994F50CCC8B05EC0528C1353
+  Valid from: 07/27/2023 00:00:00 to 10/17/2026 23:59:59
+
+Signature type: Repository
+  Subject Name: CN=NuGet.org Repository by Microsoft, O=NuGet.org Repository by Microsoft, L=Redmond, S=Washington, C=US
+  SHA256 hash: 1F4B311D9ACC115C8DC8018B5A49E00FCE6DA8E2855F9F014CA6F34570BC482D
+  Valid from: 02/23/2024 00:00:00 to 05/18/2027 23:59:59
+
