@@ -18,9 +18,13 @@ try{
     $summary.host=(Get-CimInstance Win32_OperatingSystem).Caption
     $summary.host_build=[Environment]::OSVersion.Version.ToString()
     $summary.standard_user=$true
-    $profile=[Environment]::GetFolderPath([Environment+SpecialFolder]::UserProfile)
-    $local=[Environment]::GetFolderPath([Environment+SpecialFolder]::LocalApplicationData)
-    if(-not $profile -or -not $local.StartsWith($profile,[StringComparison]::OrdinalIgnoreCase)){throw 'Fresh user profile unavailable'}
+    $profileEntry=Get-ItemProperty "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList\$ExpectedSid"
+    $profile=[Environment]::ExpandEnvironmentVariables($profileEntry.ProfileImagePath)
+    $local=[Environment]::GetFolderPath([Environment+SpecialFolder]::LocalApplicationData,[Environment+SpecialFolderOption]::Create)
+    $summary.profile_directory=$profile
+    $summary.local_application_data=$local
+    $summary.userprofile_environment=$env:USERPROFILE
+    if(-not $profile -or -not (Test-Path $profile -PathType Container) -or -not $local -or -not $local.StartsWith($profile+'\',[StringComparison]::OrdinalIgnoreCase)){throw 'Fresh user profile unavailable'}
     $env:PATH="$env:SystemRoot\System32;$env:SystemRoot"
     Remove-Item Env:PYTHONHOME,Env:PYTHONPATH -ErrorAction SilentlyContinue
     $summary.external_python_on_restricted_path=[bool](Get-Command python.exe -ErrorAction SilentlyContinue)

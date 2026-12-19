@@ -14,6 +14,18 @@ try {
     Copy-Item ci/post-release/windows-standard-user.ps1 (Join-Path $work 'test.ps1')
     $localUser=New-LocalUser -Name $user -Password $secure -Description 'Disposable GOLD168 runner test account'
     $created=$true
+    Add-Type -TypeDefinition @'
+using System.Runtime.InteropServices;
+using System.Text;
+public static class G168Profile {
+    [DllImport("userenv.dll", CharSet=CharSet.Unicode)]
+    public static extern int CreateProfile(string sid, string name, StringBuilder path, uint pathLength);
+}
+'@
+    $profilePath=New-Object System.Text.StringBuilder 512
+    $hr=[G168Profile]::CreateProfile($localUser.SID.Value,$user,$profilePath,[uint32]$profilePath.Capacity)
+    if($hr -ne 0){throw "CreateProfile HRESULT $hr"}
+    Write-Host "Created disposable user profile: $profilePath"
     $usersGroup=Get-LocalGroup -SID 'S-1-5-32-545'
     if(-not @(Get-LocalGroupMember -Group $usersGroup.Name|Where-Object {$_.SID -eq $localUser.SID}).Count){
         Add-LocalGroupMember -Group $usersGroup.Name -Member $account
