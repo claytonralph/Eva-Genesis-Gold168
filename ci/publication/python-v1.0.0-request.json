@@ -1,0 +1,10 @@
+{
+  "project": "gold168",
+  "version": "1.0.0",
+  "scope": "GOLD168 1.0 Prototype",
+  "authorization": "Maintainer confirmed pending PyPI Trusted Publisher registration in the release conversation.",
+  "assets": [
+    "gold168-1.0.0-py3-none-any.whl",
+    "gold168-1.0.0.tar.gz"
+  ]
+}
