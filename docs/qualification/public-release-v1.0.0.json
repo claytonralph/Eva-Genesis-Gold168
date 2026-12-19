@@ -190,5 +190,15 @@
   "registry_publication_at_initial_release": {
     "pypi": "not performed",
     "go_module_subdirectory_tag": "not published"
+  },
+  "release_description_sync": {
+    "status": "PASS",
+    "run_id": 50498179336,
+    "run_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50498179336",
+    "asset_count_verified": 18,
+    "asset_ids_sizes_digests_unchanged": true,
+    "prerelease_unchanged": true,
+    "tag_unchanged": true,
+    "notes": "Live release description synchronised to docs/release/v1.0.0.md. Immutable original release notes asset retained."
   }
 }
