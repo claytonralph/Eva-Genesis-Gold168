@@ -1,0 +1,75 @@
+name: Publish GOLD168 Go SDK v1.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-go-sdk.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: gold168-go-v1-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'claytonralph/Eva-Genesis-Gold168' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RELEASE_COMMIT: '1f65d5575e87f80b70cf9243bc2a682229fa13c9'
+      MODULE_TAG: 'sdk/go/v1.0.0'
+    steps:
+      - name: Verify exact qualified module tree and create immutable submodule tag
+        shell: bash
+        run: |
+          set -euo pipefail
+          repo="$GITHUB_REPOSITORY"
+          test "$(gh api "repos/$repo/git/ref/tags/v1.0.0" --jq .object.sha)" = "$RELEASE_COMMIT"
+          expected="$(printf '%s\n' 'LICENSE d645695673349e3947e8e5ae42332d0ac3164cd7' 'README.md 53ea476f5143c8fbee5d47a1a6087840b2b8fb96' 'go.mod 41bc6ad32f7a2aebe58b607b51dcdd623f04fc66' 'gold168.go 8da047aacbc6e3df82429a4ef96ae34fa648a7ed' 'gold168_test.go 8e15d85176cc4f5068b52bad786452bdf9e44b00' | sort)"
+          actual="$(gh api "repos/$repo/contents/sdk/go?ref=$RELEASE_COMMIT" --jq '.[] | .name + " " + .sha' | sort)"
+          test "$actual" = "$expected"
+          if existing="$(gh api "repos/$repo/git/ref/tags/$MODULE_TAG" --jq .object.sha 2>/dev/null)"; then
+            test "$existing" = "$RELEASE_COMMIT"
+          else
+            gh api --method POST "repos/$repo/git/refs" -f "ref=refs/tags/$MODULE_TAG" -f "sha=$RELEASE_COMMIT" --jq '.ref + " " + .object.sha'
+          fi
+          test "$(gh api "repos/$repo/git/ref/tags/$MODULE_TAG" --jq .object.sha)" = "$RELEASE_COMMIT"
+          echo "PASS: verified exact qualified sdk/go tag."
+  verify-public:
+    needs: publish
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Resolve public module using Go proxy and checksum database
+        shell: bash
+        env:
+          GOPROXY: https://proxy.golang.org
+          GOSUMDB: sum.golang.org
+          GOPRIVATE: ''
+          GONOSUMDB: ''
+          GOTOOLCHAIN: local
+        run: |
+          set -euo pipefail
+          module='github.com/claytonralph/Eva-Genesis-Gold168/sdk/go'
+          export GOPATH="$RUNNER_TEMP/gold168-go-gopath"
+          export GOMODCACHE="$GOPATH/pkg/mod"
+          mkdir -p "$RUNNER_TEMP/go-consumer"
+          cd "$RUNNER_TEMP/go-consumer"
+          go mod init example.com/gold168-public-consumer
+          for delay in 0 15 30 60; do
+            sleep "$delay"
+            if go mod download -json "$module@v1.0.0" > module.json && jq -e '.Version=="v1.0.0" and (.Sum|startswith("h1:")) and (.GoModSum|startswith("h1:"))' module.json >/dev/null; then
+              break
+            fi
+          done
+          cat module.json
+          jq -e '.Version=="v1.0.0" and (.Sum|startswith("h1:")) and (.GoModSum|startswith("h1:")) and (has("Error")|not)' module.json >/dev/null
+          go get "$module@v1.0.0"
+          printf '%s\n' 'package main' 'import _ "github.com/claytonralph/Eva-Genesis-Gold168/sdk/go"' 'func main() {}' > main.go
+          go build -o consumer .
+          go mod verify
+          echo 'PASS: public Go download, checksum and clean consumer build.'

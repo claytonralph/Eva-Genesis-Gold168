@@ -1,0 +1,72 @@
+name: Publish GOLD168 Python SDK v1.0.0
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: gold168-pypi-v1-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'claytonralph/Eva-Genesis-Gold168' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment:
+      name: pypi
+      url: https://pypi.org/project/gold168/
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - name: Retrieve exact previously qualified public release distributions
+        shell: bash
+        run: |
+          set -euo pipefail
+          base='https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0'
+          mkdir dist
+          curl --proto '=https' --fail --location --retry 3 --silent --show-error "$base/gold168-1.0.0-py3-none-any.whl" -o dist/gold168-1.0.0-py3-none-any.whl
+          curl --proto '=https' --fail --location --retry 3 --silent --show-error "$base/gold168-1.0.0.tar.gz" -o dist/gold168-1.0.0.tar.gz
+          cd dist
+          printf '%s\n' 'a86d6aef3bbf7e29be42550990e06af4618f0736e77a5572d1cc4ca5afe1ae78  gold168-1.0.0-py3-none-any.whl' '8187d4b7e74e59197f8ca4b7d0a6d42ca280d1005b94be23c4ad1ead0d25b021  gold168-1.0.0.tar.gz' | sha256sum --check --strict
+      - name: Publish existing qualified assets via PyPI Trusted Publishing
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          packages-dir: dist
+          verify-metadata: true
+          skip-existing: false
+          print-hash: true
+  verify-public:
+    needs: publish
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Verify public registry hashes and install from PyPI
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, time, urllib.request, urllib.error
+          expected = {
+              'gold168-1.0.0-py3-none-any.whl': 'a86d6aef3bbf7e29be42550990e06af4618f0736e77a5572d1cc4ca5afe1ae78',
+              'gold168-1.0.0.tar.gz': '8187d4b7e74e59197f8ca4b7d0a6d42ca280d1005b94be23c4ad1ead0d25b021',
+          }
+          for delay in (0, 10, 20, 40, 60):
+              time.sleep(delay)
+              try:
+                  with urllib.request.urlopen('https://pypi.org/pypi/gold168/1.0.0/json', timeout=20) as response:
+                      data = json.load(response)
+              except urllib.error.HTTPError as exc:
+                  if exc.code == 404:
+                      continue
+                  raise
+              actual = {item['filename']: item['digests']['sha256'] for item in data['urls']}
+              if actual == expected:
+                  print('PASS: verified PyPI registry digests:', actual)
+                  break
+          else:
+              raise SystemExit('PyPI registry digest verification failed')
+          PY
+          python -m venv "$RUNNER_TEMP/gold168-pypi"
+          "$RUNNER_TEMP/gold168-pypi/bin/python" -m pip install --index-url https://pypi.org/simple 'gold168==1.0.0'
+          "$RUNNER_TEMP/gold168-pypi/bin/python" -m pip check
+          "$RUNNER_TEMP/gold168-pypi/bin/python" -m gold168 verify
