@@ -1,4 +1,6 @@
-# Developer kit (source only)
+# Developer kit
+
+The complete [developer kit](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Developer-Kit.zip) and [SDK distribution](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-SDK.zip) are available from the [v1.0.0 public prototype prerelease](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0). This repository directory remains source-only.
 
 - Python: `python -m pip install ./sdk/python` from repository root; `python -m gold168 --help`. Build wheel/source distribution with `python -m build --outdir /path/to/new/output sdk/python` (install the `build` package first).
 - Go: install the Python SDK, set `GOLD168_PYTHON` to that interpreter and run `go test -v ./...` from `sdk/go`. The module is a local adapter, not an independent cipher implementation.

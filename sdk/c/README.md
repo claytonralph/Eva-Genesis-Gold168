@@ -1,6 +1,8 @@
 # GOLD168 C reference module 1.0
 The canonical raw-block reference, with OpenSSL SHAKE256 for key expansion. Build with CMake and OpenSSL development headers: `cmake -S . -B /external/build && cmake --build /external/build`. The API consumes exactly 32 key bytes and 21 block bytes and supports G12/G20/G24. Raw block operations are not the G168FILE container; use the file SDK for files. The reference is not constant-time or side-channel qualified. See the unchanged header and specification for semantics.
 
+The [published SDK archive](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-SDK.zip) includes the qualified native C static/shared packages for Windows x64, Linux x64 and macOS ARM64. Compatible external OpenSSL libraries are required.
+
 ## Installed CMake SDK
 
 Build and install to a new prefix (the default library is static; pass `-DBUILD_SHARED_LIBS=ON` for a shared build):

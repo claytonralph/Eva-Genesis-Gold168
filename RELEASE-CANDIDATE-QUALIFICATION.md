@@ -1,5 +1,12 @@
 # GOLD168 1.0 Prototype | release-candidate qualification
 
+## Latest publication status | 19 December 2026
+
+**The owner published [GOLD168 v1.0.0 Prototype](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0) as a public GitHub prerelease** at 2026-12-19T13:36:07Z. The `v1.0.0` Git tag resolves to the exact source archive baseline `1f65d5575e87f80b70cf9243bc2a682229fa13c9`. All 18 release assets are uploaded; their names and all 18 GitHub-reported SHA-256 digests match the locally recalculated hashes of the prepared flat release kit, with no missing or mismatched assets. [Machine-readable publication receipt](docs/qualification/public-release-v1.0.0.json).
+
+The publication decision supersedes earlier HOLD statements **only as a record of what was published**, not as evidence that any gate was resolved. Signing/notarisation, third-party redistribution compliance, independent cryptographic security review and ordinary consumer installation scope remain open. The prerelease assets are unchanged qualified prototype bytes; the in-package checklist and older reports retain their original historical snapshots. Python registry publication and the Go submodule version tag have not been performed.
+
+
 Dr. Ralph Clayton · VTM Labs · Apache-2.0 · 18 December 2026
 
 **Functional candidate passed native packaging, public binary publication remains pending.** The original cipher, file format and mathematical reference are unchanged. The previous 46.0.4 backend is a historical control, not the distribution backend. The candidate pins cryptography 51.0.1 and verifies the selected upstream wheel digest and installed payload match.
@@ -65,7 +72,7 @@ The physical 32 GiB test for this modernised runtime has completed: **PASS**. In
 
 Lean: [128 MiB stack build](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733), [1 GiB stack attempt](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335540106), [verbatim prefix diagnostic](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335947090), [stricter recursion limit diagnostic](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50336415633). Historical legacy-toolchain diagnostic: the full build exited 134 in Gold168.Basic, and the prefix diagnostic captured kernel deep recursion on the first bounded-check definition. No proof statements, tactics, original cipher or frozen source were changed.
 
-Public binary publication remains HOLD: Windows installed acceptance has passed, but the separately undocumented manual environment/uninstall details, consumer clean-machine scope beyond the now-passed hosted Linux/macOS installation tests, redistribution notice reconciliation, independent cryptographic/security review, signing/authenticity, formalisation and final distribution decisions remain open. The native package artifacts are temporary acceptance candidates; no release tag or package-registry publication is implied.
+At that historical checkpoint, public binary publication remained on HOLD: Windows installed acceptance had passed, but the separately undocumented manual environment/uninstall details, consumer clean-machine scope beyond the now-passed hosted Linux/macOS installation tests, redistribution notice reconciliation, independent cryptographic/security review, signing/authenticity, formalisation and final distribution decisions remain open. The native package artifacts are temporary acceptance candidates; no release tag or package-registry publication is implied.
 
 
 ## Remaining gate runner batch | 18 December 2026
@@ -78,7 +85,7 @@ Public binary publication remains HOLD: Windows installed acceptance has passed,
 - **Linux native notice comparison:** 25 of 27 top-level native shared-library files matched byte-for-byte to installed Ubuntu package files; corresponding 23 unique vendor notices retained under [Linux notice evidence](docs/qualification/linux-native-notices/). Each matching file SHA-256 and notice hash independently checked against the candidate and receipt. The two unmatched items were the CFFI extension and CPython shared library, whose separate Python distribution notices/provenance still require reconciliation. This is evidence collection, not final legal clearance.
 - **Lean:** the newer pinned Lean 4.37.0 installed successfully but the first action stopped before proof compilation because the staging Lake manifest was absent. [Isolated retry with an explicit empty dependency manifest](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50396663470) was launched; no proof statements changed. This retry and the subsequent expanded audit passed; see the successor record below.
 
-Independent security review, full platform redistribution notices, signing/authenticity and final public distribution gates remain open. Formalisation was later qualified as recorded below. No final releases or SDK registry versions were published.
+Independent security review, full platform redistribution notices, signing/authenticity and final public distribution gates remain open. Formalisation was later qualified as recorded below. At that checkpoint, no GitHub release or SDK registry version had been published.
 
 
 ## Full formalisation and runtime provenance | 18 December 2026
@@ -90,11 +97,11 @@ Independent security review, full platform redistribution notices, signing/authe
 - [Upstream notice provenance](docs/qualification/runtime-provenance/upstream/upstream-notice-provenance.json): seven upstream tagged blobs verified by Git SHA-1, including official CPython 3.14.11, OpenSSL 3.5.10, Tcl 9.0.5 and Tk 9.0.5 licence texts plus CPython build configuration sources. These notices are evidence, not a modification to the frozen candidate or a completed licence clearance. Associated-source obligations, final in-package notice placement and Microsoft redistribution terms still require completion.
 - [Native inventory and notices](docs/qualification/runtime-provenance/). The candidate binary hashes remain unchanged. 
 
-**Disposition:** Formalisation gate PASS for the stated 61 theorems and identified assumptions. Linux and macOS scoped native provenance PASS at their respective byte/section levels. Windows Microsoft redistributable byte provenance and distribution rights remain open. Independent cryptographic review, final redistribution compliance, ordinary consumer installation scope and signing/authenticity remain gates; unsigned macOS Gatekeeper rejection is documented. Public release and registry publication are HOLD.
+**Disposition:** Formalisation gate PASS for the stated 61 theorems and identified assumptions. Linux and macOS scoped native provenance PASS at their respective byte/section levels. Windows Microsoft redistributable byte provenance and distribution rights remain open. Independent cryptographic review, final redistribution compliance, ordinary consumer installation scope and signing/authenticity remain gates; unsigned macOS Gatekeeper rejection is documented. At this historical checkpoint, public release and registry publication were on HOLD; see latest publication status above.
 
 ## Consolidated handoff
 
-[Verification run 50399391151](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50399391151) passed. [Source and SDK/developer kit artifact](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50399391151/artifacts/17272087895) has SHA-256 `6ba070473da6e892d6f791690d11f8d51b8edda3a5b1e17b3964157677877cfb`; downloaded artifact ZIP integrity and all 94 internal SHA-256 manifest entries independently checked. All six exact prior desktop packages and the qualified SDK archive were retrieved and rehashed, matching 7/7 expected hashes; [input receipt](docs/qualification/qualified-inputs-handoff.json). Source archive is pinned to `1f65d5575e87f80b70cf9243bc2a682229fa13c9`. Held application binaries were not duplicated. No final public release or SDK registry upload was performed.
+[Verification run 50399391151](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50399391151) passed. [Source and SDK/developer kit artifact](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50399391151/artifacts/17272087895) has SHA-256 `6ba070473da6e892d6f791690d11f8d51b8edda3a5b1e17b3964157677877cfb`; downloaded artifact ZIP integrity and all 94 internal SHA-256 manifest entries independently checked. All six exact prior desktop packages and the qualified SDK archive were retrieved and rehashed, matching 7/7 expected hashes; [input receipt](docs/qualification/qualified-inputs-handoff.json). Source archive is pinned to `1f65d5575e87f80b70cf9243bc2a682229fa13c9`. Held application binaries were not duplicated. No public release or SDK registry upload was performed in that handoff batch; the owner subsequently published the prototype as recorded above.
 
 ## Native SDK completion | 19 December 2026
 
@@ -107,5 +114,5 @@ All three supported platforms now have native functional SDK qualification: Wind
 - [macOS Python and Go acceptance](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50489909821/artifacts/17309723883)
 - [Machine-readable SDK completion receipt](docs/qualification/full-release-sdk-completion.json)
 
-The first macOS Python/Go job passed its Python tests but lacked a Go executable; a targeted retry provisioned pinned Go 1.26.12 and passed. Application binaries and the published candidate wheel bytes were unchanged. Signing/notarisation, final redistribution compliance and independent cryptographic security review remain open; the full release kit is prepared, not permanent public release publication.
+The first macOS Python/Go job passed its Python tests but lacked a Go executable; a targeted retry provisioned pinned Go 1.26.12 and passed. Application binaries and the published candidate wheel bytes were unchanged. Signing/notarisation, final redistribution compliance and independent cryptographic security review remain open; the full kit was prepared at this checkpoint and the owner subsequently published the prototype prerelease as recorded above.
 

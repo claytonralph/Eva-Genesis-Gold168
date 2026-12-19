@@ -1,0 +1,176 @@
+{
+  "schema": "gold168.public-release-verification.v1",
+  "release_id": 489115015,
+  "tag": "v1.0.0",
+  "release_title": "EVA-GENESIS GOLD168 1.0 Prototype",
+  "release_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0",
+  "published_at": "2026-12-19T13:36:07Z",
+  "draft": false,
+  "prerelease": true,
+  "source_tag_commit": "1f65d5575e87f80b70cf9243bc2a682229fa13c9",
+  "asset_count": 18,
+  "total_asset_bytes": 138258804,
+  "verification": {
+    "status": "PASS",
+    "method": "Compared GitHub Releases API SHA-256 asset digests to locally recalculated SHA-256 of exact prepared flat-release assets; all uploaded states verified, name membership exact; tag ref verified separately",
+    "matches": 18,
+    "missing": [],
+    "mismatches": [],
+    "scope": "Release metadata and digest comparison, not a second download or cryptographic security assessment."
+  },
+  "assets": [
+    {
+      "name": "GOLD168-1.0-Developer-Kit.zip",
+      "asset_id": 906118179,
+      "bytes": 588264,
+      "sha256": "bbeb35ef5e92100f146225a127bccb2c522afd2adbdd49778798c8af74ef6d06",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Developer-Kit.zip"
+    },
+    {
+      "name": "GOLD168-1.0-Documentation-and-Qualification.zip",
+      "asset_id": 906118174,
+      "bytes": 1240205,
+      "sha256": "8de38b13bb159b272973da62c9bee3a5975fe4593042914ea314ed87f45843af",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Documentation-and-Qualification.zip"
+    },
+    {
+      "name": "GOLD168-1.0-Linux-amd64.deb",
+      "asset_id": 906118185,
+      "bytes": 26459252,
+      "sha256": "0efd59858f4222638ff9193c4bc02ca410944097bf37a1963b7aabdfea940d2b",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Linux-amd64.deb"
+    },
+    {
+      "name": "GOLD168-1.0-Linux-x64-Portable.tar.gz",
+      "asset_id": 906118184,
+      "bytes": 33979746,
+      "sha256": "6f8198d363193bcc2adf4c42e0954f75e44e7597fb45b787bfa009cc2068e398",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Linux-x64-Portable.tar.gz"
+    },
+    {
+      "name": "GOLD168-1.0-macOS-arm64-Portable.tar.gz",
+      "asset_id": 906118172,
+      "bytes": 17062629,
+      "sha256": "5d52f3c47dae28101ecf83137392c779997eece0dabf6deb0a34fbf53ba4edca",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-macOS-arm64-Portable.tar.gz"
+    },
+    {
+      "name": "GOLD168-1.0-macOS-arm64.dmg",
+      "asset_id": 906118271,
+      "bytes": 19732250,
+      "sha256": "b3729abbbf2151233e9ed6c23e4f815b2ced7d0d76315239ccd2c941fd6f4eef",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-macOS-arm64.dmg"
+    },
+    {
+      "name": "GOLD168-1.0-Prototype-source.tar.gz",
+      "asset_id": 906118317,
+      "bytes": 4130252,
+      "sha256": "5a8a82b599830bb3c18cf7e9b0beea9e2542162bcbdf3c7ed9831d4288e9f0b2",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Prototype-source.tar.gz"
+    },
+    {
+      "name": "GOLD168-1.0-SDK.zip",
+      "asset_id": 906118455,
+      "bytes": 415868,
+      "sha256": "d6b8838bd912c92436013c67395bcbf50bc76baee7e32d5bb9661581b8ac4fbf",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-SDK.zip"
+    },
+    {
+      "name": "GOLD168-1.0-Windows-x64-Portable.zip",
+      "asset_id": 906118539,
+      "bytes": 18536886,
+      "sha256": "1d357ae29c6150be826f5f2cda99828c386e2fd04ae66534c237cee26140d1b3",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Windows-x64-Portable.zip"
+    },
+    {
+      "name": "GOLD168-1.0-Windows-x64-Setup.exe",
+      "asset_id": 906118587,
+      "bytes": 15774300,
+      "sha256": "21e1899f0a44d8a666535e0391b0face83d20690f3e0ff5e1783c1854cf22c9a",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Windows-x64-Setup.exe"
+    },
+    {
+      "name": "gold168-1.0.0-py3-none-any.whl",
+      "asset_id": 906118618,
+      "bytes": 156797,
+      "sha256": "a86d6aef3bbf7e29be42550990e06af4618f0736e77a5572d1cc4ca5afe1ae78",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-1.0.0-py3-none-any.whl"
+    },
+    {
+      "name": "gold168-1.0.0.tar.gz",
+      "asset_id": 906118678,
+      "bytes": 158198,
+      "sha256": "8187d4b7e74e59197f8ca4b7d0a6d42ca280d1005b94be23c4ad1ead0d25b021",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-1.0.0.tar.gz"
+    },
+    {
+      "name": "gold168-go-v1.0.0-source.zip",
+      "asset_id": 906118699,
+      "bytes": 6701,
+      "sha256": "371e630e95d0c80e2f489c66ac2b3dbf080d4abc665ea46f0192e3d9105f72c5",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-go-v1.0.0-source.zip"
+    },
+    {
+      "name": "LICENSE",
+      "asset_id": 906118724,
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/LICENSE"
+    },
+    {
+      "name": "PUBLICATION-CHECKLIST.md",
+      "asset_id": 906118733,
+      "bytes": 2183,
+      "sha256": "8c2ba60f20301c062f3e904c6216ee34550d5b83edcf9644ac3d825c06cd376f",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/PUBLICATION-CHECKLIST.md"
+    },
+    {
+      "name": "RELEASE-NOTES.md",
+      "asset_id": 906118739,
+      "bytes": 1718,
+      "sha256": "dacd3378fdfe8958841cd145c8a51675b5cc144e8a451a77b708b2c33ad69a46",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/RELEASE-NOTES.md"
+    },
+    {
+      "name": "SECURITY.md",
+      "asset_id": 906118759,
+      "bytes": 593,
+      "sha256": "ca8da63a9552eb18e24b0bf6a3516ae45755f07be9245531919d8c2aa0897bd5",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/SECURITY.md"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "asset_id": 906118767,
+      "bytes": 1604,
+      "sha256": "f872b8261742eb249cc268cbade32d4c65dd1cd39c2254d97f431ee36894634c",
+      "upload_state": "uploaded",
+      "download_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/SHA256SUMS.txt"
+    }
+  ],
+  "remaining_gates": [
+    "Windows digital signing and macOS signing/notarisation",
+    "Third-party redistribution/associated-source and notice clearance",
+    "Independent cryptographic security review"
+  ],
+  "registry_publication": {
+    "pypi": "not performed",
+    "go_module_subdirectory_tag": "not published"
+  }
+}

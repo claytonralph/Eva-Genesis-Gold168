@@ -6,19 +6,43 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-c8a65a?style=flat-square" alt="Apache 2.0"></a>
-  <a href="#gold168-desktop"><img src="https://img.shields.io/badge/GOLD168-1.0%20Prototype-c8a65a?style=flat-square" alt="1.0 Prototype"></a>
+  <a href="https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0%20Prototype-c8a65a?style=flat-square" alt="Public v1.0.0 prototype prerelease"></a>
   <a href="#developer-sdk"><img src="https://img.shields.io/badge/SDK-Python%20%7C%20Go%20%7C%20C-263c55?style=flat-square" alt="Python, Go, C SDKs"></a>
   <a href="desktop/docs/GOLD168-WHITE-PAPER.pdf"><img src="https://img.shields.io/badge/White%20paper-PDF-c8a65a?style=flat-square" alt="White paper"></a>
   <a href="https://github.com/claytonralph/Eva-Genesis-Gold168/actions"><img src="https://github.com/claytonralph/Eva-Genesis-Gold168/actions/workflows/native-qualification.yml/badge.svg" alt="Native qualification workflow status"></a>
 </p>
 
 <p align="center">
-  <a href="#gold168-desktop">Desktop</a> · <a href="#architecture">Technology</a> · <a href="#developer-sdk">SDK</a> · <a href="#scientific-research">Research</a> · <a href="#engineering-evidence">Evidence</a> · <a href="#build-and-qualification">Build</a> · <a href="#vtm-labs-ecosystem">Ecosystem</a> · <a href="#support-vtm-labs">Donate</a>
+  <a href="#downloads">Downloads</a> · <a href="#gold168-desktop">Desktop</a> · <a href="#architecture">Technology</a> · <a href="#developer-sdk">SDK</a> · <a href="#scientific-research">Research</a> · <a href="#engineering-evidence">Evidence</a> · <a href="#build-and-qualification">Build</a> · <a href="#vtm-labs-ecosystem">Ecosystem</a> · <a href="#support-vtm-labs">Donate</a>
 </p>
 
 **GOLD168 is an experimental symmetric cryptographic architecture and offline desktop file-encryption application, with a 168-bit block permutation, three round profiles and a hybrid authenticated file container.** The project brings together mathematical specifications, reproducible reference implementations, developer SDKs and a graphical application for practical evaluation.
 
 Original architecture, invention and development: **Dr. Ralph Clayton | [VTM Labs](https://vtmlabs.top/)**.
+
+## Downloads
+
+**[GOLD168 1.0 Prototype (v1.0.0)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0) is publicly available on GitHub**, released on 19 December 2026 as a prototype prerelease. All 18 uploaded release assets match the prepared distribution byte-for-byte according to GitHub's SHA-256 digests and the locally calculated hashes.
+
+| Platform | Installer | Portable application |
+| --- | --- | --- |
+| Windows x64 | [Graphical installer (.exe)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Windows-x64-Setup.exe) | [Portable ZIP](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Windows-x64-Portable.zip) |
+| Linux x86-64 | [Debian package (.deb)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Linux-amd64.deb) | [Portable tar.gz](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Linux-x64-Portable.tar.gz) |
+| macOS ARM64 (Apple Silicon) | [Disk image (.dmg)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-macOS-arm64.dmg) | [Portable tar.gz](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-macOS-arm64-Portable.tar.gz) |
+
+| Developer and research downloads | Contents |
+| --- | --- |
+| [Complete SDK package](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-SDK.zip) | Python, Go and native C SDKs for the supported targets |
+| [Developer kit](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Developer-Kit.zip) | SDK source, reference vectors, integration guides, examples and white paper |
+| [Python wheel](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-1.0.0-py3-none-any.whl) · [Python sdist](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-1.0.0.tar.gz) | Python SDK and CLI 1.0.0 |
+| [Go module source](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-go-v1.0.0-source.zip) | Go adapter for the installed Python SDK |
+| [Complete source archive](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Prototype-source.tar.gz) | Immutable release source at tag `v1.0.0` |
+| [Documentation and qualification evidence](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Documentation-and-Qualification.zip) | White paper, receipts, runtime notices and test records |
+| [SHA-256 checksums](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/SHA256SUMS.txt) | Integrity hashes for the 17 other release assets |
+
+[Release notes](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/RELEASE-NOTES.md) · [All 18 release assets](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0) · [Published release verification record](docs/qualification/public-release-v1.0.0.json)
+
+The downloads are the exact functionally qualified prototype binaries. Windows signing and macOS notarisation remain open; the unsigned macOS candidate was rejected by Gatekeeper. The public prerelease does not establish independent cryptographic security or complete third-party redistribution clearance. See [SECURITY.md](SECURITY.md).
 
 ## GOLD168 desktop
 
@@ -42,22 +66,20 @@ Original architecture, invention and development: **Dr. Ralph Clayton | [VTM Lab
 <tr><td align="center"><b>Fixture laboratory</b></td><td align="center"><b>Qualification workspace</b></td></tr>
 </table>
 
-### Availability
+### Platform qualification
 
-This is the public **source repository** for GOLD168 1.0 Prototype. Native release-candidate applications were rebuilt on standard public GitHub-hosted runners with CPython 3.14.11, PyInstaller 6.22.3 and the hash-pinned cryptography 51.0.1 backend. The Windows graphical installer and portable bundle, Linux DEB and portable bundle, and macOS ARM64 DMG and portable bundle passed automated functional qualification. The artifacts below are genuine, temporary GitHub Actions outputs for acceptance testing, **not a published release**.
+Native applications were built on standard public GitHub-hosted runners with CPython 3.14.11, PyInstaller 6.22.3 and the hash-pinned cryptography 51.0.1 backend. The released installers and portable archives preserve those exact qualified bytes.
 
-| Platform | Candidate artifact | Qualification |
-| --- | --- | --- |
-| Windows x64 | [Graphical installer + portable ZIP](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733/artifacts/17244760105) | Native and installed GUI: 900/900 vectors, 25/25 checks; 184/184 installed file hashes |
-| Linux x64 | [DEB + portable tar.gz](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733/artifacts/17244068005) | Native, relocated and installed DEB qualification; launcher and uninstall passed |
-| macOS ARM64 | [DMG + portable tar.gz](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733/artifacts/17243943414) | Native, mounted and user Applications installation; LaunchServices and removal passed (unsigned) |
-| SDKs | [Python wheel/sdist and Linux C distribution evidence](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50331440522/artifacts/17241029630) | Python desktop interoperability, Go adapter tests and C static/shared consumer tests |
+| Platform | Functional qualification |
+| --- | --- |
+| Windows x64 | 900/900 vectors, 25/25 installed checks, 184/184 installed file hashes; user-confirmed graphical installation and operation |
+| Linux x64 | 900/900 vectors, 25/25 installed checks, relocated and installed DEB qualification; launcher and uninstall passed |
+| macOS ARM64 | 900/900 vectors, 25/25 installed checks, mounted DMG, user Applications installation, LaunchServices and removal passed; unsigned |
+| SDKs | Python, Go and C native functional qualification passed on Windows x64, Linux x64 and macOS ARM64 |
 
-[Windows graphical installer acceptance kit](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50336254971/artifacts/17244652347) (download and extract; use a clean standard-user test machine; unsigned candidate, not a release).
+The [native build run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733), [Windows acceptance kit](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50336254971/artifacts/17244652347) and [consolidated source/SDK handoff](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50399391151/artifacts/17272087895) remain historical qualification evidence. GitHub Actions artifacts may expire; use the [published release downloads](#downloads) for distribution.
 
-[Consolidated source and SDK/developer-kit candidate handoff](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50399391151/artifacts/17272087895) (SHA-256 verified; 94/94 internal files checked, all six application assets and SDK archive independently rehashed; application files remain at the platform links above).
-
-[Exact candidate qualification record](RELEASE-CANDIDATE-QUALIFICATION.md). GitHub Actions artifacts expire and may require a signed-in GitHub account. Windows installed acceptance passed with user confirmation and verified receipts; Linux and macOS also passed hosted installation/removal; consumer signing, remaining runtime security and redistribution review remain release gates.
+[Complete qualification record](RELEASE-CANDIDATE-QUALIFICATION.md) · [Publication verification](docs/qualification/public-release-v1.0.0.json)
 
 <p align="center">
   <a href="#run-from-source"><img src="https://img.shields.io/badge/Run-from%20source-c8a65a?style=for-the-badge" alt="Run from source"></a>
@@ -106,7 +128,14 @@ python -m pip install ./sdk/python
 python -m gold168 --help
 ```
 
-The Python SDK is available here as source. Registry publication is not configured.
+The qualified [Python wheel](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-1.0.0-py3-none-any.whl) and [source distribution](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-1.0.0.tar.gz) are downloadable from GitHub Releases. After downloading the wheel, install it with:
+
+```sh
+python -m pip install ./gold168-1.0.0-py3-none-any.whl
+python -m gold168 --help
+```
+
+PyPI publication has not been performed.
 
 ### Go
 
@@ -116,7 +145,7 @@ Install the Python SDK and set `GOLD168_PYTHON` to that interpreter. From `sdk/g
 go test -v ./...
 ```
 
-The Go adapter uses the Python CLI, not an independent cipher implementation. The repository module namespace is `github.com/claytonralph/Eva-Genesis-Gold168/sdk/go`. A versioned Go module requires a verified `sdk/go/v1.0.0` tag; registry availability is not yet claimed.
+The Go adapter uses the Python CLI, not an independent cipher implementation. The repository module namespace is `github.com/claytonralph/Eva-Genesis-Gold168/sdk/go`. [Download the Go source package](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-go-v1.0.0-source.zip) or use the repository directory with a local replace directive. A versioned Go module requires a separate verified `sdk/go/v1.0.0` tag; Go module registry availability is not yet claimed.
 
 ### C / CMake
 
@@ -128,7 +157,7 @@ cmake --build /path/to/build
 ctest --test-dir /path/to/build --output-on-failure
 ```
 
-The C module implements the raw-block reference; it is not the authenticated file container. See the [C SDK guide](sdk/c/README.md) for shared/static installation and external consumer builds.
+The C module implements the raw-block reference; it is not the authenticated file container. See the [C SDK guide](sdk/c/README.md) for shared/static installation and external consumer builds. The [published SDK bundle](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-SDK.zip) contains the qualified native C packages for all three target platforms; compatible external OpenSSL libraries are required.
 
 ## Scientific research
 
@@ -159,7 +188,7 @@ Dr. Ralph Clayton · VTM Labs · 2026
   <img src="docs/media/gold168-evidence.svg" alt="Native candidate qualification: three platforms, 900 vectors per packaged build, 25 named checks, 1800 C comparisons" width="100%">
 </p>
 
-The current hosted candidate qualification is shown above. The [CPython 3.14.11 / PyInstaller 6.22.3 modernisation run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733) passed all three automated native package builds, independently verified portable manifests and the same GUI/vector gates. Windows/macOS now report stdlib OpenSSL 3.5.10; bundled Linux OpenSSL identifies Ubuntu source package revision 3.0.13-0ubuntu3.16. Windows installed acceptance now has a [verified receipt summary](docs/qualification/windows-acceptance-runtime314.json); the separately undocumented manual environment/uninstall details, consumer clean-machine scope beyond the hosted installs, signing, runtime notices and independent security review remain open. The upgraded runtime also passed the [physical 32 GiB generated-file qualification](docs/qualification/capacity-32gib-runtime314.json). Hosted control builds also passed: [Windows native run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/49627517687) (nine GUI suites, 900 vectors, 25 packaged checks, 1,069 portable files); [Linux/macOS native and SDK run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50330221901) (both native builds, Python SDK interoperability, two Go tests, four CMake tests and 1,800 C comparisons). The latter run also successfully tested the candidate cryptography 51.0.1 backend on original source. Lean setup failed before compilation. The upgraded 51.0.1 candidate then passed the native application build and packaging jobs for all three target platforms, and the updated SDK qualification. The [physical 32 GiB Linux generated-file test](docs/qualification/capacity-32gib-candidate.json) passed (sparse input, fully written ciphertext and restored output; source and restored SHA-256 matched). Dedicated Lean diagnostics identified kernel deep recursion at the initial bounded-check definitions and a stack overflow in `Gold168.Basic`, even with increased stack and a stricter recursion limit; the legacy compiler attempts were superseded by the successful Lean 4.37.0 full proof build and 61-theorem axiom audit. These are functional, not security, results. See the [repository validation record](REPOSITORY-VALIDATION.md), [desktop qualification report](desktop/QUALIFICATION_REPORT.md) and [GUI qualification](desktop/GUI_FINAL_QUALIFICATION.md) for scope and historical evidence.
+The hosted qualification evidence for the released prototype is shown above. The [CPython 3.14.11 / PyInstaller 6.22.3 modernisation run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733) passed all three automated native package builds, independently verified portable manifests and the same GUI/vector gates. Windows/macOS now report stdlib OpenSSL 3.5.10; bundled Linux OpenSSL identifies Ubuntu source package revision 3.0.13-0ubuntu3.16. Windows installed acceptance now has a [verified receipt summary](docs/qualification/windows-acceptance-runtime314.json); the separately undocumented manual environment/uninstall details, consumer clean-machine scope beyond the hosted installs, signing, runtime notices and independent security review remain open. The upgraded runtime also passed the [physical 32 GiB generated-file qualification](docs/qualification/capacity-32gib-runtime314.json). Hosted control builds also passed: [Windows native run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/49627517687) (nine GUI suites, 900 vectors, 25 packaged checks, 1,069 portable files); [Linux/macOS native and SDK run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50330221901) (both native builds, Python SDK interoperability, two Go tests, four CMake tests and 1,800 C comparisons). The latter run also successfully tested the candidate cryptography 51.0.1 backend on original source. Lean setup failed before compilation. The upgraded 51.0.1 candidate then passed the native application build and packaging jobs for all three target platforms, and the updated SDK qualification. The [physical 32 GiB Linux generated-file test](docs/qualification/capacity-32gib-candidate.json) passed (sparse input, fully written ciphertext and restored output; source and restored SHA-256 matched). Dedicated Lean diagnostics identified kernel deep recursion at the initial bounded-check definitions and a stack overflow in `Gold168.Basic`, even with increased stack and a stricter recursion limit; the legacy compiler attempts were superseded by the successful Lean 4.37.0 full proof build and 61-theorem axiom audit. These are functional, not security, results. See the [repository validation record](REPOSITORY-VALIDATION.md), [desktop qualification report](desktop/QUALIFICATION_REPORT.md) and [GUI qualification](desktop/GUI_FINAL_QUALIFICATION.md) for scope and historical evidence.
 
 ## Native SDK completion | 19 December 2026
 
@@ -172,13 +201,13 @@ All three supported platforms now have native functional SDK qualification: Wind
 - [macOS Python and Go acceptance](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50489909821/artifacts/17309723883)
 - [Machine-readable SDK completion receipt](docs/qualification/full-release-sdk-completion.json)
 
-The first macOS Python/Go job passed its Python tests but lacked a Go executable; a targeted retry provisioned pinned Go 1.26.12 and passed. Application binaries and the published candidate wheel bytes were unchanged. Signing/notarisation, final redistribution compliance and independent cryptographic security review remain open; the full release kit is prepared, not permanent public release publication.
+The first macOS Python/Go job passed its Python tests but lacked a Go executable; a targeted retry provisioned pinned Go 1.26.12 and passed. Application binaries and the published candidate wheel bytes were unchanged. Signing/notarisation, final redistribution compliance and independent cryptographic security review remain open. The owner published the prototype prerelease on 19 December 2026; the release asset verification is recorded separately.
 
 ### Latest formalisation and runtime provenance
 
 - [Lean 4.37.0 full axiom audit](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50398004552): all 61 original named theorems compiled and passed audit; 46 use only standard kernel axioms, 15 use compiler-dependent native computation. No `sorryAx`. [Audit evidence](docs/qualification/lean-437/axioms-all.json).
 - [Runtime provenance](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50397780937) and [native follow-up](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50398448937): 68/68 scoped Linux native files match the pinned Python/wheel or Ubuntu provider bytes; 50/50 scoped macOS ARM64 native files match all file-backed Mach-O section contents (not whole-file identity); Windows 26/70 full-byte matches, with 44 Microsoft runtime files not yet matched to exact redistribution sources.
-- [Upstream notices](docs/qualification/runtime-provenance/): verified upstream OpenSSL 3.5.10, Tcl/Tk 9.0.5 and CPython 3.14.11 licence text provenance. Final bundled notice placement, corresponding-source obligations and Microsoft redistribution rights remain open. Signing, independent cryptographic review and final publication remain on hold.
+- [Upstream notices](docs/qualification/runtime-provenance/): verified upstream OpenSSL 3.5.10, Tcl/Tk 9.0.5 and CPython 3.14.11 licence text provenance. Final bundled notice placement, corresponding-source obligations and Microsoft redistribution rights remain open. Signing, independent cryptographic review and complete third-party redistribution clearance remain open; the public prototype prerelease is not final production clearance.
 
 ### Security and research scope
 
@@ -213,7 +242,7 @@ Open [GitHub Actions](https://github.com/claytonralph/Eva-Genesis-Gold168/action
 | Dependency | Updated backend migration pilot |
 | Lean | Mathematical formalisation compilation |
 
-All outputs are temporary CI artifacts, not published GitHub Releases. The release-candidate jobs pin and verify cryptography 51.0.1. The historical dependency pilot replays against the earlier source. Main is manually dispatched only; choose needed jobs explicitly. Native jobs use CPython 3.14.11 and PyInstaller 6.22.3 on standard public runners; historical SDK and dependency paths keep their qualified toolchains. GUI availability, runner storage and toolchain installation can affect results.
+Workflow outputs are temporary CI artifacts. The owner-published v1.0.0 prototype prerelease contains the separately verified distribution assets. The release-candidate jobs pin and verify cryptography 51.0.1. The historical dependency pilot replays against the earlier source. Main is manually dispatched only; choose needed jobs explicitly. Native jobs use CPython 3.14.11 and PyInstaller 6.22.3 on standard public runners; historical SDK and dependency paths keep their qualified toolchains. GUI availability, runner storage and toolchain installation can affect results.
 
 ### Repository structure
 
