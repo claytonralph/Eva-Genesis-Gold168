@@ -242,7 +242,7 @@ Open [GitHub Actions](https://github.com/claytonralph/Eva-Genesis-Gold168/action
 | Dependency | Updated backend migration pilot |
 | Lean | Mathematical formalisation compilation |
 
-Workflow outputs are temporary CI artifacts. The owner-published v1.0.0 prototype prerelease contains the separately verified distribution assets. The release-candidate jobs pin and verify cryptography 51.0.1. The historical dependency pilot replays against the earlier source. Main is manually dispatched only; choose needed jobs explicitly. Native jobs use CPython 3.14.11 and PyInstaller 6.22.3 on standard public runners; historical SDK and dependency paths keep their qualified toolchains. GUI availability, runner storage and toolchain installation can affect results.
+Workflow outputs are temporary CI artifacts. The owner-published v1.0.0 prototype prerelease contains the separately verified distribution assets. The release-candidate jobs pin and verify cryptography 51.0.1. The historical dependency pilot replays against the earlier source. Native builds remain manually dispatched; choose needed jobs explicitly. Changes to the main qualification workflow or its Lean audit helper automatically run the focused Lean gate, without rebuilding desktop packages. The workflow badge reflects the latest selected CI job set (the full release qualification evidence is linked above). Native jobs use CPython 3.14.11 and PyInstaller 6.22.3 on standard public runners; historical SDK and dependency paths keep their qualified toolchains. GUI availability, runner storage and toolchain installation can affect results.
 
 ### Repository structure
 
