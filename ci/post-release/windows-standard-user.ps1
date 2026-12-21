@@ -5,8 +5,9 @@ $summary=[ordered]@{schema='gold168.windows-standard-user-acceptance.v1';status=
 $install=$null
 $failure=$false
 function Stage([string]$name){ $summary.stages[$name]='PASS'; Write-Host "PASS $name" }
-function Run-Child([string]$exe,[string]$args,[int]$ms){
-    $p=Start-Process -FilePath $exe -ArgumentList $args -PassThru
+function Run-Child([string]$exe,[string]$arguments,[int]$ms){
+    if([string]::IsNullOrWhiteSpace($arguments)){throw "Missing command line for: $exe"}
+    $p=Start-Process -FilePath $exe -ArgumentList $arguments -PassThru
     if(-not $p.WaitForExit($ms)){Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue;throw "Timeout: $exe"}
     if($p.ExitCode -ne 0){throw "Exit $($p.ExitCode): $exe"}
 }
