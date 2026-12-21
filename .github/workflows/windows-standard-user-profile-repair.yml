@@ -1,0 +1,45 @@
+name: GOLD168 Windows standard-user profile repair
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/windows-standard-user-profile-repair.yml'
+      - 'ci/post-release/run-windows-standard-user.ps1'
+      - 'ci/post-release/windows-standard-user.ps1'
+      - 'ci/post-release/WindowsProfileSession.cs'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: gold168-windows-standard-user-profile-repair
+  cancel-in-progress: false
+jobs:
+  windows-standard-user:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Parse PowerShell harness and compile real profile helper
+        shell: pwsh
+        run: |
+          foreach ($file in @('ci/post-release/run-windows-standard-user.ps1','ci/post-release/windows-standard-user.ps1')) {
+            $tokens=$null; $errors=$null
+            [void][System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path $file),[ref]$tokens,[ref]$errors)
+            if ($errors.Count) { $errors | Format-List; throw "PowerShell syntax error in $file" }
+          }
+          Add-Type -Path ci/post-release/WindowsProfileSession.cs
+      - name: Run exact published installer with real local standard-user profile
+        shell: pwsh
+        run: ./ci/post-release/run-windows-standard-user.ps1
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: windows-standard-user-profile-repair-evidence
+          path: ${{ runner.temp }}/gold168-standard-user-evidence/
+          if-no-files-found: warn
+          retention-days: 30

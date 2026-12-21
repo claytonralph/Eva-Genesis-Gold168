@@ -1,7 +1,7 @@
 param([Parameter(Mandatory=$true)][string]$Work,[Parameter(Mandatory=$true)][string]$ExpectedSid)
 $ErrorActionPreference='Stop'
 $results=Join-Path $Work 'results'
-$summary=[ordered]@{schema='gold168.windows-standard-user-acceptance.v1';status='FAIL';scope='Hosted Windows Server 2025, fresh local standard user; silent installer, automated UI qualification, uninstall; not consumer graphical wizard or signing certification';stages=[ordered]@{}}
+$summary=[ordered]@{schema='gold168.windows-standard-user-acceptance.v1';status='FAIL';scope='Hosted Windows, real fresh local standard user; silent installer, automated UI qualification, uninstall; not consumer graphical wizard or signing certification';stages=[ordered]@{}}
 $install=$null
 $failure=$false
 function Stage([string]$name){ $summary.stages[$name]='PASS'; Write-Host "PASS $name" }
@@ -18,16 +18,35 @@ try{
     $summary.host=(Get-CimInstance Win32_OperatingSystem).Caption
     $summary.host_build=[Environment]::OSVersion.Version.ToString()
     $summary.standard_user=$true
-    $profileEntry=Get-ItemProperty "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList\$ExpectedSid"
+    $summary.userprofile_environment_before=$env:USERPROFILE
+    $profileKey="HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList\$ExpectedSid"
+    $summary.profile_registry_present=Test-Path $profileKey
+    $summary.profile_hive_loaded=Test-Path "Registry::HKEY_USERS\$ExpectedSid"
+    if(-not $summary.profile_registry_present -or -not $summary.profile_hive_loaded){throw 'Real Windows profile registry or user hive unavailable'}
+    $profileEntry=Get-ItemProperty $profileKey
     $profile=[Environment]::ExpandEnvironmentVariables($profileEntry.ProfileImagePath)
+    $knownProfile=[Environment]::GetFolderPath([Environment+SpecialFolder]::UserProfile)
     $local=[Environment]::GetFolderPath([Environment+SpecialFolder]::LocalApplicationData,[Environment+SpecialFolderOption]::Create)
+    $roaming=[Environment]::GetFolderPath([Environment+SpecialFolder]::ApplicationData,[Environment+SpecialFolderOption]::Create)
     $summary.profile_directory=$profile
+    $summary.known_profile_directory=$knownProfile
     $summary.local_application_data=$local
+    $summary.roaming_application_data=$roaming
+    if(-not $profile -or -not(Test-Path -LiteralPath $profile -PathType Container) -or -not(Test-Path -LiteralPath (Join-Path $profile 'NTUSER.DAT') -PathType Leaf) -or $knownProfile -ne $profile -or -not $local -or -not $local.StartsWith($profile+'\',[StringComparison]::OrdinalIgnoreCase) -or -not $roaming -or -not $roaming.StartsWith($profile+'\',[StringComparison]::OrdinalIgnoreCase)){throw 'Fresh real Windows user profile or known folders unavailable'}
+    # Credentialed process startup can inherit environment variables from the parent.
+    # Use only Windows-verified real profile and known-folder values, not synthetic paths.
+    $env:USERPROFILE=$profile
+    $env:LOCALAPPDATA=$local
+    $env:APPDATA=$roaming
+    $tempFolder=Join-Path $local 'Temp'
+    New-Item -ItemType Directory -Path $tempFolder -Force|Out-Null
+    $env:TEMP=$tempFolder
+    $env:TMP=$tempFolder
     $summary.userprofile_environment=$env:USERPROFILE
-    if(-not $profile -or -not (Test-Path $profile -PathType Container) -or -not $local -or -not $local.StartsWith($profile+'\',[StringComparison]::OrdinalIgnoreCase)){throw 'Fresh user profile unavailable'}
     $env:PATH="$env:SystemRoot\System32;$env:SystemRoot"
     Remove-Item Env:PYTHONHOME,Env:PYTHONPATH -ErrorAction SilentlyContinue
     $summary.external_python_on_restricted_path=[bool](Get-Command python.exe -ErrorAction SilentlyContinue)
+    if($summary.external_python_on_restricted_path){throw 'Unexpected external Python on restricted path'}
     Stage 'standard_user_and_restricted_path'
     $install=Join-Path $local 'Programs\VTM Labs\GOLD168'
     if(Test-Path $install){throw 'Pre-existing installation'}
@@ -58,6 +77,7 @@ try{
     Run-Child $exe "--qualification-report $report" 240000
     $q=Get-Content $report -Raw|ConvertFrom-Json
     if($q.status -ne 'PASS' -or -not $q.packaged -or $q.checks.Count -ne 25 -or @($q.checks|Where-Object {$_.pass -ne $true}).Count -ne 0 -or $q.fixture_results.passed -ne 900 -or $q.fixture_results.failed -ne 0){throw 'Packaged qualification failed'}
+    if(@($q.fixture_results.results).Count -ne 900 -or @($q.fixture_results.results|Select-Object -ExpandProperty id -Unique).Count -ne 900 -or @($q.fixture_results.results|Where-Object {$_.passed -ne $true}).Count -ne 0){throw 'Fixture receipt membership or individual outcomes invalid'}
     $summary.named_checks=$q.checks.Count
     $summary.fixture_passed=$q.fixture_results.passed
     Stage 'automated_installed_gui_qualification'

@@ -1,49 +1,81 @@
 $ErrorActionPreference='Stop'
-$work=Join-Path $env:PUBLIC ('G168-'+$env:GITHUB_RUN_ID)
+$work=Join-Path $env:PUBLIC ('G168-'+$env:GITHUB_RUN_ID+'-'+$env:GITHUB_RUN_ATTEMPT)
 $art=Join-Path $env:RUNNER_TEMP 'gold168-standard-user-evidence'
-New-Item -ItemType Directory -Path $work,$art,(Join-Path $work 'results') -Force | Out-Null
+$results=Join-Path $work 'results'
+New-Item -ItemType Directory -Path $work,$art,$results -Force | Out-Null
 $user='g168qa'+$env:GITHUB_RUN_ATTEMPT
 $password=[Guid]::NewGuid().ToString('N')+'aA1!'
 $secure=ConvertTo-SecureString $password -AsPlainText -Force
 $account="$env:COMPUTERNAME\$user"
 $created=$false
+$heldProfile=$null
+$start=Get-Date
+$diagnostic=[ordered]@{schema='gold168.windows-profile-launch.v2';host=(Get-CimInstance Win32_OperatingSystem).Caption;launch='direct credentialed process with real profile loading';status='FAIL'}
 try {
     python -B ci/post-release/download.py $work GOLD168-1.0-Windows-x64-Setup.exe GOLD168-1.0-Windows-x64-Portable.zip
     if($LASTEXITCODE -ne 0){throw 'Asset verification failed'}
+    $diagnostic.release_asset_hashes_verified=$true
     Expand-Archive -LiteralPath (Join-Path $work 'GOLD168-1.0-Windows-x64-Portable.zip') -DestinationPath (Join-Path $work 'portable')
     Copy-Item ci/post-release/windows-standard-user.ps1 (Join-Path $work 'test.ps1')
     $localUser=New-LocalUser -Name $user -Password $secure -Description 'Disposable GOLD168 runner test account'
     $created=$true
+    $sid=$localUser.SID.Value
+    $diagnostic.target_sid=$sid
     $usersGroup=Get-LocalGroup -SID 'S-1-5-32-545'
-    if(-not @(Get-LocalGroupMember -Group $usersGroup.Name|Where-Object {$_.SID -eq $localUser.SID}).Count){
+    if(-not @(Get-LocalGroupMember -Group $usersGroup.Name|Where-Object {$_.SID.Value -eq $sid}).Count){
         Add-LocalGroupMember -Group $usersGroup.Name -Member $account
     }
-    & icacls $work /grant "$($account):(OI)(CI)M" /T /Q | Out-Null
+    $adminsGroup=Get-LocalGroup -SID 'S-1-5-32-544'
+    if(@(Get-LocalGroupMember -Group $adminsGroup.Name|Where-Object {$_.SID.Value -eq $sid}).Count){throw 'Disposable account unexpectedly belongs to Administrators'}
+    $diagnostic.not_admin_group_member=$true
+    & icacls $work /grant "$($account):(OI)(CI)RX" /T /Q | Out-Null
     if($LASTEXITCODE -ne 0){throw 'Test directory ACL failed'}
+    & icacls $results /grant "$($account):(OI)(CI)M" /T /Q | Out-Null
+    if($LASTEXITCODE -ne 0){throw 'Results directory ACL failed'}
+    # Keep the profile loaded across the child process. If native profile loading
+    # is unavailable on a hosted image, let credentialed logon attempt it itself.
+    try {
+        Add-Type -Path ci/post-release/WindowsProfileSession.cs
+        $heldProfile=[Gold168ProfileSession]::new($user,$env:COMPUTERNAME,$password)
+        $diagnostic.explicit_profile_load='PASS'
+        Write-Host 'Real user profile loaded with Windows userenv API.'
+    } catch {
+        $diagnostic.explicit_profile_load='FAIL'
+        $diagnostic.explicit_profile_error=$_.Exception.Message
+        Write-Warning "Explicit profile load failed; direct logon will make its own profile attempt: $($_.Exception.Message)"
+    }
+    $profileKey="HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList\$sid"
+    $diagnostic.profile_registry_before_launch=Test-Path $profileKey
+    $diagnostic.profile_hive_before_launch=Test-Path "Registry::HKEY_USERS\$sid"
+    $credential=New-Object System.Management.Automation.PSCredential($account,$secure)
     $exe="$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe"
-    $args="-NoLogo -NoProfile -NonInteractive -ExecutionPolicy Bypass -File $work\test.ps1 -Work $work -ExpectedSid $($localUser.SID.Value)"
-    $taskName="GOLD168-QA-$env:GITHUB_RUN_ID"
-    $action=New-ScheduledTaskAction -Execute $exe -Argument $args -WorkingDirectory $work
-    $settings=New-ScheduledTaskSettingsSet -ExecutionTimeLimit (New-TimeSpan -Minutes 12)
-    Register-ScheduledTask -TaskName $taskName -Action $action -Settings $settings -User $account -Password $password -RunLevel Limited -Force | Out-Null
-    Start-ScheduledTask -TaskName $taskName
-    $deadline=(Get-Date).AddMinutes(13)
-    do{
-        Start-Sleep -Seconds 3
-        $task=Get-ScheduledTask -TaskName $taskName
-        $info=Get-ScheduledTaskInfo -TaskName $taskName
-    }while((Get-Date) -lt $deadline -and ($task.State -eq 'Running' -or ($info.LastRunTime -lt (Get-Date).AddMinutes(-14))))
-    if($task.State -eq 'Running'){Stop-ScheduledTask -TaskName $taskName;throw 'Scheduled standard user acceptance timed out'}
-    $info|Select-Object LastRunTime,LastTaskResult|ConvertTo-Json|Set-Content (Join-Path $work 'results\task-result.json')
-    $report=Get-Content (Join-Path $work 'results\summary.json') -Raw|ConvertFrom-Json
+    $args="-NoLogo -NoProfile -NonInteractive -ExecutionPolicy RemoteSigned -File `"$work\test.ps1`" -Work `"$work`" -ExpectedSid $sid"
+    $p=Start-Process -FilePath $exe -ArgumentList $args -Credential $credential -LoadUserProfile -WorkingDirectory $work -RedirectStandardOutput (Join-Path $results 'stdout.log') -RedirectStandardError (Join-Path $results 'stderr.log') -PassThru
+    $diagnostic.child_pid=$p.Id
+    if(-not $p.WaitForExit(720000)){Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue;throw 'Standard user acceptance process timed out'}
+    $diagnostic.child_exit_code=$p.ExitCode
+    $reportPath=Join-Path $results 'summary.json'
+    if(-not(Test-Path -LiteralPath $reportPath)){throw "Child exited $($p.ExitCode) without an acceptance receipt; inspect stdout/stderr"}
+    $report=Get-Content $reportPath -Raw|ConvertFrom-Json
     $report|ConvertTo-Json -Depth 8|Write-Host
-    if($info.LastTaskResult -ne 0 -or $report.status -ne 'PASS'){throw 'Standard user acceptance did not pass'}
-}catch{
-    $_.Exception.Message|Set-Content (Join-Path $work 'results\parent-error.txt')
+    if($p.ExitCode -ne 0 -or $report.status -ne 'PASS'){throw 'Standard user acceptance did not pass'}
+    $diagnostic.status='PASS'
+} catch {
+    $diagnostic.error=$_.Exception.Message
     throw
-}finally{
-    if($taskName){Unregister-ScheduledTask -TaskName $taskName -Confirm:$false -ErrorAction SilentlyContinue}
-    Copy-Item (Join-Path $work 'results\*') -Destination $art -Recurse -Force -ErrorAction SilentlyContinue
-    if($created){Remove-LocalUser -Name $user -ErrorAction SilentlyContinue}
+} finally {
+    if($heldProfile){
+        try {$heldProfile.Dispose();$diagnostic.profile_unload='PASS'}catch{$diagnostic.profile_unload='FAIL';$diagnostic.profile_unload_error=$_.Exception.Message}
+    }
+    if($created){
+        $diagnostic.profile_registry_after_launch=Test-Path "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList\$($localUser.SID.Value)"
+        try {
+            $events=@(Get-WinEvent -FilterHashtable @{LogName='Application';ProviderName='Microsoft-Windows-User Profiles Service';StartTime=$start} -ErrorAction Stop | Select-Object -First 30 TimeCreated,Id,LevelDisplayName,Message)
+            $events|ConvertTo-Json -Depth 4|Set-Content -Encoding UTF8 (Join-Path $results 'profile-events.json')
+        }catch{$diagnostic.profile_event_collection=$_.Exception.Message}
+        try {Remove-LocalUser -Name $user -ErrorAction Stop;$diagnostic.test_account_removed=$true}catch{$diagnostic.test_account_removed=$false;$diagnostic.cleanup_error=$_.Exception.Message}
+    }
+    $diagnostic|ConvertTo-Json -Depth 6|Set-Content -Encoding UTF8 (Join-Path $results 'launch-diagnostics.json')
+    Copy-Item (Join-Path $results '*') -Destination $art -Recurse -Force -ErrorAction Stop
     $password=$null
 }
