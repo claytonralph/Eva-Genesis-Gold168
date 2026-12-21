@@ -26,6 +26,18 @@ try{
     $profileEntry=Get-ItemProperty $profileKey
     $profile=[Environment]::ExpandEnvironmentVariables($profileEntry.ProfileImagePath)
     $knownProfile=[Environment]::GetFolderPath([Environment+SpecialFolder]::UserProfile)
+    $summary.profile_directory=$profile
+    $summary.known_profile_directory=$knownProfile
+    if(-not $profile -or -not(Test-Path -LiteralPath $profile -PathType Container) -or $knownProfile -ne $profile){throw 'Profile registry and native UserProfile folder disagree'}
+    # Set USERPROFILE before Windows expands per-user known-folder registry values.
+    # This is the actual loaded profile, independently checked above.
+    $env:USERPROFILE=$profile
+    $env:USERNAME=$identity.Name.Split('\')[-1]
+    $env:USERDOMAIN=$identity.Name.Split('\')[0]
+    $env:HOMEDRIVE=[IO.Path]::GetPathRoot($profile).TrimEnd('\')
+    $env:HOMEPATH=$profile.Substring($env:HOMEDRIVE.Length)
+    $summary.local_environment_before=$env:LOCALAPPDATA
+    $summary.roaming_environment_before=$env:APPDATA
     $local=[Environment]::GetFolderPath([Environment+SpecialFolder]::LocalApplicationData,[Environment+SpecialFolderOption]::Create)
     $roaming=[Environment]::GetFolderPath([Environment+SpecialFolder]::ApplicationData,[Environment+SpecialFolderOption]::Create)
     $summary.profile_directory=$profile

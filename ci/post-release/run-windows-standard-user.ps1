@@ -50,7 +50,26 @@ try {
     $credential=New-Object System.Management.Automation.PSCredential($account,$secure)
     $exe="$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe"
     $args="-NoLogo -NoProfile -NonInteractive -ExecutionPolicy RemoteSigned -File `"$work\test.ps1`" -Work `"$work`" -ExpectedSid $sid"
-    $p=Start-Process -FilePath $exe -ArgumentList $args -Credential $credential -LoadUserProfile -WorkingDirectory $work -RedirectStandardOutput (Join-Path $results 'stdout.log') -RedirectStandardError (Join-Path $results 'stderr.log') -PassThru
+    # Start-Process with alternate credentials otherwise inherits runneradmin's environment.
+    # Ask Windows for the actual authenticated user's environment block, while the
+    # genuine profile is held open. Only transfer identity/profile settings.
+    $userEnvironment=@{}
+    if($heldProfile){
+        $nativeEnvironment=$heldProfile.GetUserEnvironment()
+        foreach($key in @('USERPROFILE','USERNAME','USERDOMAIN','USERDOMAIN_ROAMINGPROFILE','HOMEDRIVE','HOMEPATH','APPDATA','LOCALAPPDATA','TEMP','TMP')){
+            if($nativeEnvironment.ContainsKey($key)){$userEnvironment[$key]=$nativeEnvironment[$key]}
+        }
+        $diagnostic.native_userprofile=$userEnvironment['USERPROFILE']
+        $diagnostic.native_localappdata=$userEnvironment['LOCALAPPDATA']
+        $diagnostic.native_appdata=$userEnvironment['APPDATA']
+        $entry=Get-ItemProperty $profileKey
+        $realProfile=[Environment]::ExpandEnvironmentVariables($entry.ProfileImagePath)
+        if(-not $userEnvironment['USERPROFILE'] -or $userEnvironment['USERPROFILE'] -ne $realProfile){throw 'Native environment does not belong to the loaded account'}
+    }
+    $userEnvironment['PATH']="$env:SystemRoot\System32;$env:SystemRoot"
+    $userEnvironment['PYTHONHOME']=$null
+    $userEnvironment['PYTHONPATH']=$null
+    $p=Start-Process -FilePath $exe -ArgumentList $args -Credential $credential -LoadUserProfile -WorkingDirectory $work -Environment $userEnvironment -RedirectStandardOutput (Join-Path $results 'stdout.log') -RedirectStandardError (Join-Path $results 'stderr.log') -PassThru
     $diagnostic.child_pid=$p.Id
     if(-not $p.WaitForExit(720000)){Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue;throw 'Standard user acceptance process timed out'}
     $diagnostic.child_exit_code=$p.ExitCode

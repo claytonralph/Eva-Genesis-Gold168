@@ -1,6 +1,7 @@
 // Native profile lifecycle for a disposable CI-only local user.
 using System;
 using System.ComponentModel;
+using System.Collections.Generic;
 using System.Runtime.InteropServices;
 
 public sealed class Gold168ProfileSession : IDisposable
@@ -23,6 +24,24 @@ public sealed class Gold168ProfileSession : IDisposable
     [DllImport("advapi32.dll", CharSet=CharSet.Unicode, SetLastError=true)] private static extern bool LogonUser(string user, string domain, string password, int type, int provider, out IntPtr token);
     [DllImport("userenv.dll", CharSet=CharSet.Unicode, SetLastError=true)] private static extern bool LoadUserProfile(IntPtr token, ref ProfileInfo info);
     [DllImport("userenv.dll", SetLastError=true)] private static extern bool UnloadUserProfile(IntPtr token, IntPtr profile);
+    [DllImport("userenv.dll", SetLastError=true)] private static extern bool CreateEnvironmentBlock(out IntPtr environment, IntPtr token, bool inherit);
+    [DllImport("userenv.dll", SetLastError=true)] private static extern bool DestroyEnvironmentBlock(IntPtr environment);
+    public Dictionary<string,string> GetUserEnvironment() {
+        IntPtr block;
+        if (token == IntPtr.Zero || profile == IntPtr.Zero) throw new InvalidOperationException("No real loaded user profile.");
+        if (!CreateEnvironmentBlock(out block, token, false)) throw Error("CreateEnvironmentBlock");
+        try {
+            var result = new Dictionary<string,string>(StringComparer.OrdinalIgnoreCase);
+            IntPtr cursor=block;
+            while (Marshal.ReadInt16(cursor)!=0) {
+                string value=Marshal.PtrToStringUni(cursor);
+                int split=value.IndexOf('=',1);
+                if (split>0 && value[0]!='=') result[value.Substring(0,split)]=value.Substring(split+1);
+                cursor=IntPtr.Add(cursor, (value.Length+1)*2);
+            }
+            return result;
+        } finally { DestroyEnvironmentBlock(block); }
+    }
     private IntPtr token, profile, parentToken;
     private TokenPrivileges oldBackup, oldRestore;
     private bool backupChanged, restoreChanged;
