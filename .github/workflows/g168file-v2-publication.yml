@@ -1,0 +1,109 @@
+name: GOLD168 1.1 verified prototype publication
+on:
+  push:
+    branches: [release/g168file-v2-publication]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: gold168-v1-1-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      SOURCE: 256da58ac4787cbf57f156552356334fc4ac9eac
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          path: control
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 256da58ac4787cbf57f156552356334fc4ac9eac
+          path: source
+          persist-credentials: false
+      - name: Recover immutable qualified artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GH_REPO/actions/runs/51002946560" --jq '{head_sha,status,conclusion}' > run.json
+          python -c 'import json; r=json.load(open("run.json")); assert r=={"head_sha":"256da58ac4787cbf57f156552356334fc4ac9eac","status":"completed","conclusion":"success"},r'
+          gh api "repos/$GH_REPO/actions/runs/51002946560/jobs" > jobs.json
+          python -c 'import json; j=json.load(open("jobs.json"))["jobs"]; assert len(j)==4 and all(x["conclusion"]=="success" for x in j)'
+          gh api "repos/$GH_REPO/releases/tags/v1.0.0" > previous.json
+          mkdir recovered
+          python - <<'PY'
+          import json,subprocess,pathlib
+          for a in json.load(open("control/ci/release-1.1/artifacts.json")):
+              with open(pathlib.Path("recovered")/(a["name"]+".zip"),"wb") as f:
+                  subprocess.run(["gh","api",f"repos/{__import__('os').environ['GH_REPO']}/actions/artifacts/{a['id']}/zip"],stdout=f,check=True)
+          PY
+      - name: Verify and assemble release assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          python control/ci/release-1.1/assemble.py recovered releases source control/ci/release-1.1/artifacts.json
+          (cd releases && sha256sum -c SHA256SUMS.txt)
+          # Binary/SDK bytes must match the independent local verification.
+          python - <<'PY'
+          import pathlib
+          local=dict((n,h) for h,n in (x.split("  ",1) for x in pathlib.Path("control/ci/release-1.1/local-SHA256SUMS.txt").read_text().splitlines()))
+          runner=dict((n,h) for h,n in (x.split("  ",1) for x in pathlib.Path("releases/SHA256SUMS.txt").read_text().splitlines()))
+          assert local.keys()==runner.keys()
+          for n,h in local.items():
+              if n!="GOLD168-1.1-Prototype-source.tar.gz":
+                  assert runner[n]==h, n
+          PY
+          python - <<'PY'
+          import pathlib,zipfile
+          with zipfile.ZipFile("GOLD168-1.1.0-RELEASES.zip","w",zipfile.ZIP_STORED) as z:
+              for p in sorted(pathlib.Path("releases").iterdir()): z.write(p,"releases/"+p.name)
+          with zipfile.ZipFile("GOLD168-1.1.0-RELEASES.zip") as z: assert z.testzip() is None
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: GOLD168-1.1.0-RELEASES
+          path: GOLD168-1.1.0-RELEASES.zip
+          retention-days: 30
+          if-no-files-found: error
+      - name: Stage and publish new prototype only after asset verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Refuse to overwrite any existing release or tag.
+          if gh release view v1.1.0 >/dev/null 2>&1; then echo 'Release already exists; refusing to overwrite'; exit 1; fi
+          if git -C source ls-remote --exit-code origin refs/tags/v1.1.0 >/dev/null; then echo 'Tag already exists; refusing to overwrite'; exit 1; else test "$?" -eq 2; fi
+          gh release create v1.1.0 releases/* --target "$SOURCE" --draft --prerelease --title "GOLD168 1.1 Prototype" --notes-file releases/RELEASE-NOTES.md
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess,time
+          root=pathlib.Path("releases")
+          expected={p.name:(p.stat().st_size,"sha256:"+hashlib.file_digest(p.open("rb"),"sha256").hexdigest()) for p in root.iterdir()}
+          for attempt in range(10):
+              rs=json.loads(subprocess.check_output(["gh","api",f"repos/{os.environ['GH_REPO']}/releases?per_page=100"]))
+              found=[x for x in rs if x["tag_name"]=="v1.1.0"]
+              assert len(found)==1,found
+              r=found[0]
+              assert r["draft"] and r["target_commitish"]==os.environ["SOURCE"],r
+              actual={a["name"]:(a["size"],a.get("digest")) for a in r["assets"]}
+              if actual==expected: break
+              time.sleep(3)
+          else: raise RuntimeError("Uploaded assets do not match expected digest set; leaving draft unpublished")
+          print("PASS: all",len(expected),"draft release assets match byte size and SHA-256")
+          PY
+          gh release edit v1.1.0 --draft=false --prerelease
+          gh api "repos/$GH_REPO/releases/tags/v1.1.0" > published.json
+          gh api "repos/$GH_REPO/releases/tags/v1.0.0" > previous-after.json
+          git -C source ls-remote origin refs/tags/v1.1.0 > tag.txt
+          python - <<'PY'
+          import json,pathlib,os
+          p=json.load(open("published.json")); old=json.load(open("previous.json")); after=json.load(open("previous-after.json"))
+          assert not p["draft"] and p["prerelease"] and len(p["assets"])==15
+          assert pathlib.Path("tag.txt").read_text().split()[0]==os.environ["SOURCE"]
+          def identity(r): return r["id"],r["tag_name"],r["published_at"],sorted((a["id"],a["name"],a["digest"]) for a in r["assets"])
+          assert identity(old)==identity(after),"v1.0.0 unexpectedly changed"
+          print("Published:",p["html_url"],"15 assets; v1.0.0 unchanged")
+          PY
