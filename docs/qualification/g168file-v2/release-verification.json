@@ -1,0 +1,161 @@
+{
+  "schema": "gold168.release-verification.v1",
+  "source_commit": "256da58ac4787cbf57f156552356334fc4ac9eac",
+  "source_tree": "363ae6844db891f03b3a7b4fe379717a7761f620",
+  "qualified_run": 51002946560,
+  "status": "PASS",
+  "artifact_records": [
+    {
+      "id": 17523905833,
+      "name": "macos-arm64-1.1-evidence",
+      "digest": "sha256:18371273781bc2ab160195e886582f51216cf83e14f0d54f40f126224d215e95",
+      "size_in_bytes": 50640,
+      "expired": false
+    },
+    {
+      "id": 17523762229,
+      "name": "windows-1.1-evidence",
+      "digest": "sha256:5692331b1ff146054c902c2c09dc8c850e43acd4019febb96721c8f1c45764a7",
+      "size_in_bytes": 31534,
+      "expired": false
+    },
+    {
+      "id": 17523726345,
+      "name": "windows-1.1-installed-acceptance",
+      "digest": "sha256:6a3f5df885e2ddde6f41de3238b7770771c2eb000d1449f94500114b13f3c016",
+      "size_in_bytes": 14713,
+      "expired": false
+    },
+    {
+      "id": 17523326979,
+      "name": "linux-1.1-filesystem-evidence",
+      "digest": "sha256:22e4a91d949d87c5b3aaef231b63b289085efa24d7da5152fd209fe9d0730a2a",
+      "size_in_bytes": 710,
+      "expired": false
+    },
+    {
+      "id": 17523311748,
+      "name": "linux-x64-1.1-binaries",
+      "digest": "sha256:cce78f6a361646aefc0b7183afd79783dabc0cd93406f40814d491ad3d8a8318",
+      "size_in_bytes": 60283341,
+      "expired": false
+    },
+    {
+      "id": 17523293677,
+      "name": "linux-1.1-physical-32gib-evidence",
+      "digest": "sha256:94cda67d645053f8aee5f6bd2c0071460896d533923d3d0aa14b53fcaf8bfcc3",
+      "size_in_bytes": 599,
+      "expired": false
+    },
+    {
+      "id": 17523277357,
+      "name": "macos-arm64-1.1-binaries",
+      "digest": "sha256:d694e276e352c0b1943a48bffbbe3166eb0ec6946401eb6fb71b64960690f5c5",
+      "size_in_bytes": 35436483,
+      "expired": false
+    },
+    {
+      "id": 17523072350,
+      "name": "linux-x64-1.1-evidence",
+      "digest": "sha256:7892e672ba1ed94742f4750cb78a3f39bfdfa6bf7778dc63b49f7ed30087fc78",
+      "size_in_bytes": 56296,
+      "expired": false
+    },
+    {
+      "id": 17522968203,
+      "name": "sdk-1.1-candidate-distribution",
+      "digest": "sha256:ab3b0de4443a4004758fc6c051921c375800d5c844087e4a919118720304d3ac",
+      "size_in_bytes": 763140,
+      "expired": false
+    },
+    {
+      "id": 17522684008,
+      "name": "windows-1.1-binaries",
+      "digest": "sha256:f17e65aed08af6451183f77f5f6c6284b2012d5a07620649bbc8d2af90f5e536",
+      "size_in_bytes": 33760982,
+      "expired": false
+    },
+    {
+      "id": 17522652943,
+      "name": "linux-1.1-installed-acceptance",
+      "digest": "sha256:a9abc184ff6b787ae3c135740df81e7352793ddb47ae3d4b407141dcc1cee272",
+      "size_in_bytes": 5179,
+      "expired": false
+    },
+    {
+      "id": 17522344856,
+      "name": "macos-1.1-installed-acceptance",
+      "digest": "sha256:88423971af8ae6958f1132f1b5db6cae8ef1fe1a87d7a2be1c6c0bc957134c5a",
+      "size_in_bytes": 5536,
+      "expired": false
+    }
+  ],
+  "checks": {
+    "windows": {
+      "status": "PASS",
+      "portable_files": 184,
+      "installed": {
+        "schema": "gold168.hosted-installed-acceptance.v1",
+        "status": "PASS",
+        "platform": "Windows",
+        "scope": "Fresh hosted runner account, not separately authenticated standard user; silent install, run, remove",
+        "stages": {
+          "silent_install": "PASS",
+          "installed_payload_sha256": "PASS",
+          "shortcut_target": "PASS",
+          "installed_application": "PASS",
+          "uninstall": "PASS"
+        },
+        "runner_account_is_admin": true,
+        "installer_sha256": "8012a66dd0e76e5212f56d5ff943ac377fc832e4915bcd2f564c71c426f59081",
+        "installed_file_hashes": 184,
+        "fixture_passed": 900,
+        "named_checks": 25
+      }
+    },
+    "linux": {
+      "status": "PASS",
+      "portable_entries": 573,
+      "portable_files": 495,
+      "symlinks": 0,
+      "installed": {
+        "status": "PASS",
+        "scope": "Hosted DEB normal install and non-root GUI launch, payload integrity and remove"
+      }
+    },
+    "macos": {
+      "status": "PASS",
+      "portable_entries": 453,
+      "portable_files": 366,
+      "symlinks": 4,
+      "installed": {
+        "status": "PASS",
+        "scope": "Hosted copy from verified DMG into user Applications, direct app launch, payload integrity and removal; not Gatekeeper or notarisation"
+      }
+    },
+    "sdk": {
+      "status": "PASS",
+      "verified_packages": 4
+    },
+    "capacity": {
+      "ciphertext_bytes": 34360262771,
+      "decrypt_seconds": 154.655,
+      "encrypt_seconds": 153.565,
+      "gib": 32,
+      "input_bytes": 34359738368,
+      "input_sha256": "87d9db74655a1be9cb9b9d78dcf65e6f7b17bb8722608c1eab2a701dccf2a347",
+      "input_sparse": true,
+      "profile": "G20",
+      "restored_bytes": 34359738368,
+      "restored_sha256": "87d9db74655a1be9cb9b9d78dcf65e6f7b17bb8722608c1eab2a701dccf2a347",
+      "source_allocated_bytes": 135270400,
+      "source_sha256_after": "87d9db74655a1be9cb9b9d78dcf65e6f7b17bb8722608c1eab2a701dccf2a347",
+      "status": "PASS"
+    },
+    "filesystems": {
+      "status": "PASS",
+      "scope": "actual mounted Linux FAT32/exFAT loopback images; not USB hardware"
+    }
+  },
+  "scope": "artifact integrity and functional qualification; not security certification"
+}

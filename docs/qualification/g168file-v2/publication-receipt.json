@@ -1,0 +1,21 @@
+{
+  "schema": "gold168.publication-receipt.v1",
+  "tag": "v1.1.0",
+  "source_commit": "256da58ac4787cbf57f156552356334fc4ac9eac",
+  "source_tree": "363ae6844db891f03b3a7b4fe379717a7761f620",
+  "release_url": "https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.1.0",
+  "prerelease": true,
+  "draft": false,
+  "asset_count": 15,
+  "uploaded_asset_size_and_sha256_all_match": true,
+  "v1.0.0_release_identity_and_assets_unchanged": true,
+  "native_run": 51002946560,
+  "publication_run": 51133419480,
+  "publication_job": 157909940032,
+  "consolidated_actions_artifact": {
+    "id": 17579417162,
+    "digest": "sha256:ba80b42086adca0d9e5d2a3ed1b2bb1927a0bfefce45f8ee58997c47024a6916"
+  },
+  "registry_publications": "Not performed for v1.1.0",
+  "scope": "Public prototype publication and functional qualification; not security certification or redistribution clearance"
+}

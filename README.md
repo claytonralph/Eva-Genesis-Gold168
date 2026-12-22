@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-c8a65a?style=flat-square" alt="Apache 2.0"></a>
-  <a href="https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0%20Prototype-c8a65a?style=flat-square" alt="Public v1.0.0 prototype prerelease"></a>
+  <a href="https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.1.0"><img src="https://img.shields.io/badge/Release-v1.1.0%20Prototype-c8a65a?style=flat-square" alt="Public v1.1.0 prototype prerelease"></a>
   <a href="#developer-sdk"><img src="https://img.shields.io/badge/SDK-Python%20%7C%20Go%20%7C%20C-263c55?style=flat-square" alt="Python, Go, C SDKs"></a>
   <a href="https://pypi.org/project/gold168/1.0.0/"><img src="https://img.shields.io/badge/PyPI-1.0.0-263c55?style=flat-square" alt="GOLD168 Python 1.0.0 on PyPI"></a>
   <a href="https://pkg.go.dev/github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0"><img src="https://img.shields.io/badge/Go-v1.0.0-263c55?style=flat-square" alt="GOLD168 Go v1.0.0 on pkg.go.dev"></a>
@@ -24,31 +24,30 @@ Original architecture, invention and development: **Dr. Ralph Clayton | [VTM Lab
 
 ## Downloads
 
-**[GOLD168 1.0 Prototype (v1.0.0)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0) is publicly available on GitHub**, released on 19 December 2026 as a prototype prerelease. All 18 uploaded release assets match the prepared distribution byte-for-byte according to GitHub's SHA-256 digests and the locally calculated hashes. The Python and Go SDKs are also publicly available from their respective package registries.
+**[GOLD168 1.1 Prototype (v1.1.0)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.1.0)** is the public G168FILE v2 prototype update. Native source, SDK and packaging qualification passed, including installed functional acceptance across all three platforms.
 
-**Development branch: 1.1.0 candidate (not published).** Current source writes G168FILE v2 (stronger default scrypt, explicit bounded KDF fields, NFC passwords and native atomic no-overwrite publication), and reads v1 and v2. The public 1.0.0 installers and SDK write/read v1 only and cannot decrypt v2. The links and completed qualification counts below describe the immutable 1.0.0 release; they do not qualify the new candidate. See [current format](desktop/FILE_FORMAT.md) and [candidate changes](desktop/CHANGELOG.md). Retain originals and use matching versions for interoperability.
-
-**Install SDKs:** [PyPI / Python 1.0.0](https://pypi.org/project/gold168/1.0.0/) · [Go package documentation / v1.0.0](https://pkg.go.dev/github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0)
+**Compatibility:** 1.1 writes G168FILE v2 and reads v1/v2. Version 1.0.0 cannot read v2. Keep original files and upgrade recipients before exchanging newly encrypted files. The underlying GOLD168 cipher and frozen mathematical reference are unchanged. See [file format](desktop/FILE_FORMAT.md) and [changes](desktop/CHANGELOG.md).
 
 | Platform | Installer | Portable application |
 | --- | --- | --- |
-| Windows x64 | [Graphical installer (.exe)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Windows-x64-Setup.exe) | [Portable ZIP](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Windows-x64-Portable.zip) |
-| Linux x86-64 | [Debian package (.deb)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Linux-amd64.deb) | [Portable tar.gz](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Linux-x64-Portable.tar.gz) |
-| macOS ARM64 (Apple Silicon) | [Disk image (.dmg)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-macOS-arm64.dmg) | [Portable tar.gz](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-macOS-arm64-Portable.tar.gz) |
+| Windows x64 | [Graphical installer (.exe)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/GOLD168-1.1-Prototype-Setup.exe) | [Portable ZIP](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/GOLD168-1.1-Windows-Portable.zip) |
+| Linux x86-64 | [Debian package (.deb)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/GOLD168-1.1-Linux-amd64.deb) | [Portable tar.gz](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/GOLD168-1.1-Linux-x64-Portable.tar.gz) |
+| macOS ARM64 (Apple Silicon) | [Disk image (.dmg)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/GOLD168-1.1-macOS-arm64.dmg) | [Portable tar.gz](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/GOLD168-1.1-macOS-arm64-Portable.tar.gz) |
 
-| Developer and research downloads | Contents |
+| Developer downloads | Contents |
 | --- | --- |
-| [Complete SDK package](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-SDK.zip) | Python, Go and native C SDKs for the supported targets |
-| [Developer kit](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Developer-Kit.zip) | SDK source, reference vectors, integration guides, examples and white paper |
-| [Python wheel](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-1.0.0-py3-none-any.whl) · [Python sdist](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-1.0.0.tar.gz) | Python SDK and CLI 1.0.0 |
-| [Go module source](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/gold168-go-v1.0.0-source.zip) | Go adapter for the installed Python SDK |
-| [Complete source archive](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Prototype-source.tar.gz) | Immutable release source at tag `v1.0.0` |
-| [Documentation and qualification evidence](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/GOLD168-1.0-Documentation-and-Qualification.zip) | White paper, receipts, runtime notices and test records |
-| [SHA-256 checksums](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/SHA256SUMS.txt) | Integrity hashes for the 17 other release assets |
+| [Python wheel](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/gold168-1.1.0-py3-none-any.whl) · [Python sdist](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/gold168-1.1.0.tar.gz) | Python SDK and CLI 1.1.0 |
+| [Go module source](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/gold168-go-v1.1.0-source.zip) | Go adapter for installed Python CLI |
+| [Linux x64 SDK distribution](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/GOLD168-1.1-SDK-Linux-x64.tar.gz) | Python/Go sources and Linux native C SDK consumers |
+| [Complete source archive](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/GOLD168-1.1-Prototype-source.tar.gz) | Qualified immutable source |
+| [Documentation and qualification evidence](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/GOLD168-1.1-Documentation-and-Qualification.zip) | Native logs, provenance and acceptance receipts |
+| [Verification receipt](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/RELEASE-VERIFICATION.json) · [SHA-256 checksums](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/SHA256SUMS.txt) | Asset integrity records |
 
-[Release notes](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.0.0/RELEASE-NOTES.md) · [All 18 release assets](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0) · [Published release verification record](docs/qualification/public-release-v1.0.0.json)
+[Release notes](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/download/v1.1.0/RELEASE-NOTES.md) · [Native qualification](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/51002946560) · [Publication runner](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/51133419480)
 
-The downloads are the exact functionally qualified prototype binaries. Windows signing and macOS notarisation remain open; the unsigned macOS candidate was rejected by Gatekeeper. The public prerelease does not establish independent cryptographic security or complete third-party redistribution clearance. See [SECURITY.md](SECURITY.md).
+**Previous version:** [GOLD168 1.0 Prototype (v1.0.0)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0) remains unchanged with all 18 original assets. Registry packages remain [PyPI 1.0.0](https://pypi.org/project/gold168/1.0.0/) and [Go v1.0.0](https://pkg.go.dev/github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0/) until separately updated.
+
+Windows signing, macOS notarisation, physical USB acceptance, native dependency advisory clearance, redistribution clearance and independent cryptographic review remain open. See [SECURITY.md](SECURITY.md).
 
 ## GOLD168 desktop
 
@@ -60,7 +59,7 @@ The downloads are the exact functionally qualified prototype binaries. Windows s
 
 | Capability | Description |
 | --- | --- |
-| File encryption and decryption | Offline single-file workflow using the authenticated G168FILE v1 container (published 1.0.0); v2 in development source |
+| File encryption and decryption | Offline single-file workflow writing authenticated G168FILE v2 and reading v1/v2 |
 | Profiles | G12, G20 and G24, with G20 as the interface default |
 | Password protection | scrypt key derivation, random per-file seed and authenticated wrapping |
 | File handling | Progress, cancellation, no-clobber output publication and a 32 GiB format limit |
@@ -72,20 +71,21 @@ The downloads are the exact functionally qualified prototype binaries. Windows s
 <tr><td align="center"><b>Fixture laboratory</b></td><td align="center"><b>Qualification workspace</b></td></tr>
 </table>
 
-### Platform qualification
+### Platform qualification (v1.1.0)
 
-Native applications were built on standard public GitHub-hosted runners with CPython 3.14.11, PyInstaller 6.22.3 and the hash-pinned cryptography 51.0.1 backend. The released installers and portable archives preserve those exact qualified bytes.
+Native applications were built on public GitHub-hosted runners with CPython 3.14.11, PyInstaller 6.22.3 and the hash-pinned cryptography 51.0.1 backend.
 
 | Platform | Functional qualification |
 | --- | --- |
-| Windows x64 | 900/900 vectors, 25/25 installed checks, 184/184 installed file hashes; user-confirmed graphical installation and operation |
-| Linux x64 | 900/900 vectors, 25/25 installed checks, relocated and installed DEB qualification; launcher and uninstall passed |
-| macOS ARM64 | 900/900 vectors, 25/25 installed checks, mounted DMG, user Applications installation, LaunchServices and removal passed; unsigned |
-| SDKs | Python, Go and C native functional qualification passed on Windows x64, Linux x64 and macOS ARM64 |
+| Windows x64 | 900/900 vectors, 25/25 installed checks, 184/184 portable and installed file hashes; hosted install and removal |
+| Linux x64 | 900/900 vectors, 25/25 installed checks, 495 portable files / 573 typed entries; DEB install and removal |
+| macOS ARM64 | 900/900 vectors, 25/25 installed checks, 366 portable files / 453 typed entries; DMG copy, direct launch and removal |
+| SDKs | Python and Go integration qualification; Linux C static/shared relocated consumer checks |
+| File handling | Actual Linux FAT32/exFAT loopback volumes; 32 GiB generated sparse input round-trip with fully written encrypted/restored output |
 
-The [native build run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50335235733), [Windows acceptance kit](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50336254971/artifacts/17244652347) and [consolidated source/SDK handoff](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/50399391151/artifacts/17272087895) remain historical qualification evidence. GitHub Actions artifacts may expire; use the [published release downloads](#downloads) for distribution.
+[Native packaging and SDK run](https://github.com/claytonralph/Eva-Genesis-Gold168/actions/runs/51002946560) · [1.1 release verification](docs/qualification/g168file-v2/release-verification.json)
 
-[Complete qualification record](RELEASE-CANDIDATE-QUALIFICATION.md) · [Publication verification](docs/qualification/public-release-v1.0.0.json)
+Hosted Windows acceptance used an administrator-capable runner account rather than a separately authenticated ordinary user. macOS direct launch does not establish Gatekeeper/notarisation acceptance. Physical USB hardware qualification remains open. The [historical v1.0.0 qualification record](RELEASE-CANDIDATE-QUALIFICATION.md) is preserved.
 
 <p align="center">
   <a href="#run-from-source"><img src="https://img.shields.io/badge/Run-from%20source-c8a65a?style=for-the-badge" alt="Run from source"></a>
