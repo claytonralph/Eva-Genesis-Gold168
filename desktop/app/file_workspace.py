@@ -61,7 +61,7 @@ def start(app):
     pw=app.file_password.get(); decrypt=app.file_mode.get()=='Decrypt'
     if not app.file_src.get() or not app.file_dst.get() or (not decrypt and pw!=app.file_confirm.get()):
         app.file_status.configure(text='Select input and output; confirm the encryption password.',fg=RED); return
-    try: _password(pw,not decrypt)
+    try: _password(pw,not decrypt,normalize=not decrypt)
     except (VaultError,UnicodeError) as exc:
         app.file_status.configure(text=str(exc),fg=RED); return
     src,dst=app.file_src.get(),app.file_dst.get(); profile=int(app.file_profile.get()[1:]); app.file_password.set(''); app.file_confirm.set('')

@@ -1,1 +1,1 @@
-"""GOLD168 1.0 Prototype desktop and file engine."""
+"""GOLD168 1.1 Prototype desktop and file engine."""

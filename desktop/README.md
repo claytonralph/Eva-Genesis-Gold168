@@ -1,4 +1,6 @@
-# GOLD168 1.0 Prototype
+# GOLD168 1.1 Prototype (development candidate)
+
+The published v1.0.0 release writes/reads v1 only. This candidate writes v2 and reads v1/v2; v2 files cannot be opened by v1.0.0. Previous qualification reports describe previous builds, not this candidate.
 **EVA-GENESIS · VTM Labs · Designed by Dr. Ralph Clayton**
 
 GOLD168 is an offline desktop file-encryption suite with a modern navy and gold interface, G12/G20/G24 profiles, a test-vector laboratory, qualification dashboard and searchable documentation. No account or activation is required.
@@ -12,7 +14,7 @@ GOLD168 has undergone extensive mathematical, functional and implementation test
 - Linux x64 runtime: extract the separate Linux archive and run `sh START-GOLD168.sh`; compatible host libraries and Tcl/Tk are needed, but an installed Python is not.
 
 ## File workspace
-Choose Encrypt or Decrypt, select an input file and a new destination, enter the password and start. Encryption requires a password of at least 12 characters. The original file is retained and existing outputs are not overwritten. G168FILE v1 uses GOLD168 key wrapping and AES-256-GCM for authenticated file data. The designed per-file limit is 32 GiB; 12 GiB was qualified using a generated sparse input (all logical bytes processed). See `FILE_FORMAT.md` for the exact format.
+Choose Encrypt or Decrypt, select an input file and a new destination, enter the password and start. Encryption requires a password of at least 12 characters. The original file is retained and existing outputs are not overwritten. G168FILE v2 uses GOLD168 key wrapping and AES-256-GCM for authenticated file data and records its scrypt settings in the header; v1 files from v1.0.0 still decrypt. The designed per-file limit is 32 GiB; 12 GiB was qualified using a generated sparse input (all logical bytes processed). See `FILE_FORMAT.md` for the exact format.
 
 ## Tools
 - Browse 900 recorded test vectors and verify forward, inverse and expanded-key values.

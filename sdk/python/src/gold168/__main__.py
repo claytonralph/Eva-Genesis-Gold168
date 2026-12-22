@@ -3,7 +3,7 @@ import argparse, getpass, json, sys
 from . import encrypt_file, decrypt_file, verify_vectors, __version__
 
 def main():
-    p=argparse.ArgumentParser(prog='gold168',description='GOLD168 1.0 Prototype');p.add_argument('--version',action='version',version=__version__)
+    p=argparse.ArgumentParser(prog='gold168',description='GOLD168 1.1 Prototype');p.add_argument('--version',action='version',version=__version__)
     sub=p.add_subparsers(dest='command',required=True)
     for cmd in ('encrypt','decrypt'):
         x=sub.add_parser(cmd);x.add_argument('source');x.add_argument('destination');x.add_argument('--password-stdin',action='store_true',help='Read the exact UTF-8 password bytes from stdin (no newline added or removed).')

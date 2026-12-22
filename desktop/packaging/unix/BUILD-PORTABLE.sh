@@ -22,13 +22,13 @@ manifest="$out/POSIX-PORTABLE-MANIFEST.json"
 report="$out/packaged-qualification.json"
 "$python" -B scripts/posix_bundle.py snapshot "$bundle" "$manifest"
 "$python" -B -c 'import subprocess,sys; subprocess.run(sys.argv[1:], timeout=180, check=True)' "$bundle/GOLD168" --qualification-report "$report"
-"$python" -B scripts/posix_bundle.py pack "$bundle" "$manifest" "$report" "$out/GOLD168-1.0-Portable.tar.gz" "$out/posix-bundle-receipt.json"
+"$python" -B scripts/posix_bundle.py pack "$bundle" "$manifest" "$report" "$out/GOLD168-1.1-Portable.tar.gz" "$out/posix-bundle-receipt.json"
 # Extract only the locally generated, already verified archive; never an external input.
 mkdir "$out/relocated"
-tar -xzpf "$out/GOLD168-1.0-Portable.tar.gz" -C "$out/relocated"
+tar -xzpf "$out/GOLD168-1.1-Portable.tar.gz" -C "$out/relocated"
 relocated="$out/relocated/GOLD168"
 relocated_report="$out/relocated-qualification.json"
 "$python" -B -c 'import subprocess,sys; subprocess.run(sys.argv[1:], timeout=180, check=True)' "$relocated/GOLD168" --qualification-report "$relocated_report"
-"$python" -B scripts/posix_bundle.py verify "$relocated" "$manifest" "$relocated_report" "$out/GOLD168-1.0-Portable.tar.gz" > "$out/relocated-gate.json"
+"$python" -B scripts/posix_bundle.py verify "$relocated" "$manifest" "$relocated_report" "$out/GOLD168-1.1-Portable.tar.gz" > "$out/relocated-gate.json"
 "$python" -B scripts/verify_package.py
 echo 'Native onedir built and automated checks passed; manual and distribution gates remain.'

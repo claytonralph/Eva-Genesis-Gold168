@@ -1,0 +1,6 @@
+PASS: installed SDK 900 vectors, no global bytecode change
+PASS: desktop/SDK both directions G12
+PASS: desktop/SDK both directions G20
+PASS: desktop/SDK both directions G24
+PASS: SDK immutable reference output rejected
+PASS: SDK repeat verification

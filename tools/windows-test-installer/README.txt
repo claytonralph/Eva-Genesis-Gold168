@@ -1,3 +1,5 @@
+HISTORICAL v1.0.0 ONLY: this bootstrap uses the superseded 46.0.4 control dependency and cannot package 1.1.0. Use the native desktop/packaging/windows workflow for 1.1.0. To reproduce the historical bootstrap, check out the matching historical source.
+
 GOLD168 1.0 Prototype Windows test installer
 
 Cross-compiled Windows x64 GUI bootstrap and launcher. Not a standalone native application. Requires an existing 64-bit CPython 3.11+ with Tcl/Tk; 3.13 recommended. Installs the frozen source archive and uses cryptography 46.0.4 as a functional control, downloading it from PyPI into a private venv if needed. No independent security clearance; use non-confidential test files. Native Windows execution and signing remain outstanding.

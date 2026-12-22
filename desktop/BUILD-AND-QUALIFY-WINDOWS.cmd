@@ -8,7 +8,7 @@ if not defined USERPROFILE (
 )
 set "OUT=%USERPROFILE%\GOLD168-build-%RANDOM%-%RANDOM%"
 set "LOG=%OUT%.log"
-echo GOLD168 1.0 - Native Windows build and automated qualification
+echo GOLD168 1.1 - Native Windows build and automated qualification
 echo Requires existing CPython 3.11+ with Tk, cryptography and PyInstaller. No downloads.
 echo Output: %OUT%
 echo Log: %LOG%

@@ -1,3 +1,10 @@
+# GOLD168 1.1.0 development candidate
+
+- G168FILE v2 writes explicit, bounded scrypt settings; default N=2^17, r=8, p=1. Retains raw-password v1 decryption and introduces NFC for v2 only.
+- Publish completed files using native atomic no-overwrite rename or hard links; fail closed if neither works. Attempt POSIX directory sync. Actual USB and platform-specific acceptance are pending.
+- Align dependency documentation with cryptography 51.0.1. Python SDK and desktop share identical source.
+- Incompatible with old readers for newly written v2 files. Published v1.0.0 tags and artifacts remain unchanged.
+
 # GOLD168 1.0 Prototype
 - Official 1.0 Prototype branding and unchanged emblem assets.
 - File encryption/decryption and full desktop test-vector tools.

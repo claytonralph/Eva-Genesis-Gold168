@@ -18,7 +18,7 @@ DISTRIBUTION FINALIS: the build now snapshots the bundle before executable quali
 File workspace update: install the approved `cryptography` dependency listed in requirements-file.txt on the build host. The packaged report now requires both an actual generated-file roundtrip and wrong-password rejection. During manual native and installer qualification, also encrypt and decrypt a user-created test file via the File encryption page; compare SHA-256, check a wrong password and confirm existing destinations are preserved. Test on a clean Windows NTFS location; the new format relies on atomic no-clobber hard-link publication. Do not use real confidential files for qualification.
 
 ## Consolidated build
-Double-click `BUILD-COMPLETE-WINDOWS.cmd` to run the portable build and gated installer compilation in sequence. It detects Inno Setup 6 in common local installation paths, or accepts the full `ISCC.exe` path as its first argument. No downloads are performed. A successful build still requires the manual installation and clean-machine checks above. The standalone installer name is `GOLD168-1.0-Prototype-Setup.exe`.
+Double-click `BUILD-COMPLETE-WINDOWS.cmd` to run the portable build and gated installer compilation in sequence. It detects Inno Setup 6 in common local installation paths, or accepts the full `ISCC.exe` path as its first argument. No downloads are performed. A successful build still requires the manual installation and clean-machine checks above. The standalone installer name is `GOLD168-1.1-Prototype-Setup.exe`.
 
 Native builds now run every `tests/gui_*.py` suite via `scripts/qualify_native_source.py`, including the latest review regressions. Retain `source-suites/source-suite-report.json` and individual logs.
 

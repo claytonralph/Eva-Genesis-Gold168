@@ -12,7 +12,7 @@ def run():
     with tempfile.TemporaryDirectory() as tmp:
         tmp=Path(tmp); root=tk.Tk(); lab=Lab(); app=App(root,lab,tmp/'prefs.json'); root.update()
         try:
-            check(root.title()=='GOLD168  |  1.0 Prototype','official version title')
+            check(root.title()=='GOLD168  |  1.1 Prototype','official version title')
             check(app.prev_fixture.instate(['disabled']),'previous disabled at start')
             app.next_fixture.invoke(); check(app.fixture_id.get()=='G12-002','next selects second fixture')
             app.prev_fixture.invoke(); check(app.fixture_id.get()=='G12-001','previous selects first fixture')
@@ -22,7 +22,7 @@ def run():
             for ext in ('json','csv'):
                 dest=tmp/f'results.{ext}'
                 with patch('app.ui.filedialog.asksaveasfilename',return_value=str(dest)):app.export()
-                if ext=='json': check(json.loads(dest.read_text())['application']=='GOLD168 1.0 Prototype','JSON official product label')
+                if ext=='json': check(json.loads(dest.read_text())['application']=='GOLD168 1.1 Prototype','JSON official product label')
                 else:
                     rows=list(csv.DictReader(dest.read_text().splitlines())); check(len(rows)==1 and rows[0]['id']=='G24-001' and rows[0]['passed']=='True' and rows[0]['corpus_sha256']==lab.corpus_sha,'CSV metadata matches verified result'); check('key' not in rows[0] and 'input' not in rows[0],'CSV does not expose raw fixture values')
             app.show('Evidence'); app.copy_evidence_button.invoke(); root.update(); check(root.clipboard_get()==evidence_text(app.evidence_choice.get()),'copy preserves original evidence')

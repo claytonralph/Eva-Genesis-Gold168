@@ -19,12 +19,12 @@ def build(output):
                 for n in sorted([*entries,'SHA256SUMS.txt']):
                     data=(ROOT/n).read_bytes()
                     if n in entries and hashlib.sha256(data).hexdigest()!=entries[n]:raise ValueError('Hash mismatch: '+n)
-                    info=zipfile.ZipInfo('GOLD168-1.0-PROTOTYPE/'+n,date_time=(2026,12,12,0,0,0));info.create_system=3;info.external_attr=(0o100755 if n.endswith('.sh') else 0o100644)<<16
+                    info=zipfile.ZipInfo('GOLD168-1.1-PROTOTYPE/'+n,date_time=(2026,12,12,0,0,0));info.create_system=3;info.external_attr=(0o100755 if n.endswith('.sh') else 0o100644)<<16
                     z.writestr(info,data,compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
         with zipfile.ZipFile(out) as z:
             if z.testzip() is not None: raise ValueError('ZIP CRC validation failed')
             for n,h in entries.items():
-                if hashlib.sha256(z.read('GOLD168-1.0-PROTOTYPE/'+n)).hexdigest()!=h:raise ValueError('Archive mismatch: '+n)
+                if hashlib.sha256(z.read('GOLD168-1.1-PROTOTYPE/'+n)).hexdigest()!=h:raise ValueError('Archive mismatch: '+n)
     except Exception:
         if created:out.unlink()
         raise

@@ -8,14 +8,14 @@
 #endif
 [Setup]
 AppId=VTM-Labs.GOLD168.Experimental
-AppName=GOLD168 1.0 Prototype
-AppVersion=1.0
+AppName=GOLD168 1.1 Prototype
+AppVersion=1.1.0
 AppPublisher=VTM Labs
 DefaultDirName={localappdata}\Programs\VTM Labs\GOLD168
 DefaultGroupName=GOLD168
 PrivilegesRequired=lowest
 OutputDir={#OutputPath}
-OutputBaseFilename=GOLD168-1.0-Prototype-Setup
+OutputBaseFilename=GOLD168-1.1-Prototype-Setup
 SetupIconFile=..\..\assets\gold168.ico
 WizardImageFile=..\..\assets\installer-banner.bmp
 WizardSmallImageFile=..\..\assets\installer-small.bmp

@@ -24,7 +24,7 @@ if (-not $InnoCompiler -or -not (Test-Path -LiteralPath $InnoCompiler -PathType 
 $compiler=(Resolve-Path -LiteralPath $InnoCompiler).Path
 & (Join-Path $PSScriptRoot 'BUILD-WINDOWS.ps1') -OutputDirectory $OutputDirectory -PythonExecutable $PythonExecutable
 & (Join-Path $PSScriptRoot 'BUILD-INSTALLER.ps1') -BuildDirectory $OutputDirectory -InnoCompiler $compiler -PythonExecutable $PythonExecutable
-$setup=Join-Path $OutputDirectory 'installer\GOLD168-1.0-Prototype-Setup.exe'
+$setup=Join-Path $OutputDirectory 'installer\GOLD168-1.1-Prototype-Setup.exe'
 if (-not (Test-Path -LiteralPath $setup -PathType Leaf)) { throw 'Installer not found after build.' }
 Write-Host "Portable and installer build workflow finished: $OutputDirectory"
 Write-Host 'Manual clean-machine installation, uninstall and native UI qualification are still required.'

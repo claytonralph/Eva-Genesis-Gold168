@@ -29,7 +29,7 @@ $compiler=(Resolve-Path $InnoCompiler).Path
 $recipe=Join-Path $PSScriptRoot 'GOLD168.iss'
 & $compiler "/DAppSource=$bundle" "/DOutputPath=$out" $recipe
 if ($LASTEXITCODE -ne 0) { throw "Installer compilation failed: $LASTEXITCODE" }
-$installer=Join-Path $out 'GOLD168-1.0-Prototype-Setup.exe'
+$installer=Join-Path $out 'GOLD168-1.1-Prototype-Setup.exe'
 if (-not (Test-Path $installer)) { throw 'Expected installer absent.' }
 & $PythonExecutable -B $gateScript verify $bundle $manifest $report --kind pyinstaller
 if ($LASTEXITCODE -ne 0) { throw 'Bundle changed during installer compilation; do not use the installer.' }

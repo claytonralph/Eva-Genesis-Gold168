@@ -40,7 +40,7 @@ try {
     if (-not $proc.WaitForExit(180000)) { $proc.Kill(); throw 'Packaged GUI qualification timed out.' }
     if ($proc.ExitCode -ne 0 -or -not (Test-Path $report)) { throw "Packaged GUI qualification failed (exit $($proc.ExitCode))." }
     & $PythonExecutable -B scripts/bundle_gate.py verify $bundle $manifest $report --kind pyinstaller --receipt (Join-Path $out 'bundle-gate.json'); Check-Exit
-    & $PythonExecutable -B scripts/archive_portable.py $bundle (Join-Path $out 'GOLD168-1.0-Windows-Portable.zip'); Check-Exit
+    & $PythonExecutable -B scripts/archive_portable.py $bundle (Join-Path $out 'GOLD168-1.1-Windows-Portable.zip'); Check-Exit
     & $PythonExecutable -B scripts/bundle_gate.py verify $bundle $manifest $report --kind pyinstaller; Check-Exit
     & $PythonExecutable -B scripts/verify_package.py; Check-Exit
     Get-FileHash -Algorithm SHA256 $exe | Format-List

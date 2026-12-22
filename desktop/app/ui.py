@@ -9,7 +9,7 @@ NAV_LABELS={'Files':'File encryption','Fixtures':'Fixture lab','Qualification':'
 class App:
     def __init__(self, root, lab, preferences_path=None):
         self.root=root; self.lab=lab; self.busy=False; self.pending=None; self.queue=[]; self.batch=[]; self.page='Fixtures'; self.nav={}; self.run_total=0; self.run_status='No qualification run yet'; self.run_scope=''; self.preferences_path=Path(preferences_path) if preferences_path is not None else config_path(); prefs=load(self.preferences_path)
-        root.title('GOLD168  |  1.0 Prototype'); root.geometry('1160x790'); root.minsize(900,600); root.configure(bg=BG)
+        root.title('GOLD168  |  1.1 Prototype'); root.geometry('1160x790'); root.minsize(900,600); root.configure(bg=BG)
         root.protocol('WM_DELETE_WINDOW',self.close)
         try:
             self.app_icon=tk.PhotoImage(file=str(ROOT/'assets/gold168.png')); root.iconphoto(True,self.app_icon)
@@ -29,7 +29,7 @@ class App:
         self.brand=tk.Label(sidebar,image=self.brand_images[88],bg=SIDE,bd=0); self.brand.pack(pady=(18,0))
         self.label(sidebar,'E V A - G E N E S I S',fg=MUTED,bg=SIDE,font=self.small).pack()
         self.label(sidebar,'GOLD168',font=self.brand_font,fg=GOLD,bg=SIDE).pack(pady=(0,5))
-        self.label(sidebar,'1.0 Prototype',fg=MUTED,bg=SIDE,font=self.small).pack(pady=(0,14))
+        self.label(sidebar,'1.1 Prototype',fg=MUTED,bg=SIDE,font=self.small).pack(pady=(0,14))
         tk.Frame(sidebar,bg=BORDER,height=1).pack(fill='x',padx=16,pady=(0,10))
         self.label(sidebar,'WORKSPACE',fg=MUTED,bg=SIDE,font=self.small).pack(anchor='w',padx=20,pady=(0,6))
         for name in NAV_LABELS:
@@ -49,7 +49,7 @@ class App:
         for i,name in enumerate(NAV_LABELS,1): root.bind(f'<Alt-Key-{i}>',lambda e,n=name:self.show(n),add='+')
     def label(self,parent,text='',fg=FG,bg=BG,font=None,**kw): return tk.Label(parent,text=text,bg=bg,fg=fg,font=font or self.base,**kw)
     def heading_text(self,title,subtitle):
-        eyebrow=tk.Frame(self.body,bg=BG); eyebrow.pack(fill='x',pady=(0,5)); self.label(eyebrow,'WORKBENCH  /  '+self.page.upper(),fg=GOLD,font=self.small).pack(side='left'); self.label(eyebrow,'  1.0 Prototype  ',fg=MUTED,bg=PANEL,font=self.small).pack(side='right')
+        eyebrow=tk.Frame(self.body,bg=BG); eyebrow.pack(fill='x',pady=(0,5)); self.label(eyebrow,'WORKBENCH  /  '+self.page.upper(),fg=GOLD,font=self.small).pack(side='left'); self.label(eyebrow,'  1.1 Prototype  ',fg=MUTED,bg=PANEL,font=self.small).pack(side='right')
         self.label(self.body,title,font=self.big).pack(anchor='w'); sub=self.label(self.body,subtitle,fg=MUTED,wraplength=565,justify='left',anchor='w'); sub.pack(anchor='w',fill='x',pady=(4,12))
         sub.bind('<Configure>',lambda e:sub.configure(wraplength=max(250,e.width-4)) if int(sub.cget('wraplength'))!=max(250,e.width-4) else None)
     def nav_hover(self,name,active):
@@ -254,10 +254,10 @@ class App:
             save(path,self.scale.get(),self.wrap.get()); self.footer.set('Display preferences saved locally')
         except (OSError,ValueError) as e: self.footer.set('Could not save display preferences: '+str(e))
     def about(self):
-        self.heading_text('About GOLD168','Version 1.0 Prototype  /  VTM Labs')
+        self.heading_text('About GOLD168','Version 1.1 Prototype  /  VTM Labs')
         card=self.card(self.body); card.pack(fill='x',pady=(0,12))
         hero=tk.Frame(card,bg=PANEL); hero.pack(fill='x',padx=15,pady=(12,4)); tk.Label(hero,image=self.brand_images[144],bg=PANEL,bd=0).pack(side='left'); brand=tk.Frame(hero,bg=PANEL); brand.pack(side='left',fill='x',expand=True,padx=10); self.label(brand,'EVA-GENESIS',bg=PANEL,fg=MUTED,font=self.small).pack(anchor='w'); self.label(brand,'GOLD168',bg=PANEL,fg=GOLD,font=self.big).pack(anchor='w'); self.label(brand,'Symmetric Cryptographic Architecture',bg=PANEL,wraplength=320,justify='left').pack(anchor='w'); self.label(brand,'Designed by Dr. Ralph Clayton  |  VTM Labs · 2026',bg=PANEL,fg=MUTED,wraplength=320,justify='left',font=self.small).pack(anchor='w',pady=(4,0))
-        for title,body in [('Architecture','Specification 1.1 · G12, G20 and G24.'),('File format','G168FILE v1 · GOLD168 key wrapping with AES-256-GCM file data.'),('Security statement','GOLD168 has undergone extensive mathematical, functional and implementation testing. No full-round cryptographic break has been identified in our testing to date. We welcome independent third-party review of the cryptographic architecture and source code.'),('Documentation','Specification, mathematical foundations, provenance and qualification records.'),('Workspace','File encryption, 900 recorded test vectors, three profiles, functional qualification, scientific evidence and result export.')]:
+        for title,body in [('Architecture','Specification 1.1 · G12, G20 and G24.'),('File format','G168FILE v2 (opens v1 files) · GOLD168 key wrapping with AES-256-GCM file data.'),('Security statement','GOLD168 has undergone extensive mathematical, functional and implementation testing. No full-round cryptographic break has been identified in our testing to date. We welcome independent third-party review of the cryptographic architecture and source code.'),('Documentation','Specification, mathematical foundations, provenance and qualification records.'),('Workspace','File encryption, 900 recorded test vectors, three profiles, functional qualification, scientific evidence and result export.')]:
             self.label(card,title,font=self.heading,fg=GOLD,bg=PANEL).pack(anchor='w',padx=15,pady=(12,3)); self.label(card,body,fg=FG,bg=PANEL,wraplength=550,justify='left').pack(anchor='w',padx=15,pady=(0,8))
         self.button(self.body,'Open documentation',lambda:self.show('Evidence')).pack(anchor='w')
     def close(self):

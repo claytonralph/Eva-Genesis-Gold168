@@ -94,8 +94,8 @@ jobs:
         if (-not $compiler) { throw 'Inno Setup 6 compiler not found' }
         (Get-Item -LiteralPath $compiler).VersionInfo | ConvertTo-Json -Depth 3 | Set-Content "$env:RUNNER_TEMP/inno-version.json"
         & "$root/packaging/windows/BUILD-COMPLETE.ps1" -OutputDirectory $out -PythonExecutable $env:GOLD168_PYTHON -InnoCompiler $compiler
-        if (-not (Test-Path "$out/installer/GOLD168-1.0-Prototype-Setup.exe" -PathType Leaf)) { throw 'Installer missing' }
-        if (-not (Test-Path "$out/GOLD168-1.0-Windows-Portable.zip" -PathType Leaf)) { throw 'Portable missing' }
+        if (-not (Test-Path "$out/installer/GOLD168-1.1-Prototype-Setup.exe" -PathType Leaf)) { throw 'Installer missing' }
+        if (-not (Test-Path "$out/GOLD168-1.1-Windows-Portable.zip" -PathType Leaf)) { throw 'Portable missing' }
     - name: Print failed source suite logs
       if: ${{ failure() }}
       shell: pwsh
@@ -133,7 +133,7 @@ jobs:
         retention-days: 7
         if-no-files-found: error
         path: |
-          ${{ runner.temp }}/g168-windows/GOLD168-1.0-Windows-Portable.zip
+          ${{ runner.temp }}/g168-windows/GOLD168-1.1-Windows-Portable.zip
           ${{ runner.temp }}/g168-windows/installer/*.exe
   macos:
     if: ${{ inputs.macos }}
@@ -184,7 +184,7 @@ jobs:
         retention-days: 7
         if-no-files-found: error
         path: |
-          ${{ runner.temp }}/g168-macos/GOLD168-1.0-Portable.tar.gz
+          ${{ runner.temp }}/g168-macos/GOLD168-1.1-Portable.tar.gz
           ${{ runner.temp }}/g168-macos/installer/*.dmg
   dependency:
     if: ${{ inputs.dependency }}
@@ -329,7 +329,7 @@ jobs:
         retention-days: 7
         if-no-files-found: error
         path: |
-          ${{ runner.temp }}/g168-linux/GOLD168-1.0-Portable.tar.gz
+          ${{ runner.temp }}/g168-linux/GOLD168-1.1-Portable.tar.gz
           ${{ runner.temp }}/g168-linux/installer/*.deb
     - name: Physical 32 GiB generated file qualification
       shell: bash

@@ -8,7 +8,7 @@ if not defined USERPROFILE (
 )
 set "OUT=%USERPROFILE%\GOLD168-complete-%RANDOM%-%RANDOM%"
 set "LOG=%OUT%.log"
-echo GOLD168 1.0 Prototype - Portable and graphical installer build
+echo GOLD168 1.1 Prototype - Portable and graphical installer build
 echo Requires local CPython, Tk, cryptography, PyInstaller and Inno Setup. No downloads.
 echo Output: %OUT%
 if "%~1"=="" (

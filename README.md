@@ -26,6 +26,8 @@ Original architecture, invention and development: **Dr. Ralph Clayton | [VTM Lab
 
 **[GOLD168 1.0 Prototype (v1.0.0)](https://github.com/claytonralph/Eva-Genesis-Gold168/releases/tag/v1.0.0) is publicly available on GitHub**, released on 19 December 2026 as a prototype prerelease. All 18 uploaded release assets match the prepared distribution byte-for-byte according to GitHub's SHA-256 digests and the locally calculated hashes. The Python and Go SDKs are also publicly available from their respective package registries.
 
+**Development branch: 1.1.0 candidate (not published).** Current source writes G168FILE v2 (stronger default scrypt, explicit bounded KDF fields, NFC passwords and native atomic no-overwrite publication), and reads v1 and v2. The public 1.0.0 installers and SDK write/read v1 only and cannot decrypt v2. The links and completed qualification counts below describe the immutable 1.0.0 release; they do not qualify the new candidate. See [current format](desktop/FILE_FORMAT.md) and [candidate changes](desktop/CHANGELOG.md). Retain originals and use matching versions for interoperability.
+
 **Install SDKs:** [PyPI / Python 1.0.0](https://pypi.org/project/gold168/1.0.0/) · [Go package documentation / v1.0.0](https://pkg.go.dev/github.com/claytonralph/Eva-Genesis-Gold168/sdk/go@v1.0.0)
 
 | Platform | Installer | Portable application |
@@ -58,7 +60,7 @@ The downloads are the exact functionally qualified prototype binaries. Windows s
 
 | Capability | Description |
 | --- | --- |
-| File encryption and decryption | Offline single-file workflow using the authenticated G168FILE v1 container |
+| File encryption and decryption | Offline single-file workflow using the authenticated G168FILE v1 container (published 1.0.0); v2 in development source |
 | Profiles | G12, G20 and G24, with G20 as the interface default |
 | Password protection | scrypt key derivation, random per-file seed and authenticated wrapping |
 | File handling | Progress, cancellation, no-clobber output publication and a 32 GiB format limit |
@@ -112,7 +114,7 @@ The [native build run](https://github.com/claytonralph/Eva-Genesis-Gold168/actio
 
 The desktop file container uses GOLD168 as part of the authenticated seed-wrapping construction. File payloads are encrypted with AES-256-GCM; this is not a pure GOLD168 payload mode. scrypt and HKDF-SHA256 provide key derivation. The raw block permutation is separate from the authenticated file format.
 
-[Specification 1.1](desktop/handover/docs/SPECIFICATION_1.1.md) · [Original reference specification](desktop/handover/reference/SPECIFICATION.md) · [G168FILE v1](desktop/FILE_FORMAT.md)
+[Specification 1.1](desktop/handover/docs/SPECIFICATION_1.1.md) · [Original reference specification](desktop/handover/reference/SPECIFICATION.md) · [G168FILE v1/v2 specification](desktop/FILE_FORMAT.md)
 
 ## Developer SDK
 

@@ -3,8 +3,8 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "gold168"
-version = "1.0.0"
-description = "GOLD168 1.0 Prototype file SDK and test-vector tools"
+version = "1.1.0"
+description = "GOLD168 1.1 Prototype file SDK and test-vector tools"
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]

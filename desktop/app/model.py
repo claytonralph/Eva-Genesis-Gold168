@@ -109,7 +109,7 @@ class Lab:
         return r
     def export(self):
         results = [dict(id=k, profile=self.results[k].profile, forward=self.results[k].forward, inverse=self.results[k].inverse, expansion=self.results[k].expansion, passed=self.results[k].passed) for k in self.ids() if k in self.results]
-        return json.dumps({'schema':'gold168.fixture-results.v1','application':'GOLD168 1.0 Prototype','engine':'frozen Python reference','scope':'recorded test vector checks','corpus_sha256':self.corpus_sha,'reference_sha256':self.entries['reference/lab168.py'],'total_fixtures':len(self._fixtures),'completed':len(results),'passed':sum(r['passed'] for r in results),'failed':sum(not r['passed'] for r in results),'results':results},sort_keys=True,indent=2)+'\n'
+        return json.dumps({'schema':'gold168.fixture-results.v1','application':'GOLD168 1.1 Prototype','engine':'frozen Python reference','scope':'recorded test vector checks','corpus_sha256':self.corpus_sha,'reference_sha256':self.entries['reference/lab168.py'],'total_fixtures':len(self._fixtures),'completed':len(results),'passed':sum(r['passed'] for r in results),'failed':sum(not r['passed'] for r in results),'results':results},sort_keys=True,indent=2)+'\n'
     def export_csv(self):
         """Deterministic tabular export of the same metadata as JSON."""
         import csv, io

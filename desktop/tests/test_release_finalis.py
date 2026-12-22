@@ -26,4 +26,4 @@ class ReleaseFinalisTests(unittest.TestCase):
     def test_container_limit_arithmetic(self):
         self.assertEqual(_count(MAX_SIZE),32768)
         self.assertEqual(_count(0),1)
-        self.assertEqual(HEADER.size+WRAP_SIZE+MAX_SIZE+16*_count(MAX_SIZE),34360262768)
+        self.assertEqual(HEADER.size+WRAP_SIZE+MAX_SIZE+16*_count(MAX_SIZE),34360262771)
